@@ -1,5 +1,5 @@
-import { baseURL } from '@/App';
 import React, { useState, useRef, useEffect } from 'react';
+import { baseURL } from "@/App";
 
 interface ImageData {
   url: string;
@@ -7,24 +7,23 @@ interface ImageData {
   description: string;
 }
 
-
 const images: ImageData[] = [
-  { url: '/img/hugo.jpg', name: 'Image 1', description: '' },
-  { url: '/img/christophe.jpg', name: 'Image 2', description: '' },
-  { url: '/img/dummies/profilepic02.jpg', name: 'Image 3', description: '' },
-  { url: '/img/dummies/profilepic03.jpg', name: 'Image 4', description: '' },
-  { url: '/img/hugo.jpg', name: 'Image 5', description: '' },
-  { url: '/img/christophe.jpg', name: 'Image 6', description: '' },
-  { url: '/img/dummies/profilepic02.jpg', name: 'Image 7', description: '' },
-  { url: '/img/dummies/profilepic03.jpg', name: 'Image 8', description: '' },
+  { url: '/img/hugo.jpg', name: 'Barnabé Dardenne', description: 'Sales representative' },
+  { url: '/img/christophe.jpg', name: 'Hugo Simon', description: 'Project manager and web designer' },
+  { url: '/img/dummies/profilepic02.jpg', name: 'Christophe Leroy', description: 'Front-end developer' },
+  { url: '/img/dummies/profilepic03.jpg', name: 'Julien Leclercq', description: 'Back-end developer' },
+  { url: '/img/hugo.jpg', name: 'Barnabé Dardenne', description: 'Sales Representative' },
+  { url: '/img/christophe.jpg', name: 'Hugo Simon', description: 'Project manager and web designer' },
+  { url: '/img/dummies/profilepic02.jpg', name: 'Christophe Leroy', description: 'Front-end developer' },
+  { url: '/img/dummies/profilepic03.jpg', name: 'Julien Leclerq', description: 'Back-end developer' },
 ];
 
 const getResponsiveConfig = () => {
   const width = window.innerWidth;
   
-  if (width < 768) { 
+  if (width < 768) {
     return {
-      widths: [30, 60, 30, 0, 0, 0, 0, 0], 
+      widths: [30, 60, 30, 0, 0, 0, 0, 0],
       gap: 2,
       startLeft: -25
     };
@@ -34,22 +33,22 @@ const getResponsiveConfig = () => {
       gap: 1.5,
       startLeft: -20
     };
-  } else if (width < 1440) { 
-    return {
-      widths: [20, 40, 25, 15, 15, 0, 0, 0],
-      gap: 1,
-      startLeft: -18
-    };
-  } else { 
+  // } 
+  // else if (width < 1536) {
+  //   return {
+  //     widths: [20, 40, 20, 15, 15, 15, 15, 15],
+  //     gap: 1,
+  //     startLeft: -18
+  //   };
+  } else {
     return {
       widths: [20, 40, 20, 15, 15, 15, 15, 15],
       gap: 1,
-      startLeft: -16
+      startLeft: -18
     };
   }
 };
 
-// Fonction pour calculer les positions left automatiquement
 const calculateZones = (config: ReturnType<typeof getResponsiveConfig>) => {
   const zones = [];
   let currentLeft = config.startLeft;
@@ -119,71 +118,6 @@ const ImageSlider: React.FC = () => {
     })));
   };
 
-  const handlePrev = () => {
-    setImagePositions(prev => prev.map(pos => ({
-      ...pos,
-      zoneIndex: (pos.zoneIndex + 1) % 8,
-      isTransitioning: true
-    })));
-  };
-
-  const handleStart = (clientX: number) => {
-    setIsDragging(true);
-    setStartX(clientX);
-    setDragOffset(0);
-  };
-
-  const handleMove = (clientX: number) => {
-    if (!isDragging) return;
-    const diff = startX - clientX;
-    setDragOffset(-diff);
-  };
-
-  const handleEnd = () => {
-    if (!isDragging) return;
-    
-    const threshold = window.innerWidth < 768 ? 30 : 50;
-    
-    if (dragOffset < -threshold) {
-      handlePrev();
-    } else if (dragOffset > threshold) {
-      handleNext();
-    }
-    
-    setIsDragging(false);
-    setDragOffset(0);
-  };
-
-  const handleMouseDown = (e: React.MouseEvent) => {
-    e.preventDefault();
-    handleStart(e.clientX);
-  };
-
-  const handleMouseMove = (e: React.MouseEvent) => {
-    e.preventDefault();
-    handleMove(e.clientX);
-  };
-
-  const handleMouseUp = (e: React.MouseEvent) => {
-    e.preventDefault();
-    handleEnd();
-  };
-
-  const handleTouchStart = (e: React.TouchEvent) => {
-    handleStart(e.touches[0].clientX);
-  };
-
-  const handleTouchMove = (e: React.TouchEvent) => {
-    handleMove(e.touches[0].clientX);
-  };
-
-  const handleTouchEnd = () => {
-    handleEnd();
-  };
-
-  const handleMouseLeave = () => {
-    handleEnd();
-  };
 
   const handleImageClick = (clickedPosition: ImagePosition) => {
     if (isDragging) return;
@@ -200,20 +134,19 @@ const ImageSlider: React.FC = () => {
     }
   };
 
+  const getZIndex = (position: ImagePosition) => {
+    if (position.zoneIndex === 0) {
+      return -1;
+    }
+    return 1;
+  };
+
   return (
-    <div className="relative w-full h-screen max-h-[1000px]">
-      <div className="h-full relative overflow-hidden">
+    <div className="relative w-full h-[70vw] md:h-[60vw] lg:h-[45vw] 2xl:h-[40vw] max-w-[2560px]">
+      <div className="h-full relative">
         <div 
           ref={containerRef}
-          className="relative h-full cursor-grab active:cursor-grabbing select-none"
-          onMouseDown={handleMouseDown}
-          onMouseMove={handleMouseMove}
-          onMouseUp={handleMouseUp}
-          onMouseLeave={handleMouseLeave}
-          onTouchStart={handleTouchStart}
-          onTouchMove={handleTouchMove}
-          onTouchEnd={handleTouchEnd}
-        >
+          className="relative h-full cursor-pointer select-none">
           <div className="absolute top-10 left-0 w-full h-full">
             {imagePositions.map((position) => {
               const zone = zones[position.zoneIndex];
@@ -223,7 +156,7 @@ const ImageSlider: React.FC = () => {
               return (
                 <div
                   key={position.imageIndex}
-                  className="absolute transition-all duration-500 ease-out cursor-pointer"
+                  className="absolute transition-all ease-out cursor-pointer"
                   style={{
                     left: `${zone.left}vw`,
                     width: `${zone.width}vw`,
@@ -231,6 +164,8 @@ const ImageSlider: React.FC = () => {
                     transform: `translateX(${dragOffset * 0.5}px)`,
                     opacity: isVisible && zone.width > 0 ? 1 : 0,
                     visibility: isVisible && zone.width > 0 ? 'visible' : 'hidden',
+                    transitionDuration: '1000ms',
+                    zIndex: getZIndex(position),
                   }}
                   onClick={() => handleImageClick(position)}
                 >
@@ -241,6 +176,17 @@ const ImageSlider: React.FC = () => {
                     draggable={false}
                   />
                   
+                  {position.zoneIndex === 2 && (
+                    <div className='flex flex-col h-full justify-end'>
+                      <h5 className=" text-white text-14 md:text-[24px] font-bold pb-5">
+                        {image.name}
+                      </h5>
+                      
+                      <p className="!text-12 md:!text-20">
+                        {image.description}
+                      </p>
+                    </div>
+                  )}
                 </div>
               );
             })}

@@ -216,3 +216,20 @@
     }
   }
 }
+.logo {
+  @apply flex gap-8 items-center;
+
+  margin-inline: auto;
+  .sidebar.expanded & {
+    margin-inline: 0;
+  }
+
+  &__title {
+    font-size: 14px;
+    display: none;
+
+    .sidebar.expanded & {
+      display: block;
+    }
+  }
+}

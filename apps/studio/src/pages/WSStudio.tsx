@@ -1,5 +1,6 @@
 import WSSContact from "./components/WSSContact";
 import WSSHeader from "./components/WSSHeader";
+import WelcomeFooter from "@weshre/pages/components/WelcomeFooter"
 import WSSTextLoop from "./animations/WSSTextLoop";
 import { useScrollAnimation } from "@repo/hooks/useScrollAnimation";
 import ImageSlider from "./components/ImageSlider";
@@ -173,7 +174,7 @@ export default function WSStudio(){
 
       </main>
 
-      {/* <WelcomeFooter /> */}
+      <WelcomeFooter />
     </div>
     </>
   )
