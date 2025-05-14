@@ -40,9 +40,9 @@ export default function WSSServices(){
 
           <section className="s-whatwedo !p-0">
             <h3 className="s-whatwedo__title">What we do.</h3>
-            <div ref={ref3} className="s-whatwedo__content">
+            <div  className="s-whatwedo__content">
               <div className={`title-rotate ${isVisible3 ? 'animate' : ''}`}>
-                <h4>Design&nbsp;UI&#8203;/UX</h4>
+                <h4 ref={ref3}>Design&nbsp;UI&#8203;/UX</h4>
               </div>
               <div className="text">
                 <p>We design clean, modern, and user-centered interfaces that don’t just look good — they work. Every design starts with a deep understanding of your audience and business goals. From user research to wireframes and fully responsive mockups, we create experiences that feel intuitive and deliver results. We follow accessibility best practices and can provide a full design system or style guide to support consistency as you grow.</p>
@@ -81,12 +81,12 @@ export default function WSSServices(){
           </section>
 
           <section className="s-whatwedo !p-0">
-            <div className="s-whatwedo__content s-whatwedo__content--invert " ref={ref2}>
+            <div className="s-whatwedo__content s-whatwedo__content--invert ">
               <div className="text">
                 <p>Your brand is your voice, your promise, and your first impression. We help you build an identity that stands out and connects. From logo design to full brand strategy, we create visual systems that reflect your mission, values, and audience. Whether you're just starting out or evolving your brand, we guide you through every stage — designing everything from your logo and color palette to pitch deck visuals and social media templates.</p>
               </div>
               <div className={`title-rotate ${isVisible2 ? 'animate' : ''}`} >
-                <h4>Brand&nbsp;Identity</h4>
+                <h4  ref={ref2}>Brand&nbsp;Identity</h4>
               </div>
             </div>
           </section>
