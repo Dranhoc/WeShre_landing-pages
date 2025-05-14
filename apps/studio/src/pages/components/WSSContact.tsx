@@ -1,7 +1,6 @@
 import { ReactSVG } from "react-svg";
 import { useRef } from "react";
 import { useScrollAnimation } from "@repo/hooks/useScrollAnimation";
-import { baseURL } from "@/App";
 
 export default function WSSContact(){
 
@@ -38,7 +37,7 @@ export default function WSSContact(){
             But if you're reaching out about a new project, go ahead and fill out the form and we'll get back to you with details on how we can bring your idea to life.
           </p> 
           <a href="mailto:hello@weshre.studio.com" className="">
-            <ReactSVG src={`${baseURL}/svg/big-arrow.svg`} />
+            <ReactSVG src="svg/big-arrow.svg" />
             hello@weshre.studio.com
           </a>           
           <ul>
@@ -68,7 +67,7 @@ export default function WSSContact(){
             <button
               className="btn-studio ml-auto mt-70">
               <span>Submit</span>
-              <ReactSVG src={`${baseURL}/svg/double-chevron-right.svg`} />
+              <ReactSVG src="svg/double-chevron-right.svg" />
             </button>
           </form>
           

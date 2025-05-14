@@ -1,7 +1,6 @@
 import { ReactSVG } from "react-svg";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { baseURL, repoURL } from "@/App";
 
 interface LoginHeaderProps {
   currentView?: 'welcome' | 'signin' | 'signup' | 'complete-profile' ;
@@ -17,15 +16,15 @@ export default function LoginHeader({ currentView, onSignInClick, onSignUpClick 
     <header className="welcome-header">
 
       <Link className="w-[350px] logo m-0" to="/">
-        <ReactSVG src={`${baseURL}/svg/logo.svg`} />
+        <ReactSVG src="svg/logo.svg" />
         <h1>WeShre</h1>
       </Link>
 
       <nav> 
-        <Link to={`${baseURL}/`}>Product</Link>
-        <Link to={`${baseURL}pricing`}>Pricing</Link>
-        <Link to={`${baseURL}#about`}>About us</Link>      
-        <Link to={`${repoURL}/studio`}>WeShre Studio</Link>
+        <Link to="/">Product</Link>
+        <Link to="pricing">Pricing</Link>
+        <Link to="#about">About us</Link>      
+        <Link to="https://studio.weshre.com">WeShre Studio</Link>
       </nav>
 
       <div className="w-[350px] flex justify-end gap-10">

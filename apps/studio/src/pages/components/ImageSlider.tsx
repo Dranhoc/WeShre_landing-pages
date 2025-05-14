@@ -1,4 +1,3 @@
-import { baseURL } from '@/App';
 import React, { useState, useRef, useEffect } from 'react';
 
 interface ImageData {
@@ -9,14 +8,14 @@ interface ImageData {
 
 
 const images: ImageData[] = [
-  { url: '/img/hugo.jpg', name: 'Image 1', description: '' },
-  { url: '/img/christophe.jpg', name: 'Image 2', description: '' },
-  { url: '/img/dummies/profilepic02.jpg', name: 'Image 3', description: '' },
-  { url: '/img/dummies/profilepic03.jpg', name: 'Image 4', description: '' },
-  { url: '/img/hugo.jpg', name: 'Image 5', description: '' },
-  { url: '/img/christophe.jpg', name: 'Image 6', description: '' },
-  { url: '/img/dummies/profilepic02.jpg', name: 'Image 7', description: '' },
-  { url: '/img/dummies/profilepic03.jpg', name: 'Image 8', description: '' },
+  { url: 'img/hugo.jpg', name: 'Image 1', description: '' },
+  { url: 'img/christophe.jpg', name: 'Image 2', description: '' },
+  { url: 'img/dummies/profilepic02.jpg', name: 'Image 3', description: '' },
+  { url: 'img/dummies/profilepic03.jpg', name: 'Image 4', description: '' },
+  { url: 'img/hugo.jpg', name: 'Image 5', description: '' },
+  { url: 'img/christophe.jpg', name: 'Image 6', description: '' },
+  { url: 'img/dummies/profilepic02.jpg', name: 'Image 7', description: '' },
+  { url: 'img/dummies/profilepic03.jpg', name: 'Image 8', description: '' },
 ];
 
 const getResponsiveConfig = () => {
@@ -235,7 +234,7 @@ const ImageSlider: React.FC = () => {
                   onClick={() => handleImageClick(position)}
                 >
                   <img
-                    src={`${baseURL}${image.url}`}
+                    src={image.url}
                     alt={image.name}
                     className="w-full h-full object-cover object-top"
                     draggable={false}

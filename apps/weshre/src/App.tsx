@@ -7,18 +7,15 @@ import Privacy from './pages/Privacy';
 import Cookies from './pages/Cookies';
 import Terms from './pages/Terms';
 
-export const baseURL = import.meta.env.BASE_URL;
-export const repoURL = baseURL.split('/')[0];
-
 function App() {
   return (
-        <BrowserRouter>
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
           <Routes>
-            <Route path={`${baseURL}`} element={<WelcomeLayout />} >
+            <Route path="/" element={<WelcomeLayout />} >
               <Route index element={<Welcome />} />
-              <Route path={`${baseURL}privacy`} element={<Privacy />} />
-              <Route path={`${baseURL}cookies`} element={<Cookies />} />
-              <Route path={`${baseURL}terms`} element={<Terms />} />
+              <Route path="privacy" element={<Privacy />} />
+              <Route path="cookies" element={<Cookies />} />
+              <Route path="terms" element={<Terms />} />
             </Route>
           </Routes>
         </BrowserRouter>
