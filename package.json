@@ -10,9 +10,7 @@
     "format": "prettier --write \"**/*.{ts,tsx,md}\"",
     "check-types": "turbo run check-types",
     "deploy": "ts-node scripts/deploy.ts",
-    "deploy:weshre": "ts-node scripts/deploy.ts weshre",
-    "deploy:studio": "ts-node scripts/deploy.ts studio",
-    "clean": "rm -rf .gh-pages && rm -rf apps/**/dist && rm -rf packages/**/dist"
+    "clean": "rm -rf .gh-pages && rm -rf apps/**/dist && rm -rf packages/**/dist && rm -rf .gh-pages"
   },
   "dependencies": {
     "@floating-ui/react": "^0.27.7",
