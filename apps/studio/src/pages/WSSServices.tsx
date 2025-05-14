@@ -10,12 +10,12 @@ export default function WSSServices(){
     once: false,
   });
   const { ref: ref2, isVisible: isVisible2 } = useScrollAnimation<HTMLDivElement>({
-    threshold: 0.5,
+    threshold: 0.1,
     delay: 100,
     once: false,
   });
   const { ref: ref3, isVisible: isVisible3 } = useScrollAnimation<HTMLDivElement>({
-    threshold: 0.5,
+    threshold: 0.1,
     delay: 100,
     once: false,
   });
@@ -95,7 +95,7 @@ export default function WSSServices(){
             <h3 className={`${isVisible4 ? 'animate' : ''}`} ref={ref4}>
               SEO & Speed Optimisation
             </h3>
-            <p>Notre service de référencement (SEO) a pour objectif d’optimiser la visibilité de votre site web sur les moteurs de recherche comme Google. Grâce à une stratégie personnalisée incluant l’audit technique, l’optimisation des contenus, le netlinking et le SEO local, nous vous aidons à attirer un trafic qualifié et à améliorer durablement votre positionnement. Suivi régulier, transparence des résultats et accompagnement sur mesure sont au cœur de notre démarche pour faire de votre présence en ligne un véritable levier de croissance.</p>
+            <p className="max-w-[1400px]">Our SEO service is designed to optimize your website’s visibility on search engines like Google. Through a personalized strategy that includes technical audits, content optimization, link building, and local SEO, we help you attract qualified traffic and achieve sustainable improvements in your rankings. Regular monitoring, transparent results, and tailored support are at the heart of our approach—turning your online presence into a real growth driver.</p>
           </section>
 
           <WSSContact />

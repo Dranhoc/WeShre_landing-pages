@@ -108,24 +108,21 @@
     &:not(.btn-close)::after {
       position: absolute;
       content: "";
-      top: -8px;
-      left: -20px;
-      width: calc(100% + 40px);
-      height: calc(100% + 16px);
-      border: 1px solid var(--primary-color);
+      top: 0px;
+      left: -8px;
+      width: calc(100% + 16px);
+      height: calc(100%);
+      border: 2px solid var(--primary-color);
+      clip-path: polygon(0% 0%, 0% 100%, 8% 100%, 8% 0, 92% 0, 92% 100%, 100% 100%, 100% 0%);
       z-index: -1;
       scale: 0;
       opacity: 0;
       transition:
         opacity 0.3s ease,
-        scale 0.3s ease,
-        background-color 2s ease;
-      background-color: transparent;
-      @apply backdrop-blur-3xl;
+        scale 0.3s ease;
     }
     &:hover::after,
     &:focus::after {
-      background-color: rgba(130, 130, 130, 0.066);
       scale: 1;
       opacity: 1;
       outline: none;
@@ -164,7 +161,7 @@
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-    padding-top: 88px; //header-height
+    // padding-top: 88px; //header-height
     animation: fadeIn 0.5s ease;
 
     p {
@@ -204,9 +201,9 @@
       width: 100%;
       max-width: 1440px;
       padding-top: 200px;
-      padding-bottom: 200px;
-      height: calc(100vh - 88px);
-      max-height: 1000px;
+      padding-bottom: 300px;
+      height: calc(100vh);
+      max-height: 1300px;
       text-align: center;
 
       h1 {
@@ -222,17 +219,17 @@
       p {
         position: absolute;
         left: calc(50% - 20px);
-        bottom: calc(50% - 40px);
+        bottom: calc(50%);
         font-size: 12px;
         @apply font-fira;
         @screen lg {
           left: calc(50% + 30px);
           font-size: 20px;
-          bottom: calc(50% - 60px);
+          bottom: calc(50% - 20px);
         }
       }
       .decor-blur {
-        top: calc(50% - 100px);
+        top: calc(50% - 200px);
         scale: 0.7;
         @screen md {
           // top: calc(50% - 100px);
@@ -683,8 +680,8 @@
     .s-grow {
       .title {
         max-width: 1200px;
-        margin-top: 150px;
-        @apply mt-60 sm:mt-100 lg:mt-150;
+        padding-top: 90px;
+        @apply mt-80 sm:mt-100 lg:mt-150;
         h2 {
           line-height: 1.3;
           @apply text-[36px] tracking-[-3px] sm:text-60 sm:tracking-[-5px]  lg:text-[85px] lg:tracking-[-7px] xl:text-[117px];
@@ -692,7 +689,7 @@
         .grow {
           line-height: 0.7;
           margin-bottom: 120px;
-          @apply flex items-end gap-15 sm:gap-25 lg:gap-40 lg:mb-70;
+          @apply flex items-end gap-15 sm:gap-25 lg:gap-40 lg:mb-80;
           svg {
             @apply w-20 h-20 sm:w-35 sm:h-35 lg:w-50 lg:h-50 xl:w-60 xl:h-60;
           }
@@ -705,12 +702,12 @@
 
     .s-whatwedo {
       &__title {
-        @apply my-120 lg:my-70 px-20 sm:px-60 text-[36px] tracking-[-3px] sm:text-[48px] sm:tracking-[-4px];
+        @apply my-100 lg:mt-120 lg:mb-180 px-20 sm:px-60 text-[36px] tracking-[-3px] sm:text-[48px] sm:tracking-[-4px];
       }
       &__content {
         display: flex;
         gap: 8%;
-        margin-top: 120px;
+        margin-top: 60px;
         margin-bottom: 150px;
         @apply flex-col lg:flex-row lg:px-60;
 
