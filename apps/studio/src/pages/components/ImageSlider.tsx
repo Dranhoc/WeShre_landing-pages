@@ -170,7 +170,7 @@ const ImageSlider: React.FC = () => {
                   onClick={() => handleImageClick(position)}
                 >
                   <img
-                    src={`${baseURL}${image.url}`}
+                    src={image.url}
                     alt={image.name}
                     className="w-full h-full object-cover object-top"
                     draggable={false}

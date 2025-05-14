@@ -4,7 +4,7 @@ import WelcomeFooter from "@weshre/pages/components/WelcomeFooter"
 import WSSTextLoop from "./animations/WSSTextLoop";
 import { useScrollAnimation } from "@repo/hooks/useScrollAnimation";
 import ImageSlider from "./components/ImageSlider";
-import { baseURL } from "@/App";
+import WelcomeFooter from "@weshre/pages/components/WelcomeFooter";
 
 export default function WSStudio(){
 
@@ -91,7 +91,7 @@ export default function WSStudio(){
 
         <section className="s-capacity !p-0">
             <figure ref={ref3} className={`xl:block hidden ${isVisible3 ? 'animate-left-to-right' : 'opacity-0'}`}>
-              <img src={`${baseURL}/img/capacity-bg.png`} alt="Computer in background"/>
+              <img src="img/capacity-bg.png" alt="Computer in background"/>
             </figure>
 
             <div className="s-capacity__content">
@@ -107,7 +107,7 @@ export default function WSStudio(){
             </div>
 
             <figure className="xl:hidden">
-              <img src={`${baseURL}/img/capacity-bg.png`} alt="Computer in background"/>
+              <img src="img/capacity-bg.png" alt="Computer in background"/>
             </figure>
         </section>
 

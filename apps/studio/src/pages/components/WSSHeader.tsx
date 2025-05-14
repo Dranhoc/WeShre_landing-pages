@@ -2,7 +2,6 @@ import { ReactSVG } from "react-svg"
 import { Link} from "react-router-dom";
 import { useScrollToAnchor } from "@repo/hooks/useScrollToAnchor";
 import { useState, useEffect } from "react";
-import { baseURL, repoURL } from "@/App";
 
 export default function WSSHeader(){
   const { navigateToAnchor, scrollToElement } = useScrollToAnchor();
@@ -50,8 +49,8 @@ export default function WSSHeader(){
     <header className={`${visible ? '' : 'header-hidden'}`}>
 
       <div className="header-left">
-        <Link to={`${baseURL}`} className="logo m-0">
-          <ReactSVG src={`${baseURL}/svg/logo.svg`} />
+        <Link to="/" className="logo m-0">
+          <ReactSVG src="svg/logo.svg" />
           <h1>WeShre Studio</h1>
         </Link>
       </div>
@@ -60,19 +59,19 @@ export default function WSSHeader(){
       <nav className={`${isMenuOpen ? 'menu-open backdrop-mobile h-screen' : ''}`}>
 
         <button className="btn-header btn-close lg:hidden ml-auto mt-25 mb-60" onClick={() => {closeMenu();}}>
-          <ReactSVG src={`${baseURL}/svg/closeX.svg`} />
+          <ReactSVG src="svg/closeX.svg" />
         </button>
 
-        <Link className="btn-header" onClick={closeMenu} to={`${baseURL}services `}>Our services</Link>
+        <Link className="btn-header" onClick={closeMenu} to="services">Our services</Link>
 
         <button className="self-end btn-header" 
           onClick={() => {
-            navigateToAnchor(`${baseURL}#about-us`, { offset: 10 });
+            navigateToAnchor('#about-us', { offset: 10 });
             closeMenu();
           }}>About us
         </button>
 
-        <Link className="btn-header" onClick={closeMenu} to={`${repoURL}/weshre/`}>WeShre</Link>
+        <Link className="btn-header" onClick={closeMenu} to="https://weshre.com">WeShre</Link>
 
         <button
           className="btn-studio w-fit ml-auto mt-60 lg:!hidden"
@@ -80,7 +79,7 @@ export default function WSSHeader(){
             scrollToElement('contact', { offset: 40 });
             closeMenu();
           }}>
-          <span>Let's discuss</span><ReactSVG src={`${baseURL}/svg/double-chevron-right.svg`} />
+          <span>Let's discuss</span><ReactSVG src="svg/double-chevron-right.svg" />
         </button>
 
       </nav>
@@ -91,12 +90,12 @@ export default function WSSHeader(){
           className="btn-studio !hidden lg:!flex"
           onClick={() => scrollToElement('contact', { offset: 40 })}>
           <span>Let's discuss</span>
-          <ReactSVG src={`${baseURL}/svg/double-chevron-right.svg`} />
+          <ReactSVG src="svg/double-chevron-right.svg" />
         </button>
         <button
           className="lg:hidden ml-auto"
           onClick={toggleMenu}>
-          <ReactSVG src={`${baseURL}/svg/burger.svg`} />
+          <ReactSVG src="svg/burger.svg" />
         </button>
       </div>
 
