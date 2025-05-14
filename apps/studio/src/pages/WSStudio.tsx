@@ -45,9 +45,6 @@ export default function WSStudio(){
 
   return(
     <>
-    <div className='page-studio'>
-      <WSSHeader />
-
       <main className="main-studio">
 
         <section className="s-title">
@@ -80,7 +77,7 @@ export default function WSStudio(){
             <div className="blob-red"></div>
             <h3>Our Philosophy</h3>
           </div>
-          <div className={`s-philosophy__text ${isVisible ? 'animate-right-to-left' : 'opacity-0'}`}>
+          <div className={`s-philosophy__text ${isVisible ? 'animate-right-to-left' : 'opacity-0'} backdrop-blur-md`}>
             <p>WeShre Studio was born inside WeShre, our own social event platform — so we know what it’s like to build something from the ground up.
             We’re not just service providers, we’re creators too. That’s why we understand your challenges, speak your language, and design with your goals in mind.
             We build with the same care and energy we put into our own product — because we’ve been in your shoes.
@@ -172,9 +169,6 @@ export default function WSStudio(){
         <WSSContact />
 
       </main>
-
-      <WelcomeFooter />
-    </div>
     </>
   )
 }

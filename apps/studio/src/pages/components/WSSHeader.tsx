@@ -3,9 +3,13 @@ import { Link} from "react-router-dom";
 import { useScrollToAnchor } from "@repo/hooks/useScrollToAnchor";
 import { useState, useEffect } from "react";
 
-export default function WSSHeader(){
+interface WSSHeaderProps {
+  isMenuOpen: boolean;
+  setIsMenuOpen: React.Dispatch<React.SetStateAction<boolean>>;
+}
+
+export default function WSSHeader({ isMenuOpen, setIsMenuOpen }: WSSHeaderProps) {
   const { navigateToAnchor, scrollToElement } = useScrollToAnchor();
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [prevScrollPos, setPrevScrollPos] = useState(0);
   const [visible, setVisible] = useState(true);
   
@@ -18,15 +22,8 @@ export default function WSSHeader(){
   };
   
   useEffect(() => {
-    if (isMenuOpen) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = 'unset';
-    }
-    
-    return () => {
-      document.body.style.overflow = 'unset';
-    };
+    document.body.style.overflow = isMenuOpen ? 'hidden' : 'unset';
+    return () => { document.body.style.overflow = 'unset'; };
   }, [isMenuOpen]);
   
   useEffect(() => {
@@ -48,7 +45,7 @@ export default function WSSHeader(){
   return (
     <header className={`${visible ? '' : 'header-hidden'}`}>
 
-      <div className="header-left">
+      <div className="header-left !z-[4]">
         <Link to="/" className="logo m-0">
           <ReactSVG src="svg/logo.svg" />
           <h1>WeShre Studio</h1>
@@ -56,13 +53,13 @@ export default function WSSHeader(){
       </div>
 
 
-      <nav className={`${isMenuOpen ? 'menu-open backdrop-mobile h-screen' : ''}`}>
+      <nav className={`${isMenuOpen ? 'menu-open h-screen' : ''}`}>
 
         <button className="btn-header btn-close lg:hidden ml-auto mt-25 mb-60" onClick={() => {closeMenu();}}>
           <ReactSVG src="svg/closeX.svg" />
         </button>
 
-        <Link className="btn-header" onClick={closeMenu} to="services">Our services</Link>
+        <Link className="btn-header" onClick={closeMenu} to="/services">Our services</Link>
 
         <button className="self-end btn-header" 
           onClick={() => {
@@ -93,7 +90,7 @@ export default function WSSHeader(){
           <ReactSVG src="svg/double-chevron-right.svg" />
         </button>
         <button
-          className="lg:hidden ml-auto"
+          className="lg:hidden ml-auto btn-burger"
           onClick={toggleMenu}>
           <ReactSVG src="svg/burger.svg" />
         </button>

@@ -1,5 +1,5 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
-import WelcomeLayout from '@/layouts/WelcomeLayout';
+import StudioLayout from '@/layouts/StudioLayout';
 
 import '@repo/scss/index.scss';
 import './assets/scss/_ws-studio.scss';
@@ -10,7 +10,7 @@ function App() {
   return (
         <BrowserRouter basename={import.meta.env.BASE_URL}>
           <Routes>
-            <Route path="/"element={<WelcomeLayout />} >
+            <Route path="/"element={<StudioLayout />} >
               <Route index element={<WSStudio />} />
               <Route path="services" element={<WSSServices/>}/>
             </Route>

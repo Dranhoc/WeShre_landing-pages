@@ -1,6 +1,4 @@
 import WSSContact from "./components/WSSContact";
-import WelcomeFooter from "@weshre/pages/components/WelcomeFooter"
-import WSSHeader from "./components/WSSHeader";
 import { ReactSVG } from "react-svg";
 import { useScrollAnimation } from "@repo/hooks/useScrollAnimation";
 
@@ -28,24 +26,22 @@ export default function WSSServices(){
   });
 
   return(
-    <div className="page-studio">
-      <WSSHeader />
-
+    <>
         <main className="main-studio">
           <section className="s-grow">
             <div className="title">
               <h2><span className="animate-cascade-opacity">Design.</span>
               <span className="animate-cascade-opacity animate-cascade-opacity--1">Build.</span>
               <span className="animate-cascade-opacity animate-cascade-opacity--2">Launch.</span></h2>
-              <h2 className="grow animate-cascade-opacity animate-cascade-opacity--3">Grow <ReactSVG src={`/svg/grow-arrow.svg`} /></h2>
+              <h2 className="grow animate-cascade-opacity animate-cascade-opacity--3">Grow <ReactSVG src={`svg/grow-arrow.svg`} /></h2>
             </div>
             <p>WeShre Studio is your creative tech partner — from the first sketch to the final line of code. We offer a full range of services to help you launch fast, scale smart, and stand out online.</p>
           </section>
 
           <section className="s-whatwedo !p-0">
-            <h3 className="my-120 lg:my-70 px-20 sm:px-60 !text-[36px] lg:!text-[48px]">What we do.</h3>
-            <div className="s-whatwedo__content">
-              <div ref={ref3} className={`title-rotate ${isVisible3 ? 'animate' : ''}`}>
+            <h3 className="s-whatwedo__title">What we do.</h3>
+            <div ref={ref3} className="s-whatwedo__content">
+              <div className={`title-rotate ${isVisible3 ? 'animate' : ''}`}>
                 <h4>Design&nbsp;UI&#8203;/UX</h4>
               </div>
               <div className="text">
@@ -85,11 +81,11 @@ export default function WSSServices(){
           </section>
 
           <section className="s-whatwedo !p-0">
-            <div className="s-whatwedo__content s-whatwedo__content--invert">
+            <div className="s-whatwedo__content s-whatwedo__content--invert " ref={ref2}>
               <div className="text">
                 <p>Your brand is your voice, your promise, and your first impression. We help you build an identity that stands out and connects. From logo design to full brand strategy, we create visual systems that reflect your mission, values, and audience. Whether you're just starting out or evolving your brand, we guide you through every stage — designing everything from your logo and color palette to pitch deck visuals and social media templates.</p>
               </div>
-              <div className={`title-rotate ${isVisible2 ? 'animate' : ''}`} ref={ref2}>
+              <div className={`title-rotate ${isVisible2 ? 'animate' : ''}`} >
                 <h4>Brand&nbsp;Identity</h4>
               </div>
             </div>
@@ -105,8 +101,6 @@ export default function WSSServices(){
           <WSSContact />
 
         </main>
-
-      <WelcomeFooter />
-    </div>
+    </>
   )
 }

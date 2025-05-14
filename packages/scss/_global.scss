@@ -194,28 +194,15 @@
   .backdrop,
   .backdrop-mobile {
     position: fixed;
-    display: none;
     inset: 0;
+    width: 100vw;
+    height: 100vh;
     z-index: 4;
-    @apply bg-black bg-opacity-50 backdrop-blur-sm;
-  }
-  @media (max-width: 1380px) {
-    .backdrop {
-      display: block;
-    }
-  }
-  .header-mobile {
-    display: flex;
-    justify-content: space-between;
-  }
-  .header-mobile,
-  .backdrop-mobile,
-  .hr-mobile {
-    @media (min-width: 767px) {
-      display: none;
-    }
+    background-color: #191917b1;
+    @apply backdrop-blur-xl;
   }
 }
+
 .logo {
   @apply flex gap-8 items-center;
 
