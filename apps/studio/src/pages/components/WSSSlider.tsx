@@ -3,22 +3,22 @@ import WSSSlide from "./WSSSlide";
 
 const initialTeam = [
   {
-    picture: "/studio/img/hugo.jpg",
+    picture: `/img/hugo.jpg`,
     name: "Hugo Simon",
     description: "At WeShre Studio, our team brings together creative UI/UX designers and skilled front-end and back-end developers."
   },
   {
-    picture: "/studio/img/christophe.jpg",
+    picture: `/img/christophe.jpg`,
     name: "Christophe Leroy",
     description: "Le meilleur, en toute humilité"
   },
   {
-    picture: "/studio/img/dummies/profilepic02.jpg",
+    picture: `/img/dummies/profilepic02.jpg`,
     name: "Julien Leclercq",
     description: "CTO@Weshre"
   },
   {
-    picture: "/studio/img/dummies/profilepic03.jpg",
+    picture: `/img/dummies/profilepic03.jpg`,
     name: "Barnabé",
     description: "Pas sûr que ce soit lui mais BG quand même"
   }

@@ -1,3 +1,4 @@
+import { baseURL } from '@/App';
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 
@@ -18,7 +19,7 @@ const Welcome: React.FC<WelcomeProps> = () => {
         </div>
         <figure className="welcome__picture">
           <div className="decor-blur"></div>
-          <img src="/studio/img/welcome-bg-iphone.png" alt="Smartphone Banger Party" />
+          <img src={`${baseURL}/img/welcome-bg-iphone.png`} alt="Smartphone Banger Party" />
         </figure>
       </div>
 

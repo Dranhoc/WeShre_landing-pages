@@ -16,7 +16,15 @@ const selectedApps = appFilter ? [appFilter] : apps;
 
 async function buildApp(app: string) {
   console.log(`🚧 Building ${app}...`);
-  execSync(`turbo run build --filter=${app}`, { stdio: 'inherit' });
+  execSync(`turbo run build --filter=${app}`, {
+    stdio: 'inherit',
+    env: {
+      ...process.env,
+      REPO_NAME: 'landing-pages',
+      APP_NAME: app,
+    },
+  });
+  
 }
 
 async function copyDist(app: string) {
@@ -63,7 +71,7 @@ async function main() {
     await copyDist(app);
   }
 
-  // await deployToGitHubPages();
+  await deployToGitHubPages();
 }
 
 main().catch((err) => {

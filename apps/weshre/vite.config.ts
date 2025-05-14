@@ -3,8 +3,11 @@ import path from "path";
 import { defineConfig } from "vite";
 
 export default defineConfig({
-  base: "/weshre/",
+  base: `/landing-pages/weshre/`,
   plugins: [react()],
+  build: {
+    target: "esnext",
+  },
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),

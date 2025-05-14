@@ -1,7 +1,7 @@
 {
   "name": "weshre-landing-pages",
   "private": true,
-  "homepage": "/weshre/",
+  "homepage": "landing-pages/weshre/",
   "scripts": {
     "build": "turbo run build",
     "dev": "turbo run dev",

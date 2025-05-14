@@ -4,6 +4,7 @@ import App from './App.tsx';
 import './i18n';
 import '@repo/scss/index.scss';
 
+
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <App />

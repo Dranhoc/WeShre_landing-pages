@@ -7,15 +7,18 @@ import Privacy from './pages/Privacy';
 import Cookies from './pages/Cookies';
 import Terms from './pages/Terms';
 
+export const baseURL = import.meta.env.BASE_URL;
+export const repoURL = baseURL.split('/')[0];
+
 function App() {
   return (
         <BrowserRouter>
           <Routes>
-            <Route path="/weshre" element={<WelcomeLayout />} >
+            <Route path={`${baseURL}`} element={<WelcomeLayout />} >
               <Route index element={<Welcome />} />
-              <Route path="/weshre/privacy" element={<Privacy />} />
-              <Route path="/weshre/cookies" element={<Cookies />} />
-              <Route path="weshre/terms" element={<Terms />} />
+              <Route path={`${baseURL}privacy`} element={<Privacy />} />
+              <Route path={`${baseURL}cookies`} element={<Cookies />} />
+              <Route path={`${baseURL}terms`} element={<Terms />} />
             </Route>
           </Routes>
         </BrowserRouter>
