@@ -3,7 +3,6 @@ import WelcomeFooter from "@weshre/pages/components/WelcomeFooter"
 import WSSHeader from "./components/WSSHeader";
 import { ReactSVG } from "react-svg";
 import { useScrollAnimation } from "@repo/hooks/useScrollAnimation";
-import { baseURL } from "@/App";
 
 export default function WSSServices(){
 
@@ -38,7 +37,7 @@ export default function WSSServices(){
               <h2><span className="animate-cascade-opacity">Design.</span>
               <span className="animate-cascade-opacity animate-cascade-opacity--1">Build.</span>
               <span className="animate-cascade-opacity animate-cascade-opacity--2">Launch.</span></h2>
-              <h2 className="grow animate-cascade-opacity animate-cascade-opacity--3">Grow <ReactSVG src={`${baseURL}/svg/grow-arrow.svg`} /></h2>
+              <h2 className="grow animate-cascade-opacity animate-cascade-opacity--3">Grow <ReactSVG src={`/svg/grow-arrow.svg`} /></h2>
             </div>
             <p>WeShre Studio is your creative tech partner — from the first sketch to the final line of code. We offer a full range of services to help you launch fast, scale smart, and stand out online.</p>
           </section>

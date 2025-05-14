@@ -1,5 +1,4 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { baseURL } from "@/App";
 
 interface ImageData {
   url: string;
