@@ -55,7 +55,7 @@ export default {
       },
     },
     fontFamily: {
-      montserrat: ["Montserrat", "sans serif"],
+      montserrat: ["Montserrat", "sans-serif"],
       fira: ["Fira Code", "monospace"],
     },
     fontSize: {
