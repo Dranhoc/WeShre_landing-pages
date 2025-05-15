@@ -160,9 +160,11 @@ export default function WSStudio(){
 
               Once everything is tested and polished, we handle deployment and support you through a smooth launch.</p>
           </div>
+          <h3>Meet the team.</h3>
         </section>
 
         <div id="about-us">
+
           <ImageSlider />
         </div>
 

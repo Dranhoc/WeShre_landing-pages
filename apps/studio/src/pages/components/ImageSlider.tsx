@@ -9,12 +9,12 @@ interface ImageData {
 const images: ImageData[] = [
   { url: 'img/hugo.jpg', name: 'Barnabé Dardenne', description: 'Sales representative' },
   { url: 'img/christophe.jpg', name: 'Hugo Simon', description: 'Project manager and web designer' },
-  { url: 'img/dummies/profilepic02.jpg', name: 'Christophe Leroy', description: 'Front-end developer' },
-  { url: 'img/dummies/profilepic03.jpg', name: 'Julien Leclercq', description: 'Back-end developer' },
+  { url: 'img/julien.png', name: 'Christophe Leroy', description: 'Front-end developer' },
+  { url: 'img/barnabe.png', name: 'Julien Leclercq', description: 'Back-end developer' },
   { url: 'img/hugo.jpg', name: 'Barnabé Dardenne', description: 'Sales Representative' },
   { url: 'img/christophe.jpg', name: 'Hugo Simon', description: 'Project manager and web designer' },
-  { url: 'img/dummies/profilepic02.jpg', name: 'Christophe Leroy', description: 'Front-end developer' },
-  { url: 'img/dummies/profilepic03.jpg', name: 'Julien Leclerq', description: 'Back-end developer' },
+  { url: 'img/julien.png', name: 'Christophe Leroy', description: 'Front-end developer' },
+  { url: 'img/barnabe.png', name: 'Julien Leclerq', description: 'Back-end developer' },
 ];
 
 const getResponsiveConfig = () => {
