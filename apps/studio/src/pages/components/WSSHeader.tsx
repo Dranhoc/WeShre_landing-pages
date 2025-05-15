@@ -63,7 +63,7 @@ export default function WSSHeader({ isMenuOpen, setIsMenuOpen }: WSSHeaderProps)
 
         <button className="self-end btn-header" 
           onClick={() => {
-            navigateToAnchor('#about-us', { offset: 10 });
+            navigateToAnchor('/#about-us', { offset: 10 });
             closeMenu();
           }}>About us
         </button>

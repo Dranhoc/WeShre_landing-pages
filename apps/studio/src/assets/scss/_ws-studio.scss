@@ -201,7 +201,7 @@
       width: 100%;
       max-width: 1440px;
       padding-top: 200px;
-      padding-bottom: 300px;
+      padding-bottom: 250px;
       height: calc(100vh);
       max-height: 1300px;
       text-align: center;
@@ -218,22 +218,22 @@
 
       p {
         position: absolute;
-        left: calc(50% - 20px);
-        bottom: calc(50%);
-        font-size: 12px;
+        left: calc(50% - 10px);
+        bottom: calc(50% - 18px);
+        font-size: 14px;
         @apply font-fira;
         @screen lg {
           left: calc(50% + 30px);
           font-size: 20px;
-          bottom: calc(50% - 20px);
+          bottom: calc(50% - 28px);
         }
       }
       .decor-blur {
-        top: calc(50% - 200px);
-        scale: 0.7;
-        @screen md {
+        top: calc(50% - 170px);
+        scale: 0.6;
+        @screen lg {
           // top: calc(50% - 100px);
-          scale: 1;
+          scale: 0.9;
         }
       }
     }
