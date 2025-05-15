@@ -3,7 +3,7 @@ import path from "path";
 import { defineConfig } from "vite";
 
 export default defineConfig({
-  base: `/landing-pages/weshre/`,
+  base: `/public-weshre/`,
   plugins: [react()],
   build: {
     target: "esnext",
