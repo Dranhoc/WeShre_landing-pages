@@ -706,17 +706,15 @@
       }
       &__content {
         display: flex;
-        gap: 8%;
-        margin-top: 60px;
-        margin-bottom: 150px;
-        @apply flex-col lg:flex-row lg:px-60;
+        gap: 60px;
+        margin-block: 60px;
+        @apply flex-col lg:flex-row lg:px-60 lg:mb-150 lg:mt-0 lg:gap-80;
 
         .title-rotate {
           display: flex;
           align-items: center;
           width: 100%;
           padding-block: 50px;
-          margin-bottom: 80px;
           background-color: #8eff84;
           clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
           opacity: 0;
@@ -727,7 +725,7 @@
             clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
             opacity: 1;
           }
-          @apply pl-20 sm:pl-60;
+          @apply pl-20 sm:pl-60 lg:mb-80;
           @screen lg {
             width: 243px;
             height: 479px;
@@ -751,18 +749,17 @@
         }
 
         .text {
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          @apply px-20 sm:px-60;
+          // margin-block: auto;
+          @apply px-20 sm:px-60 lg:px-0 lg:my-auto;
         }
         p {
           font-size: 20px;
-          @apply lg:text-[24px] xl:text-[28px] lg:text-justify lg:max-w-[800px] lg:mx-auto;
+          @apply lg:text-[24px] xl:text-[28px] lg:text-justify lg:max-w-[1030px] lg:mx-auto;
         }
 
         &--invert {
           justify-content: flex-end;
+          @apply lg:my-[200px];
           .title-rotate {
             background-color: #74c8ff;
           }
@@ -783,7 +780,7 @@
         display: flex;
         flex-direction: column;
         grid-template-columns: 1fr 1fr;
-        gap: 30px;
+        gap: 40px;
         @apply xl:grid;
 
         .title {
@@ -854,7 +851,7 @@
           }
           p {
             text-align: justify;
-            @apply text-16 sm:text-20 xl:text-[26px];
+            @apply text-16 sm:text-20;
           }
         }
       }
@@ -866,14 +863,14 @@
         padding-block: 50px;
         background-color: #ff6363;
         color: black;
-        margin-bottom: 80px;
+        margin-bottom: 60px;
         opacity: 0;
         transition: opacity 1s ease;
         letter-spacing: -3px !important;
         &.animate {
           opacity: 1;
         }
-        @apply w-full lg:w-fit lg:ml-60 text-[36px] lg:text-[64px] lg:tracking-[-5.1px] px-20 sm:px-60 lg:px-50;
+        @apply w-full lg:w-fit lg:ml-60 text-[36px] lg:text-[64px] lg:tracking-[-5.1px] px-20 sm:px-60 lg:px-50 lg:mb-80;
       }
       p {
         @apply lg:text-justify px-20 sm:px-60;

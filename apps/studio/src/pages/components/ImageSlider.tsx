@@ -41,7 +41,7 @@ const getResponsiveConfig = () => {
   //   };
   } else {
     return {
-      widths: [20, 40, 20, 15, 15, 15, 15, 15],
+      widths: [20, 30, 20, 15, 15, 15, 15, 15],
       gap: 1,
       startLeft: -18
     };
@@ -141,7 +141,8 @@ const ImageSlider: React.FC = () => {
   };
 
   return (
-    <div className="relative w-full h-[70vw] md:h-[60vw] lg:h-[45vw] 2xl:h-[40vw] max-w-[2560px]">
+    <div className="relative w-full h-[70vw] md:h-[60vw] lg:h-[30vw] 2xl:h-[30vw] max-w-[2560px] lg:pl-100">
+     {/* <div className="relative w-full h-[600px]"> */}
       <div className="h-full relative">
         <div 
           ref={containerRef}
@@ -159,7 +160,7 @@ const ImageSlider: React.FC = () => {
                   style={{
                     left: `${zone.left}vw`,
                     width: `${zone.width}vw`,
-                    aspectRatio: '625/693',
+                    aspectRatio: '6.5/7',
                     transform: `translateX(${dragOffset * 0.5}px)`,
                     opacity: isVisible && zone.width > 0 ? 1 : 0,
                     visibility: isVisible && zone.width > 0 ? 'visible' : 'hidden',
@@ -176,8 +177,8 @@ const ImageSlider: React.FC = () => {
                   />
                   
                   {position.zoneIndex === 2 && (
-                    <div className='flex flex-col h-full justify-end'>
-                      <h5 className=" text-white text-14 md:text-[24px] font-bold pb-5">
+                    <div className='flex flex-col h-full lg:h-[11vw] lg:pb-5 justify-end'>
+                      <h5 className="text-14 md:text-[24px] font-bold pb-5">
                         {image.name}
                       </h5>
                       

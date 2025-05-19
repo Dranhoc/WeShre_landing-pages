@@ -68,7 +68,7 @@ export default function WSSServices(){
               </div>
 
               <div className="card">
-                <h4>Content Management System (CMS)</h4>
+                <h4>Content Management System</h4>
                 <p>Alongside your website, we build a dedicated admin interface that gives you full control over your content — no coding, no technical knowledge required. Whether you need to update text, publish blog posts, manage images, or edit product listings, our custom dashboard is designed to match exactly what you need. It’s clean, intuitive, and tailored to your workflow, so you can keep your site up to date without ever having to rely on a developer.</p>
               </div>
 
@@ -84,6 +84,7 @@ export default function WSSServices(){
             <div ref={ref2} className="s-whatwedo__content s-whatwedo__content--invert ">
               <div className="text">
                 <p>Your brand is your voice, your promise, and your first impression. We help you build an identity that stands out and connects. From logo design to full brand strategy, we create visual systems that reflect your mission, values, and audience. Whether you're just starting out or evolving your brand, we guide you through every stage — designing everything from your logo and color palette to pitch deck visuals and social media templates.</p>
+                <p>We're proud to partner with Global Design, whose expertise in logo creation, object design, and video production enriches our creative offering. Together, we craft brand experiences that are not only visually compelling but also deeply aligned with your mission and goals.</p>
               </div>
               <div className={`title-rotate ${isVisible2 ? 'animate' : ''}`} >
                 <h4>Brand&nbsp;Identity</h4>
