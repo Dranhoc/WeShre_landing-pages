@@ -749,12 +749,11 @@
         }
 
         .text {
-          // margin-block: auto;
           @apply px-20 sm:px-60 lg:px-0 lg:my-auto;
         }
         p {
           font-size: 20px;
-          @apply lg:text-[24px] xl:text-[28px] lg:text-justify lg:max-w-[1030px] lg:mx-auto;
+          @apply lg:text-[24px] lg:text-justify lg:max-w-[1030px] lg:mx-auto;
         }
 
         &--invert {
