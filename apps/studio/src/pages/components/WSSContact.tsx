@@ -59,11 +59,6 @@ export default function WSSContact() {
             <ReactSVG src="svg/big-arrow.svg" />
             hello@weshre.studio.com
           </a>
-          <ul>
-            <li>WeShre SRL</li>
-            <li>Rue des acacias 19, 4000 Liège,</li>
-            <li>Belgique </li>
-          </ul>
         </div>
 
         <div className="s-contact__form">

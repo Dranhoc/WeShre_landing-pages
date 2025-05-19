@@ -1,9 +1,10 @@
 import WSSContact from "./components/WSSContact";
-import WSSHeader from "./components/WSSHeader";
 import WSSTextLoop from "./animations/WSSTextLoop";
 import { useScrollAnimation } from "@repo/hooks/useScrollAnimation";
 import ImageSlider from "./components/ImageSlider";
-import WelcomeFooter from "@weshre/pages/components/WelcomeFooter";
+import { ReactSVG } from "react-svg";
+import { Link } from "react-router-dom";
+
 
 export default function WSStudio(){
 
@@ -160,6 +161,11 @@ export default function WSStudio(){
 
               Once everything is tested and polished, we handle deployment and support you through a smooth launch.</p>
           </div>
+            <Link
+              className="btn-studio w-fit mx-auto mb-80" to="services">
+              <span>See our services</span>
+              <ReactSVG src="svg/double-chevron-right.svg" />
+            </Link>
           <h3>Meet the team.</h3>
         </section>
 
