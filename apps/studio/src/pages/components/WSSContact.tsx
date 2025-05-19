@@ -26,7 +26,7 @@ export default function WSSContact() {
     handleInvalid,
     handleInput: handleInputValidation
   } = useContactForm({
-    accessKey: '8d7d9443-80d7-4017-9e58-8c3c2a91eafc',
+    accessKey: '481ae37f-4f16-4fad-a5bf-98ef3bc7f62d',
     onSuccess: () => {
       console.log('Message has been sent successfuly');
     },
@@ -55,9 +55,9 @@ export default function WSSContact() {
             If you have a question, need support, or just want to say hello, feel free to drop us an email below.
             But if you're reaching out about a new project, go ahead and fill out the form and we'll get back to you with details on how we can bring your idea to life.
           </p>
-          <a href="mailto:hello@weshre.studio.com" className="">
+          <a href="mailto:studio@weshre.com">
             <ReactSVG src="svg/big-arrow.svg" />
-            hello@weshre.studio.com
+            studio@weshre.com
           </a>
         </div>
 
