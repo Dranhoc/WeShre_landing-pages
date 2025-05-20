@@ -16,7 +16,7 @@ export default function LoginHeader({ currentView, onSignInClick, onSignUpClick 
     <header className="welcome-header">
 
       <Link className="w-[350px] logo m-0" to="/">
-        <ReactSVG src="svg/logo.svg" />
+        <ReactSVG src="/svg/logo.svg" />
         <h1>WeShre</h1>
       </Link>
 
