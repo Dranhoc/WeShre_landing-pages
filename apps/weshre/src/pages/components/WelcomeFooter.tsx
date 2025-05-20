@@ -34,26 +34,26 @@ export default function LoginFooter() {
         <div className="f-content__links">
           {isStudioPage && (
             <Link to="/" className="logo" onClick={handleLogoClick}>
-              <ReactSVG src="svg/logo.svg" />
+              <ReactSVG src="/svg/logo.svg" />
               <h1>WeShre Studio</h1>
             </Link>
           )}
           {!isStudioPage && (
             <Link to="/" className="logo" onClick={handleLogoClick}>
-              <ReactSVG src="svg/logo.svg" />
+              <ReactSVG src="/svg/logo.svg" />
               <h1>WeShre</h1>
             </Link>
           )}
           <Link to="https://www.weshre.com" target="_blank">What's WeShre</Link>
-          <Link to="cookies">Cookies</Link>
-          <Link to="terms">Terms</Link>
-          <Link to="privacy">Privacy</Link>
+          <Link to="/cookies/">Cookies</Link>
+          <Link to="/terms/">Terms</Link>
+          <Link to="/privacy/">Privacy</Link>
         </div>
         <div className="f-content__socials">
-          <a href="mailto:info@weshre.com"><ReactSVG src="svg/socials/email.svg" /></a>
-          <a href="https://be.linkedin.com/company/weshre" target="_blank"><ReactSVG src="svg/socials/linkedin.svg" /></a>
-          <a href="https://www.instagram.com/we.shre/" target="_blank"><ReactSVG src="svg/socials/instagram.svg" /></a>
-          <a href="https://www.facebook.com/weshre/" target="_blank"><ReactSVG src="svg/socials/facebook.svg" /></a>
+          <a href="mailto:info@weshre.com"><ReactSVG src="/svg/socials/email.svg" /></a>
+          <a href="https://be.linkedin.com/company/weshre" target="_blank"><ReactSVG src="/svg/socials/linkedin.svg" /></a>
+          <a href="https://www.instagram.com/we.shre/" target="_blank"><ReactSVG src="/svg/socials/instagram.svg" /></a>
+          <a href="https://www.facebook.com/weshre/" target="_blank"><ReactSVG src="/svg/socials/facebook.svg" /></a>
         </div>
       </div>
     </footer>
