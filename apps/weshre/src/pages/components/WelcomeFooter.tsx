@@ -45,9 +45,9 @@ export default function LoginFooter() {
             </Link>
           )}
           <Link to="https://www.weshre.com" target="_blank">What's WeShre</Link>
-          <Link to="/cookies">Cookies</Link>
-          <Link to="/terms">Terms</Link>
-          <Link to="/privacy">Privacy</Link>
+          <Link to="/cookies/">Cookies</Link>
+          <Link to="/terms/">Terms</Link>
+          <Link to="/privacy/">Privacy</Link>
         </div>
         <div className="f-content__socials">
           <a href="mailto:info@weshre.com"><ReactSVG src="/svg/socials/email.svg" /></a>

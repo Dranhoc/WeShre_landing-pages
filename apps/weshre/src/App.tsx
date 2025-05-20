@@ -23,9 +23,9 @@ function App() {
           <Routes>
             <Route path="/" element={<WelcomeLayout />} >
               <Route index element={<Welcome />} />
-              <Route path="privacy" element={<Privacy />} />
-              <Route path="cookies" element={<Cookies />} />
-              <Route path="terms" element={<Terms />} />
+              <Route path="privacy/" element={<Privacy />} />
+              <Route path="cookies/" element={<Cookies />} />
+              <Route path="terms/" element={<Terms />} />
             </Route>
           </Routes>
         </BrowserRouter>
