@@ -34,7 +34,7 @@ async function prerenderApp() {
     const renderedRoutes = await prerenderer.renderRoutes(routes);
 
     // Créer le dossier public-weshre
-    const publicWeshreDir = path.join(distPath, "public-weshre");
+    const publicWeshreDir = path.join(distPath, "/");
     if (!fs.existsSync(publicWeshreDir)) {
       fs.mkdirSync(publicWeshreDir, { recursive: true });
     }
