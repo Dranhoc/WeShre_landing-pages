@@ -166,14 +166,10 @@ export default function WSStudio(){
               <span>See our services</span>
               <ReactSVG src="svg/double-chevron-right.svg" />
             </Link>
-          <h3>Meet the team.</h3>
+          <h3 id="about-us">Meet the team.</h3>
         </section>
 
-        <div id="about-us">
-
-          <ImageSlider />
-        </div>
-
+        <ImageSlider />
         <WSSContact />
 
       </main>
