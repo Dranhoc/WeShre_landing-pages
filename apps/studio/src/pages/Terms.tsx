@@ -1,8 +1,14 @@
+import { Helmet } from "react-helmet-async";
 
 
 export default function Terms(){
   return(
     <>
+    <Helmet>
+      <title>WeShre Studio - Terms</title>
+      <meta name="description" content="Terms of services from WeShre Studio" />
+      <meta property="og:title" content="Terms - WeShre Studio" />
+    </Helmet>
 
     <main className="page-privacy">
       <div className="page-privacy__content">
