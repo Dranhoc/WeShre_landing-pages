@@ -10,8 +10,8 @@
     "format": "prettier --write \"**/*.{ts,tsx,md}\"",
     "check-types": "turbo run check-types",
     "deploy": "ts-node scripts/deploy.ts",
-    "clean": "rm -rf .gh-pages && rm -rf apps/**/dist && rm -rf packages/**/dist",
-    "clean:all": "clean && rm -rf node_modules && rm -rf yarn.lock && rm -rf apps/**/node_modules && rm -rf packages/**/node_modules && apps/**/.turbo"
+    "clean": "rm -rf apps/**/dist && rm -rf packages/**/dist",
+    "clean:all": "yarn clean && rm -rf node_modules && rm -rf yarn.lock && rm -rf apps/**/node_modules && rm -rf packages/**/node_modules && apps/**/.turbo"
   },
   "dependencies": {
     "@floating-ui/react": "^0.27.7",
@@ -19,6 +19,7 @@
     "i18next": "^24.2.2",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
+    "react-helmet-async": "^2.0.5",
     "react-i18next": "^15.4.0",
     "react-router-dom": "^7.1.5",
     "react-svg": "^16.3.0",
@@ -31,6 +32,8 @@
     "@types/react": "^18.3.18",
     "@types/react-dom": "^18.3.5",
     "@vitejs/plugin-react": "^4.3.4",
+    "@prerenderer/prerenderer": "^1.2.5",
+    "@prerenderer/renderer-puppeteer": "^1.2.4",
     "autoprefixer": "10",
     "eslint": "^9.17.0",
     "eslint-plugin-react-hooks": "^5.0.0",
@@ -46,7 +49,8 @@
     "turbo": "^2.5.3",
     "typescript": "5.8.2",
     "typescript-eslint": "^8.18.2",
-    "vite": "^6.0.5"
+    "vite": "^6.0.5",
+    "puppeteer": "^24.9.0"
   },
   "engines": {
     "node": ">=18"

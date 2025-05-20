@@ -1,6 +1,7 @@
 import WSSContact from "./components/WSSContact";
 import { ReactSVG } from "react-svg";
 import { useScrollAnimation } from "@repo/hooks/useScrollAnimation";
+import { Helmet } from "react-helmet-async";
 
 export default function WSSServices(){
 
@@ -27,13 +28,18 @@ export default function WSSServices(){
 
   return(
     <>
+      <Helmet>
+        <title>WeShre Studio - Services</title>
+        <meta name="description" content="Page de présentation des services de WeShre Studio" />
+        <meta property="og:title" content="WeShre Studio Services" />
+      </Helmet>
         <main className="main-studio">
           <section className="s-grow">
             <div className="title">
               <h2><span className="animate-cascade-opacity">Design.</span>
               <span className="animate-cascade-opacity animate-cascade-opacity--1">Build.</span>
               <span className="animate-cascade-opacity animate-cascade-opacity--2">Launch.</span></h2>
-              <h2 className="grow animate-cascade-opacity animate-cascade-opacity--3">Grow <ReactSVG src={`svg/grow-arrow.svg`} /></h2>
+              <h2 className="grow animate-cascade-opacity animate-cascade-opacity--3">Grow <ReactSVG src={`/svg/grow-arrow.svg`} /></h2>
             </div>
             <p>WeShre Studio is your creative tech partner — from the first sketch to the final line of code. We offer a full range of services to help you launch fast, scale smart, and stand out online.</p>
           </section>

@@ -1,8 +1,14 @@
+import { Helmet } from "react-helmet-async";
 
 
 export default function Cookies(){
   return(
     <>
+     <Helmet>
+      <title>WeShre Studio - Cookies</title>
+      <meta name="description" content="Explications sur les cookies" />
+      <meta property="og:title" content="Cookies - WeShre Studio" />
+    </Helmet>
     <main className="page-privacy">
       <div className="page-privacy__content">
 
