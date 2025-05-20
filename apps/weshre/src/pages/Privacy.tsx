@@ -1,11 +1,18 @@
 import WelcomeFooter from '@/pages/components/WelcomeFooter'
 import WelcomeHeader from '@/pages/components/WelcomeHeader'
+import { Helmet } from 'react-helmet-async'
 
 
 export default function Privacy(){
   return(
     
     <>
+    <Helmet>
+      <title>WeShre - Privacy</title>
+      <meta name="description" content="Charte de vie privée" />
+      <meta property="og:title" content="Privacy - WeShre" />
+    </Helmet>
+
     <WelcomeHeader />
     <main className="page-privacy">
       <div className="page-privacy__content">

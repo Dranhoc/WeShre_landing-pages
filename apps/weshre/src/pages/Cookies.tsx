@@ -1,10 +1,16 @@
 import WelcomeFooter from '@/pages/components/WelcomeFooter'
 import WelcomeHeader from '@/pages/components/WelcomeHeader'
+import { Helmet } from 'react-helmet-async'
 
 
 export default function Cookies(){
   return(
     <>
+     <Helmet>
+      <title>WeShre -Cookies</title>
+      <meta name="description" content="Explications sur les cookies" />
+      <meta property="og:title" content="Cookies - WeShre" />
+    </Helmet>
     <WelcomeHeader />
     <main className="page-privacy">
       <div className="page-privacy__content">
