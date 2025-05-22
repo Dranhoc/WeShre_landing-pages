@@ -2,8 +2,6 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { useEffect } from 'react';
 import StudioLayout from '@/layouts/StudioLayout';
 
-import '@repo/scss/index.scss';
-import './assets/scss/_ws-studio.scss';
 import WSStudio from './pages/WSStudio';
 import WSSServices from './pages/WSSServices';
 import Cookies from './pages/Cookies';

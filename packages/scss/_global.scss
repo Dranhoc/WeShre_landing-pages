@@ -220,3 +220,83 @@
     }
   }
 }
+
+.decor-blur {
+  position: absolute;
+  content: "";
+  top: 0;
+  left: calc(50% - 180px);
+  width: 450px;
+  height: 400px;
+  background-image: var(--weshre-gradient-right-left);
+  opacity: 1;
+  filter: blur(80px);
+  z-index: -1;
+  animation: blob 25s linear infinite;
+}
+
+.welcome-header {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  @apply py-20;
+
+  nav {
+    display: flex;
+    gap: 35px;
+  }
+}
+
+.welcome-footer {
+  padding-bottom: 50px;
+
+  .f-content {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+
+    @media (max-width: 1024px) {
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+    }
+
+    &__links {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      a,
+      button {
+        color: var(--secondary-color);
+        transition: color 0.2s;
+        @apply ease-smooth;
+      }
+      a:hover,
+      button:hover {
+        color: var(--primary-color);
+      }
+
+      @media (max-width: 1024px) {
+        flex-direction: column;
+        gap: 10px;
+        .logo {
+          margin: 0 42px 15px 0;
+        }
+      }
+    }
+
+    &__socials {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      a {
+        transition: filter 0.2s ease;
+      }
+      a:hover {
+        filter: var(--blue-filter);
+      }
+    }
+  }
+}
