@@ -1,13 +1,13 @@
 const features = [
   {
     img : '/img/feature-1.png',
-    title:'Feature 0', 
-    text:'Text 0'
+    title:'Lorem ipsum dolor sit, amet consectetur adipisicing elit.', 
+    text:'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Libero neque consequatur, ad et dignissimos officia ea necessitatibus quod rerum quibusdam! Tenetur fugit asperiores neque, commodi, atque tempora cupiditate non vero sint maxime architecto deserunt unde.'
   },
   {
     img : '/img/feature-1.png', 
-    title:'Feature 1', 
-    text:'Text 1'
+    title:'Lorem ipsum dolor sit amet consectetur.', 
+    text:'Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda vel, maiores libero sit quaerat voluptates mollitia! Voluptatum fuga excepturi itaque corrupti vero ullam facere beatae in inventore hic! Vel distinctio unde reiciendis, tempore quis totam. Cumque magnam doloremque cum natus.'
   },
   {
     img : '/img/feature-1.png', 
@@ -19,6 +19,7 @@ const features = [
 export default function DiscoverFeature({ index }: { index: number }) {
   return (
     <>
+    
       <div className="s-discover__feature">
         <img src={features[index].img} alt="" loading="lazy" />
         <div className="s-discover__content">

@@ -2,6 +2,9 @@ import { useTranslation } from 'react-i18next';
 import { Helmet } from 'react-helmet-async'
 import DiscoverFeature from './components/DiscoverFeature';
 import { useState } from 'react';
+import { HorizontalGallery } from './components/HorizontalGallery';
+import HorizontalScrollSection from './components/HorizontalScrollSection'
+import HomeSlider from './components/HomeSlider';
 
 
 export default function Home(){
@@ -41,17 +44,12 @@ export default function Home(){
         <img src="/img/background-hero.png" alt="" role="presentation" loading='lazy' />
       </section>
 
-      <section className="s-horizontal">
-        <h3 className='title'>Discover WeShre</h3>
-        <div className="s-horizontal__gallery">
-          <div>
-            <figure>
-              <img src="" alt="" />
-            </figure>
-            <p>All-in-one tool for all types of events</p>
-          </div>
-        </div>
-      </section>
+      <div className="s-horizontal px-20 sm:px-60" >
+        <h3 className="s-horizontal__title">Discover WeShre</h3>
+        <HomeSlider />
+      </div>
+        {/* <HorizontalGallery /> */}
+
 
       <section className="s-discover">
         <div className="ws-title">
@@ -77,13 +75,13 @@ export default function Home(){
 
 
       <section className="s-dashboard">
-        <div className="ws-title">
+        <div className="ws-title !mb-0">
           <h3 className='title'>Dashboard with <span className="text-gradient">real-time data</span> & analytics</h3>
           <p className='text'>Take full control of your event with WeShre’s real-time dashboards. Get instant insights into every aspect of your event—from ticket sales and entry trends to attendee behavior and community metrics. WeShre keeps you connected to what’s happening in the moment, so you can make quick, confident decisions and ensure everything runs smoothly.</p>
         </div>
         <div className='s-dashboard__images'>
-          <img src="/img/dashboard.png" alt="3 weshre's mobile dashboards" loading="lazy"/>
-          <img src="/img/dashboard-2.png" alt="screen with the weshre's desktop dashboard" loading="lazy"/>
+          <img className="s-dashboard__image-1" src="/img/dashboard.png" alt="3 weshre's mobile dashboards" loading="lazy"/>
+          <img className="s-dashboard__image-2" src="/img/dashboard-2.png" alt="screen with the weshre's desktop dashboard" loading="lazy"/>
         </div>
       </section>
 
