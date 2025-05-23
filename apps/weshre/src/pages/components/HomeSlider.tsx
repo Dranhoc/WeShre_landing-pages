@@ -18,19 +18,16 @@ export default function HomeSlider() {
         disableOnInteraction: false,
         pauseOnMouseEnter: true,
       }}
-      spaceBetween={175}
+      spaceBetween={80}
       slidesPerView={1}
       breakpoints={{
-        640: {
-          slidesPerView: 1,
-        },
-        1024: {
+        600: {
           slidesPerView: 2,
         },
-        1280: {
+        1100: {
           slidesPerView: 3,
         },
-        1920: {
+        1500: {
           slidesPerView: 4,
         },
       }}
