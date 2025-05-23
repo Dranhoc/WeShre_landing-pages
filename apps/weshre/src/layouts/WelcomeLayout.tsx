@@ -10,11 +10,11 @@ export default function Layout() {
         <>
         <div className='page-welcome'>
           <ScrollToTop />
-          
           <Header />
           <Outlet />
           <Footer />
         </div>
+
         </>
 
   );

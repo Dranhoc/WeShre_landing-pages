@@ -2,8 +2,6 @@ import { useTranslation } from 'react-i18next';
 import { Helmet } from 'react-helmet-async'
 import DiscoverFeature from './components/DiscoverFeature';
 import { useState } from 'react';
-import { HorizontalGallery } from './components/HorizontalGallery';
-import HorizontalScrollSection from './components/HorizontalScrollSection'
 import HomeSlider from './components/HomeSlider';
 
 
@@ -23,7 +21,7 @@ export default function Home(){
         <meta property="og:title" content="Welcome to WeShre" />
       </Helmet>
 
-      <section className="s-welcome">
+      <section className="s-welcome !z-[-1] overflow-x-hidden">
         <div className="ws-title">
           <h1 className='title'>The <span className="text-gradient">360°</span> Social Event Platform</h1>
           <h2 className='text'>{t('login.social_network')}</h2>
@@ -36,7 +34,7 @@ export default function Home(){
 
       <section className='s-presentation'>
         <h2>WeShre is the social event platform designed to connect people in real life by providing all you need to create events & build communities </h2>
-        <img src="/img/web.png" alt="presentation illustration with a web" loading='lazy'/>
+        <img id="AtoZ" src="/img/web.png" alt="presentation illustration with a web" loading='lazy'/>
       </section>
 
       <section className='s-hero-text'>
@@ -45,10 +43,10 @@ export default function Home(){
       </section>
 
       <div className="s-horizontal px-20 sm:px-60" >
-        <h3 className="s-horizontal__title">Discover WeShre</h3>
+        <h3 id="discover" className="s-horizontal__title">Discover WeShre</h3>
         <HomeSlider />
       </div>
-        {/* <HorizontalGallery /> */}
+
 
 
       <section className="s-discover">
@@ -74,7 +72,7 @@ export default function Home(){
       </section>
 
 
-      <section className="s-dashboard">
+      <section id="dashboard" className="s-dashboard">
         <div className="ws-title !mb-0">
           <h3 className='title'>Dashboard with <span className="text-gradient">real-time data</span> & analytics</h3>
           <p className='text'>Take full control of your event with WeShre’s real-time dashboards. Get instant insights into every aspect of your event—from ticket sales and entry trends to attendee behavior and community metrics. WeShre keeps you connected to what’s happening in the moment, so you can make quick, confident decisions and ensure everything runs smoothly.</p>
