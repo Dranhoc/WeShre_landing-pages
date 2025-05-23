@@ -8,7 +8,8 @@ import { createPortal } from "react-dom";
 
 export default function Header() {
  const { t } = useTranslation();
-  // const [visible, setVisible] = useState(true);
+  const [visible, setVisible] = useState(true);
+  const [prevScrollPos, setPrevScrollPos] = useState(0);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   
   const toggleMenu = () => {
@@ -26,16 +27,31 @@ export default function Header() {
       document.body.style.overflow = "";
     }
     
-    // Nettoyage au cas où le composant se démonte avec menu ouvert
     return () => {
       document.body.style.overflow = "";
     };
   }, [isMenuOpen]);
 
+  useEffect(() => {
+    const handleScroll = () => {
+      const currentScrollPos = window.scrollY;
+      const isVisible = prevScrollPos > currentScrollPos || currentScrollPos < 10;
+      
+      setPrevScrollPos(currentScrollPos);
+      setVisible(isVisible);
+    };
+    
+    window.addEventListener('scroll', handleScroll);
+    
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, [prevScrollPos]);
+
 
   return(
     <>
-    <header className="ws-header">
+    <header className={`ws-header ${visible ? '' : 'header-hidden'}`}>
 
       <Link className="w-[350px] logo m-0" to="/">
         <ReactSVG src="/svg/logo.svg" />
@@ -106,7 +122,7 @@ export default function Header() {
                 Dashboard
               </ButtonToAnchor>
               <Link className="nav-mobile__link" to="https://studio.weshre.com">WeShre Studio</Link>
-              <div className="flex gap-10 justify-end mt-auto mb-30">
+              <div className="flex gap-10 justify-end mt-auto mb-150">
                 <a href="https://apps.apple.com/be/app/weshre-srl/id1498342686" target="_blank" className="btn-form btn-form--secondary border w-fit sm:px-30 py-8 text-12 items-center">
                   <div className="flex justify-center items-center gap-8 -translate-x-[14px]">
                     <ReactSVG src="/svg/appstore.svg" />

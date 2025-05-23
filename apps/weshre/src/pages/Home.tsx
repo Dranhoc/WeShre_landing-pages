@@ -21,7 +21,7 @@ export default function Home(){
         <meta property="og:title" content="Welcome to WeShre" />
       </Helmet>
 
-      <section className="s-welcome !z-[-1] overflow-x-hidden">
+      <section className="s-welcome overflow-x-hidden">
         <div className="ws-title">
           <h1 className='title'>The <span className="text-gradient">360°</span> Social Event Platform</h1>
           <h2 className='text'>{t('login.social_network')}</h2>
