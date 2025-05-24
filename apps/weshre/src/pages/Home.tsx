@@ -17,8 +17,8 @@ export default function Home(){
   return (
   <>
       <Helmet>
-        <title>WeShre - Welcome</title>
-        <meta name="description" content="Page de présentation de l'application WeShre" />
+        <title>WeShre - HomePage</title>
+        <meta name="description" content="Weshre app - The 360° social event platform : all you need in one place to find, create and manage events & communities " />
         <meta property="og:title" content="Welcome to WeShre" />
       </Helmet>
 

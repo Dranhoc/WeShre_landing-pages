@@ -48,9 +48,9 @@ export default function WSStudio(){
   return(
     <>
       <Helmet>
-        <title>WeShre Studio - Welcome</title>
-        <meta name="description" content="Page de présentation de WeShre Studio" />
-        <meta property="og:title" content="Welcome to WeShre Studio" />
+        <title>WeShre Studio: We code - You grow</title>
+        <meta name="description" content="WeShre Studio is a full-service web agency based in Liège and Brussels, specializing in custom websites and UI/UX design to boost your brand online." />
+        <meta property="og:title" content="WeShre Studio: We code - You grow" />
       </Helmet>
       <main className="main-studio">
 
