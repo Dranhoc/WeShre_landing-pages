@@ -222,7 +222,7 @@ export default function Cookies(){
           est invité à prendre connaissance de la Charte Vie Privée ou contacter WEshre à l’adresse
           suivante : <a href="mailto:privacy@weshre.com">privacy@weshre.com</a></p>
           <p>Pour toute information complémentaire sur les cookies, l’utilisateur est invité à consulter le site
-            <a target="_blank" href="http://www.allaboutcookies.com">www.allaboutcookies.com</a> ou à se renseigner auprès de la Commission de la protection de la vie
+            <a target="_blank" href="http://www.allaboutcookies.com"> www.allaboutcookies.com</a> ou à se renseigner auprès de la Commission de la protection de la vie
             privée : autoriteprotectiondonnees.be ; Rue de la Presse, 35, 1000 Bruxelles.</p>
           <p>Date de dernière mise à jour: juillet 2018.</p>
           <p>Adresse postale :</p>
