@@ -45,7 +45,7 @@ export default function WSSContact() {
 
   return (
     <section id="contact" className="s-contact my-100 lg:my-200">
-      <h3 ref={ref} className={`${isVisible ? 'animate-from-bottom' : 'opacity-0'}`}>
+      <h3 ref={ref} className={`s-contact__title ${isVisible ? 'animate-from-bottom' : 'opacity-0'}`}>
         Let's discuss your project
       </h3>
       <div className={`separator ${isVisible ? 'animate-from-bottom--px' : 'opacity-0'}`}></div>

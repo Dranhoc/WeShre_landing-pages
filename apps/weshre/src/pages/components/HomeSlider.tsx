@@ -21,13 +21,13 @@ export default function HomeSlider() {
       spaceBetween={80}
       slidesPerView={1}
       breakpoints={{
-        600: {
+        500: {
           slidesPerView: 2,
         },
-        1100: {
+        700: {
           slidesPerView: 3,
         },
-        1500: {
+        1100: {
           slidesPerView: 4,
         },
       }}

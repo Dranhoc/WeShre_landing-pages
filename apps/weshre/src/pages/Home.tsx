@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet-async'
 import DiscoverFeature from './components/DiscoverFeature';
 import { useState } from 'react';
 import HomeSlider from './components/HomeSlider';
+import Contact from './components/contact/Contact'
 
 
 export default function Home(){
@@ -82,6 +83,10 @@ export default function Home(){
           <img className="s-dashboard__image-2" src="/img/dashboard-2.png" alt="screen with the weshre's desktop dashboard" loading="lazy"/>
         </div>
       </section>
+
+
+      <Contact />
+
 
   </>
    

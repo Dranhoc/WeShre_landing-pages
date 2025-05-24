@@ -94,6 +94,16 @@
     font-size: 50px;
     @apply text-35 sm:text-50;
   }
+
+  .btn-close {
+    padding-top: 4px;
+    scale: 1.5;
+    transition: scale 0.2s ease;
+    &:hover,
+    &:focus {
+      scale: 1.7;
+    }
+  }
 }
 
 .nav-mobile.menu-open {

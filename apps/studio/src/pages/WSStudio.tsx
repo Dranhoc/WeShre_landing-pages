@@ -172,7 +172,7 @@ export default function WSStudio(){
               <span>See our services</span>
               <ReactSVG src="/svg/double-chevron-right.svg" />
             </Link>
-          <h3 id="about-us">Meet the team.</h3>
+          <h3 id="about-us">Meet the team!</h3>
         </section>
 
         <ImageSlider />
