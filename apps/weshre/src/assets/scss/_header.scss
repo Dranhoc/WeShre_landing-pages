@@ -8,9 +8,9 @@
   align-items: center;
   z-index: 50;
   min-height: 75px;
-  background-color: transparent;
   transition: transform 0.5s ease-in-out;
-  @apply py-20 backdrop-blur-sm;
+  background-color: var(--body-color);
+  @apply py-20;
 
   &.header-hidden {
     transform: translateY(-100%);
@@ -36,12 +36,14 @@
       .submenu {
         position: absolute;
         top: 100%;
-        left: 0;
+        left: -20px;
         width: 250px;
+        padding-left: 20px;
+        padding-bottom: 20px;
         opacity: 0;
         pointer-events: none;
         transition: opacity 0.3s ease;
-        @apply backdrop-blur-sm;
+        background-color: var(--body-color);
 
         ul {
           padding-top: 8px;
