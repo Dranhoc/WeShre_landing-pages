@@ -97,8 +97,8 @@ export default function Cookies(){
           <p>Liste non exhaustive&nbsp;:</p>
           <ul className="!mb-60">
             <li>X (Twitter) : <a target="_blank" href="https://x.com/privacy?lang=fr">https://x.com/privacy?lang=fr</a></li>
-            <li>Facebook : <a target="_blank" href="https://fr-fr.facebook.com/legal/terms?locale=fr_FR">https://fr-fr.facebook.com/legal/terms?locale=fr_FR</a></li>
-            <li>LinkedIn : <a target="_blank" href="https://www.linkedin.com/legal/privacy-policy">https://www.linkedin.com/legal/privacy-policy</a></li>
+            <li>Facebook : <a target="_blank" href="https://fr-fr.facebook.com/legal/terms?locale=fr_FR">https://fr-fr.facebook.com/legal/terms?locale=fr_FR/</a></li>
+            <li>LinkedIn : <a target="_blank" href="https://www.linkedin.com/legal/privacy-policy">https://www.linkedin.com/legal/privacy-policy/</a></li>
             <li>Google+ : <a target="_blank" href="https://www.google.com/intl/fr/policies/privacy/">https://www.google.com/intl/fr/policies/privacy/</a></li>
           </ul>
           <h2>VOS CHOIX CONCERNANT LES COOKIES</h2>
@@ -110,7 +110,7 @@ export default function Cookies(){
             Ce site utilise des cookies, en poursuivant votre navigation, vous les acceptez pour réaliser des
             statistiques, vous proposer des offres et services adaptés à vos besoins et à vos centres d’intérêts.
             </p>
-            <div className="flex w-full justify-between gap-40">
+            <div className="flex justify-between gap-20">
               <p className="!mb-0">En <span className="font-semibold">savoir plus</span> et paramétrer les cookies</p>
               <p className="mt-auto !mb-0 font-semibold">Fermer</p>
             </div>
@@ -127,10 +127,10 @@ export default function Cookies(){
           déposés dans le terminal et lui demander de les accepter ou non. (au cas par cas ou en totalité)&nbsp;:</p>
           <p className="!mb-10">Liste non-exhaustive&nbsp;:</p>
           <ul>
-            <li>Internet Explorer : <a target="_blank" href="http://windows.microsoft.com/fr-be/windows7/block-enable-or-allow-cookies">http://windows.microsoft.com/fr-be/windows7/block-enable-or-allow-cookies</a></li>
-            <li>Mozilla Firefox : <a target="_blank" href="https://support.mozilla.org/fr/kb/activer-desactiver-cookies">https://support.mozilla.org/fr/kb/activer-desactiver-cookies</a></li>
+            <li>Internet Explorer : <a target="_blank" href="http://windows.microsoft.com/fr-be/windows7/block-enable-or-allow-cookies">http://windows.microsoft.com/fr-be/windows7/</a></li>
+            <li>Mozilla Firefox : <a target="_blank" href="https://support.mozilla.org/fr/kb/activer-desactiver-cookies">https://support.mozilla.org/</a></li>
             <li>Safari : <a target="_blank" href="https://www.apple.com/legal/privacy/fr-ww/cookies/">https://www.apple.com/legal/privacy/fr-ww/cookies/</a></li>
-            <li>Google Chrome : <a target="_blank" href="https://support.google.com/accounts/answer/61416?hl=fr">https://support.google.com/accounts/answer/61416?hl=fr</a></li>
+            <li>Google Chrome : <a target="_blank" href="https://support.google.com/accounts/answer/61416?hl=fr">https://support.google.com/</a></li>
           </ul>
           <p>La désactivation de tous les cookies empêchera l’utilisateur d’utiliser le site dans des conditions
           normales, à l’exception des fonctions basiques.</p>
@@ -142,8 +142,8 @@ export default function Cookies(){
           ayant pour unique objet de les désactiver&nbsp;:</p>
           <p className="!mb-10">Liste non-exhaustive :</p>
           <ul>
-            <li><a target="_blank"  href="http://www.nugg.ad/fr/protection-des-donnees/informations-generales.html">http://www.nugg.ad/fr/protection-des-donnees/informations-generales.html</a></li>
-            <li><a target="_blank" href="http://www.krux.com/krux_privacy/consumer_choice/">http://www.krux.com/krux_privacy/consumer_choice/</a></li>
+            <li><a target="_blank"  href="http://www.nugg.ad/fr/protection-des-donnees/informations-generales.html">http://www.nugg.ad/fr/</a></li>
+            <li><a target="_blank" href="http://www.krux.com/krux_privacy/consumer_choice/">http://www.krux.com/krux_privacy/</a></li>
             <li><a target="_blank" href="http://www.xiti.com/fr/optout.aspx">http://www.xiti.com/fr/optout.aspx</a></li>
           </ul>
           <p className="font-semibold">Attention, ces cookies permettent de mesurer le trafic ou l’audience, associés à un site internet,
@@ -172,16 +172,15 @@ export default function Cookies(){
           ou les réseaux sociaux concernés&nbsp;:</p>
           <p className="!mb-10">Liste non-exhaustive&nbsp;:</p>
           <ul>
-            <li>Facebook : <a target="_blank" href="https://www.facebook.com/help/360595310676682/">https://www.facebook.com/help/360595310676682/</a></li>
+            <li>Facebook : <a target="_blank" href="https://www.facebook.com/help/360595310676682/">https://www.facebook.com/</a></li>
             <li>Twitter : <a target="_blank" href="https://support.twitter.com/articles/20171379-twitter-prend-en-charge-la-
             desactivation-du-suivi-dnt#">
-              https://support.twitter.com/articles/20171379-twitter-prend-en-charge-la-
-              desactivation-du-suivi-dnt#
+              https://support.twitter.com/
             </a></li>
-            <li>Google + : <a target="_blank" href="https://support.google.com/accounts/answer/61416?Hl=fr">https://support.google.com/accounts/answer/61416?Hl=fr</a></li>
-            <li>LinkedIn : <a target="_blank" href="http://www.linkedin.com/legal/cookie-policy">http://www.linkedin.com/legal/cookie-policy</a></li>
-            <li>Yahoo : <a target="_blank" href="https://info.yahoo.com/privacy/us/yahoo/cookies/">https://info.yahoo.com/privacy/us/yahoo/cookies/</a></li>
-            <li>YouTube : <a target="_blank" href="https://support.google.com/accounts/answer/61416?hl=fr">https://support.google.com/accounts/answer/61416?hl=fr</a></li>
+            <li>Google + : <a target="_blank" href="https://support.google.com/accounts/answer/61416?Hl=fr">https://support.google.com/</a></li>
+            <li>LinkedIn : <a target="_blank" href="http://www.linkedin.com/legal/cookie-policy">http://www.linkedin.com/legal/cookie-policy/</a></li>
+            <li>Yahoo : <a target="_blank" href="https://info.yahoo.com/privacy/us/yahoo/cookies/">https://info.yahoo.com/privacy/</a></li>
+            <li>YouTube : <a target="_blank" href="https://support.google.com/accounts/answer/61416?hl=fr">https://support.google.com/</a></li>
           </ul>
           <p>Attention, la prise en compte des différents souhaits repose sur un ou plusieurs cookies
           déterminés en fonction du navigateur utilisé.</p>
@@ -198,13 +197,12 @@ export default function Cookies(){
           <ul>
             <li>Internet Explorer : <a href="http://windows.microsoft.com/fr-fr/internet-explorer/use-tracking-
             protection">
-              http://windows.microsoft.com/fr-fr/internet-explorer/use-tracking-
-              protection
+              http://windows.microsoft.com/fr-fr/
             </a></li>
-            <li>Safari : <a target="_blank" href="https://support.apple.com/kb/PH19219?locale=en_US&viewlocale=fr_FR">https://support.apple.com/kb/PH19219?locale=en_US&viewlocale=fr_FR</a></li>
-            <li>Chrome : <a target="_blank" href="https://support.google.com/chrome/answer/114836">https://support.google.com/chrome/answer/114836</a></li>
-            <li>Firefox : <a target="_blank" href="https://support.mozilla.org/fr/kb/comment-activer-option-ne-pas-pister">https://support.mozilla.org/fr/kb/comment-activer-option-ne-pas-pister</a></li>
-            <li>Opera : <a target="_blank" href="http://www.opera.com/help/tutorials/security/control/#referrer">http://www.opera.com/help/tutorials/security/control/#referrer</a></li>
+            <li>Safari : <a target="_blank" href="https://support.apple.com/kb/PH19219?locale=en_US&viewlocale=fr_FR">https://support.apple.com/</a></li>
+            <li>Chrome : <a target="_blank" href="https://support.google.com/chrome/answer/114836">https://support.google.com/chrome/</a></li>
+            <li>Firefox : <a target="_blank" href="https://support.mozilla.org/fr/kb/comment-activer-option-ne-pas-pister">https://support.mozilla.org/</a></li>
+            <li>Opera : <a target="_blank" href="http://www.opera.com/help/tutorials/security/control/#referrer">http://www.opera.com/help/</a></li>
           </ul>
           <p className="font-semibold">Les appareils mobiles peuvent aussi proposer les paramètres &quot;Suivi publicitaire limité&quot; (sur iOS) ou
           &quot;Interdire le suivi&quot; (sur Android).</p>
