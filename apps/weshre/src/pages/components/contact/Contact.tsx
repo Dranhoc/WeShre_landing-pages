@@ -72,6 +72,7 @@ export default function WSSContact() {
           <h4 ref={ref3} className={`${isVisible3 ? 'animate-from-bottom' : 'opacity-0'}`}>Get in touch</h4>
           <form onSubmit={handleSubmit}>
             <div className="form-row" ref={ref2}>
+              <label htmlFor="name" className="sr-only">Your name</label>
               <input
                 type="text"
                 placeholder="Your name*"
@@ -86,6 +87,7 @@ export default function WSSContact() {
                 required
                 minLength={2}
               />
+              <label htmlFor="email" className="sr-only">Your email</label>
               <input
                 type="email"
                 placeholder="Your email*"
@@ -100,6 +102,7 @@ export default function WSSContact() {
                 required
               />
             </div>
+            <label htmlFor="message" className="sr-only">Your message</label>
             <textarea
               className={`${isVisible2 ? 'animate-from-bottom--px' : 'opacity-0'}`}
               name="message"

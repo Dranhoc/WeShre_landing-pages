@@ -50,10 +50,10 @@ export default function LoginFooter() {
           <Link to="/privacy/">Privacy</Link>
         </div>
         <div className="f-content__socials">
-          <a href="mailto:info@weshre.com"><ReactSVG src="/svg/socials/email.svg" /></a>
-          <a href="https://be.linkedin.com/company/weshre" target="_blank"><ReactSVG src="/svg/socials/linkedin.svg" /></a>
-          <a href="https://www.instagram.com/we.shre/" target="_blank"><ReactSVG src="/svg/socials/instagram.svg" /></a>
-          <a href="https://www.facebook.com/weshre/" target="_blank"><ReactSVG src="/svg/socials/facebook.svg" /></a>
+          <a href="mailto:info@weshre.com"><ReactSVG src="/svg/socials/email.svg" aria-label="Email" title="Email"/></a>
+          <a href="https://be.linkedin.com/company/weshre" aria-label="Linkedin" title="Linkedin" target="_blank"><ReactSVG src="/svg/socials/linkedin.svg" /></a>
+          <a href="https://www.instagram.com/we.shre/" aria-label="Instagram" title="Instagram" target="_blank"><ReactSVG src="/svg/socials/instagram.svg" /></a>
+          <a href="https://www.facebook.com/weshre/" aria-label="Facebook" title="Facebook" target="_blank"><ReactSVG src="/svg/socials/facebook.svg" /></a>
         </div>
       </div>
     </footer>

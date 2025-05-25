@@ -99,7 +99,10 @@ export default function Header() {
             Play&nbsp;Store
           </div>
         </a>
-        <button className="xl:hidden ml-auto btn-burger" onClick={() => {toggleMenu()}}>
+        <button className="xl:hidden ml-auto btn-burger" 
+        onClick={() => {toggleMenu()}}
+        aria-label="Open menu"
+        title="Open menu">
           <ReactSVG src="/svg/burger.svg" />
         </button>
       </div>
@@ -112,7 +115,10 @@ export default function Header() {
           <>
             <div className={`ws-backdrop-mobile ${isMenuOpen ? 'backdrop-open' : ''}`}></div>
             <nav className={`nav-mobile ${isMenuOpen ? 'menu-open' : ''}`}>
-              <button className="btn-header btn-close ml-auto mt-25 mb-60" onClick={() => {closeMenu()}}>
+              <button className="btn-header btn-close ml-auto mt-25 mb-60" 
+              onClick={() => {closeMenu()}}
+              aria-label="Close menu"
+              title="Close menu">
                 <ReactSVG src="/svg/closeX.svg" />
               </button>
               <ButtonToAnchor className="nav-mobile__link" anchor="/#discover" navigationType="anchor" offset={30} closeMenu={closeMenu}>

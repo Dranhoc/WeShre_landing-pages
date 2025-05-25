@@ -55,7 +55,10 @@ export default function WSSHeader({ isMenuOpen, setIsMenuOpen }: WSSHeaderProps)
 
       <nav className={`${isMenuOpen ? 'menu-open h-screen' : ''}`}>
 
-        <button className="btn-header btn-close lg:hidden ml-auto mt-25 mb-60" onClick={() => {closeMenu();}}>
+        <button className="btn-header btn-close lg:hidden ml-auto mt-25 mb-60"
+         onClick={() => {closeMenu();}}
+         aria-label="Close menu"
+          title="Close menu">
           <ReactSVG src="/svg/closeX.svg" />
         </button>
 
@@ -91,7 +94,9 @@ export default function WSSHeader({ isMenuOpen, setIsMenuOpen }: WSSHeaderProps)
         </button>
         <button
           className="lg:hidden ml-auto btn-burger"
-          onClick={toggleMenu}>
+          onClick={toggleMenu}
+          aria-label="Open menu"
+          title="Open menu">
           <ReactSVG src="/svg/burger.svg" />
         </button>
       </div>
