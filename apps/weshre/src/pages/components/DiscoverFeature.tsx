@@ -21,7 +21,7 @@ export default function DiscoverFeature({ index }: { index: number }) {
     <>
     
       <div className="s-discover__feature">
-        <img src={features[index].img} alt="" loading="lazy" />
+        <img src={features[index].img} alt="" role="presentation" loading="lazy" />
         <div className="s-discover__content">
           <h4>{features[index].title}</h4>
           <p>{features[index].text}</p>

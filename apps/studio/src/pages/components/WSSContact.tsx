@@ -118,6 +118,7 @@ export default function WSSContact() {
               minLength={10}
             />
             <div className="relative flex gap-10 items-center mb-4">
+              <label htmlFor="policy" className="sr-only">Accept Private Policy</label>
               <input
                 type="checkbox"
                 name="policy"
