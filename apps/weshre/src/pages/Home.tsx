@@ -5,6 +5,12 @@ import { useState } from 'react';
 import HomeSlider from './components/HomeSlider';
 import Contact from './components/contact/Contact'
 
+import WelcomePhone from '/src/assets/images/welcome-bg-iphone.png?w=250;385;&format=webp&quality=90&as=srcset&imagetools';
+import AtoZ from '/src/assets/images/web.png?w=250;800;1200;1600&format=webp&quality=90&as=srcset&imagetools';
+import BGHero from '/src/assets/images/background-hero.png?w=250;800;1200;1600;2400&format=webp&quality=90&as=srcset&imagetools';
+import Dashboard1 from '/src/assets/images/dashboard.png?w=250;400;800;&format=webp&quality=90&as=srcset&imagetools';
+import Dashboard2 from '/src/assets/images/dashboard-2.png?w=250;400;800;&format=webp&quality=90&as=srcset&imagetools';
+
 
 export default function Home(){
 
@@ -30,18 +36,18 @@ export default function Home(){
           </div>
           <figure className="s-welcome__picture">
             <div className="decor-blur"></div>
-            <img src="img/welcome-bg-iphone.png" alt="Smartphone with the WeShre app" loading='lazy'/>
+            <img srcSet={WelcomePhone} alt="Smartphone with the WeShre app" loading='lazy'/>
           </figure>
         </section>
   
         <section className='s-presentation'>
           <h2>WeShre is the social event platform designed to connect people in real life by providing all you need to create events & build communities </h2>
-          <img id="AtoZ" src="/img/web.png" alt="presentation illustration with a web" loading='lazy'/>
+          <img id="AtoZ" srcSet={AtoZ}  alt="presentation illustration with a web" loading='lazy'/>
         </section>
   
         <section className='s-hero-text'>
           <h3>Whether it's planning big or small events with friends, your community or to meet new people WeShre is there for you! </h3>
-          <img src="/img/background-hero.png" alt="" role="presentation" loading='lazy' />
+          <img srcSet={BGHero} alt="" role="presentation" loading='lazy' />
         </section>
   
         <div className="s-horizontal px-20 sm:px-60" >
@@ -80,8 +86,8 @@ export default function Home(){
             <p className='text'>Take full control of your event with WeShre’s real-time dashboards. Get instant insights into every aspect of your event—from ticket sales and entry trends to attendee behavior and community metrics. WeShre keeps you connected to what’s happening in the moment, so you can make quick, confident decisions and ensure everything runs smoothly.</p>
           </div>
           <div className='s-dashboard__images'>
-            <img className="s-dashboard__image-1" src="/img/dashboard.png" alt="3 weshre's mobile dashboards" loading="lazy"/>
-            <img className="s-dashboard__image-2" src="/img/dashboard-2.png" alt="screen with the weshre's desktop dashboard" loading="lazy"/>
+            <img className="s-dashboard__image-1" srcSet={Dashboard1} alt="3 weshre's mobile dashboards" loading="lazy"/>
+            <img className="s-dashboard__image-2" srcSet={Dashboard2} alt="screen with the weshre's desktop dashboard" loading="lazy"/>
           </div>
         </section>
       </main>

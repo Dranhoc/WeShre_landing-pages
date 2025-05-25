@@ -2,11 +2,16 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay } from 'swiper/modules';
 import 'swiper/css';
 
+import Slider1 from '/src/assets/images/slider-1.png?w=250;385;&format=webp&quality=90&as=srcset&imagetools';
+import Slider2 from '/src/assets/images/slider-2.png?w=250;385;&format=webp&quality=90&as=srcset&imagetools';
+import Slider3 from '/src/assets/images/slider-3.png?w=250;385;&format=webp&quality=90&as=srcset&imagetools';
+import Slider4 from '/src/assets/images/slider-4.png?w=250;385;&format=webp&quality=90&as=srcset&imagetools';
+
 const slides = [
-  { img: '/img/slider-1.png', text: 'All-in-one tool for all types of events' },
-  { img: '/img/slider-2.png', text: 'Dedicated profiles depending on your needs' },
-  { img: '/img/slider-3.png', text: 'Create your customized space in WeShre' },
-  { img: '/img/slider-4.png', text: 'Easily manage your team members and staff' },
+  { img: Slider1, text: 'All-in-one tool for all types of events' },
+  { img: Slider2, text: 'Dedicated profiles depending on your needs' },
+  { img: Slider3, text: 'Create your customized space in WeShre' },
+  { img: Slider4, text: 'Easily manage your team members and staff' },
 ];
 
 export default function HomeSlider() {
@@ -39,7 +44,7 @@ export default function HomeSlider() {
         <SwiperSlide key={index}>
           <div className="s-horizontal__slide">
             <figure className="s-horizontal__figure">
-              <img src={slide.img} alt="" role="presentation" />
+              <img srcSet={slide.img} alt="" role="presentation" />
             </figure>
             <p className="s-horizontal__text">{slide.text}</p>
           </div>
