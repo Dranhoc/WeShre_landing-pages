@@ -86,8 +86,13 @@
 
     &__picture {
       position: relative;
+      width: 100%;
       margin-bottom: 50px;
       z-index: 1;
+      img {
+        width: 100%;
+        max-width: 385px;
+      }
     }
   }
 
@@ -216,6 +221,7 @@
       align-items: center;
       img {
         display: flex;
+        max-width: 330px;
         order: 2;
       }
       @apply gap-60 lg:gap-30 flex-col lg:flex-row lg:order-1;

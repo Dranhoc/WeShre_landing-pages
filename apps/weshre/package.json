@@ -12,7 +12,8 @@
   },
   "devDependencies": {
     "@repo/hooks": "*",
-    "@repo/scss": "*"
+    "@repo/scss": "*",
+    "vite-imagetools": "^7.1.0"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx}": [
