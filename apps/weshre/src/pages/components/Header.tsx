@@ -53,7 +53,7 @@ export default function Header() {
     <>
     <header className={`ws-header ${visible ? '' : 'header-hidden'}`}>
 
-      <Link className="w-[350px] logo m-0" to="/">
+      <Link className="lg:w-[350px] logo m-0" to="/">
         <ReactSVG src="/svg/logo.svg" />
         <h1>WeShre</h1>
       </Link>

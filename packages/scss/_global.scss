@@ -238,6 +238,7 @@
   filter: blur(80px);
   z-index: -1;
   animation: blob 25s linear infinite;
+  animation-delay: 3s;
 }
 
 .welcome-footer {

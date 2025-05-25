@@ -5,7 +5,7 @@ import { useState } from 'react';
 import HomeSlider from './components/HomeSlider';
 import Contact from './components/contact/Contact'
 
-import WelcomePhone from '/src/assets/images/welcome-bg-iphone.png?w=250;385;&format=webp&quality=90&as=srcset&imagetools';
+import WelcomePhone from '/src/assets/images/welcome-bg-iphone.png?w=200;300;&format=webp&quality=90&as=srcset&imagetools';
 import AtoZ from '/src/assets/images/web.png?w=250;800;1200;1600&format=webp&quality=90&as=srcset&imagetools';
 import BGHero from '/src/assets/images/background-hero.png?w=250;800;1200;1600;2400&format=webp&quality=90&as=srcset&imagetools';
 import Dashboard1 from '/src/assets/images/dashboard.png?w=250;400;800;&format=webp&quality=90&as=srcset&imagetools';
@@ -36,7 +36,7 @@ export default function Home(){
           </div>
           <figure className="s-welcome__picture">
             <div className="decor-blur"></div>
-            <img srcSet={WelcomePhone} alt="Smartphone with the WeShre app" loading='lazy'/>
+            <img srcSet={WelcomePhone} alt="Smartphone with the WeShre app" />
           </figure>
         </section>
   

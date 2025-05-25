@@ -61,7 +61,7 @@
   }
 
   .header-right {
-    @apply w-[350px] flex justify-end gap-10;
+    @apply lg:w-[350px] flex justify-end gap-10;
     .playstore {
       svg {
         filter: invert(0);
