@@ -91,7 +91,7 @@
       z-index: 1;
       img {
         width: 100%;
-        max-width: 385px;
+        @apply max-w-250 sm:max-w-[385px] mb-50 sm:mb-0;
       }
     }
   }
@@ -267,11 +267,10 @@
       display: flex;
       justify-content: center;
       gap: 60px;
-      max-width: 1920px;
       margin-inline: auto;
       @apply flex-col lg:flex-row lg:mt-40;
       img {
-        width: 100%;
+        @apply max-w-full lg:max-w-[50%];
       }
     }
     &__image-1 {
