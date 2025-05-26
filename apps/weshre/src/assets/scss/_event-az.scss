@@ -5,8 +5,7 @@
     &__tabs {
       display: flex;
       align-items: center;
-      gap: 80px;
-      margin-bottom: 120px;
+      @apply flex-col items-start md:items-center md:flex-row gap-40 lg:gap-80 mb-80 lg:mb-120;
 
       .tabs {
         display: flex;
@@ -40,28 +39,118 @@
       gap: 60px;
       margin-bottom: 120px;
       min-height: 450px;
+      @apply flex-col lg:flex-row;
+
       figure {
         flex-shrink: 0;
-        // min-width: 40%;
         width: 100%;
         max-width: 591px;
         margin-bottom: auto;
+        order: 2;
+        @apply lg:order-1 3xl:max-w-[800px];
       }
     }
 
     &__text {
       max-width: 660px;
-      padding-top: 80px;
+      order: 1;
+      @apply lg:order-2 pt-0 lg:pt-80 3xl:max-w-[800px];
       h4 {
-        font-size: 20px;
         font-weight: 600;
         margin-bottom: 25px;
+        @apply text-18 lg:text-20 3xl:text-24;
       }
       p {
         font-size: 15px;
         font-weight: 500;
         margin-bottom: 15px;
         animation: translateFromBottom 0.5s ease;
+        @apply 3xl:text-18;
+      }
+    }
+
+    &__plugins {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(150px, 280px));
+      gap: 20px;
+      width: 100%;
+      @apply mb-100 lg:mb-150;
+
+      @media (min-width: 450px) {
+        gap: 40px;
+      }
+
+      @media (min-width: 560px) {
+        grid-template-columns: repeat(3, minmax(150px, 280px));
+        gap: 30px;
+      }
+
+      @media (min-width: 900px) {
+        grid-template-columns: repeat(4, minmax(150px, 280px));
+        gap: 30px;
+      }
+      @media (min-width: 1200px) {
+        grid-template-columns: repeat(4, minmax(150px, 280px));
+        gap: 50px;
+      }
+
+      @media (min-width: 1400px) {
+        grid-template-columns: repeat(5, minmax(150px, 280px));
+      }
+      @media (min-width: 1600px) {
+        gap: 60px;
+      }
+      @media (min-width: 1800px) {
+        grid-template-columns: repeat(6, minmax(150px, 280px));
+      }
+    }
+
+    &__plugin {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+      border-radius: 30px;
+      aspect-ratio: 1/1;
+      padding: 25px 10px 10px;
+      background-color: var(--bg-color-secondary);
+      box-shadow: rgba(255, 255, 255, 0.15) 0px 2px 8px 0px;
+      transition: box-shadow 0.12s ease;
+      cursor: pointer;
+
+      .arrow {
+        transition: transform 0.6s ease;
+      }
+
+      &:hover {
+        box-shadow: rgba(255, 255, 255, 0) 0px 2px 8px 0px;
+        .arrow {
+          transform: translateX(-5px) translateY(-5px) rotate(-90deg);
+        }
+        figure {
+          svg {
+            transform: scale(1.1);
+          }
+        }
+      }
+      @screen sm {
+        padding: 30px 22px 17px;
+      }
+
+      h5 {
+        @apply text-15 lg:text-20 font-semibold;
+      }
+
+      figure {
+        flex-shrink: 0;
+        background-color: var(--primary-color);
+        border-radius: 50%;
+        @apply w-50 h-50 lg:w-75 lg:h-75;
+        svg {
+          transition: transform 0.6s ease;
+          filter: invert(0);
+          @apply w-20 lg:w-30;
+        }
       }
     }
   }

@@ -240,10 +240,6 @@
   animation-delay: 2s;
 }
 
-.animate-in {
-  animation: fadeIn 0.3s forwards;
-}
-
 @keyframes translateToLeft {
   0% {
     transform: translateX(0);
@@ -253,6 +249,10 @@
   }
 }
 
-.animate-out {
+.fade-in {
+  animation: fadeIn 0.3s forwards;
+}
+
+.fade-out {
   animation: fadeOut 0.1s forwards;
 }
