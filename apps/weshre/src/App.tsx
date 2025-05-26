@@ -7,6 +7,7 @@ import Privacy from './pages/Legals/Privacy';
 import Cookies from './pages/Legals/Cookies';
 import Terms from './pages/Legals/Terms';
 import Home from './pages/Home/Home';
+import EventAtoZ from './pages/EventAtoZ/EventAtoZ';
 
 function App() {
 
@@ -23,6 +24,7 @@ function App() {
           <Routes>
             <Route path="/" element={<WelcomeLayout />} >
               <Route index element={<Home />} />
+              <Route path="event-az/" element={<EventAtoZ />} />
               <Route path="privacy/" element={<Privacy />} />
               <Route path="cookies/" element={<Cookies />} />
               <Route path="terms/" element={<Terms />} />

@@ -7,6 +7,15 @@
   }
 }
 
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
 @keyframes translateX {
   from {
     transform: translateX(100%);
@@ -229,4 +238,21 @@
 
 .animate-cascade-opacity--3 {
   animation-delay: 2s;
+}
+
+.animate-in {
+  animation: fadeIn 0.3s forwards;
+}
+
+@keyframes translateToLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.animate-out {
+  animation: fadeOut 0.1s forwards;
 }

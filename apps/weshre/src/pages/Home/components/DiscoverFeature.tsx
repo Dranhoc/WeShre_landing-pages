@@ -75,7 +75,7 @@ const isLg = useMediaQuery('(min-width: 1024px)');
               modules={[Navigation]}>
 
               <SwiperSlide>
-                <div className="s-discover__feature ">
+                <div className="s-discover__feature">
                   <figure><img srcSet={features[0].img} alt="" loading="lazy" /></figure>
                   <div className="s-discover__content">
                     <h4>{features[0].title}</h4>

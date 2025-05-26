@@ -1,7 +1,7 @@
+import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Helmet } from 'react-helmet-async'
 import DiscoverFeature from './components/DiscoverFeature';
-import { useState } from 'react';
 import HomeSlider from './components/HomeSlider';
 import Contact from '../components/contact/Contact'
 
