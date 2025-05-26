@@ -15,7 +15,7 @@ import Dashboard2 from '/src/assets/images/dashboard-2.png?w=250;400;800;&format
 export default function Home(){
 
   const { t } = useTranslation();
-  const [currentIndex, setCurrentIndex] = useState(2);
+  const [currentIndex, setCurrentIndex] = useState(0);
   const changeIndex = (index: number) => {
     setCurrentIndex(index);
   };
@@ -74,7 +74,6 @@ export default function Home(){
                 Follow friends & organizers
               </button>
             </div>
-            <p className='subtitle'>Follow, connect, and explore events with friends, creators, and your community.</p>
             <DiscoverFeature index={currentIndex} />
           </div>
         </section>
@@ -86,8 +85,8 @@ export default function Home(){
             <p className='text'>Take full control of your event with WeShre’s real-time dashboards. Get instant insights into every aspect of your event—from ticket sales and entry trends to attendee behavior and community metrics. WeShre keeps you connected to what’s happening in the moment, so you can make quick, confident decisions and ensure everything runs smoothly.</p>
           </div>
           <div className='s-dashboard__images'>
-            <img className="s-dashboard__image-1" srcSet={Dashboard1} alt="3 weshre's mobile dashboards" loading="lazy"/>
-            <img className="s-dashboard__image-2" srcSet={Dashboard2} alt="screen with the weshre's desktop dashboard" loading="lazy"/>
+            <figure><img className="s-dashboard__image-1" srcSet={Dashboard1} alt="3 weshre's mobile dashboards" loading="lazy"/></figure>
+            <figure><img className="s-dashboard__image-2" srcSet={Dashboard2} alt="screen with the weshre's desktop dashboard" loading="lazy"/></figure>
           </div>
         </section>
       </main>
