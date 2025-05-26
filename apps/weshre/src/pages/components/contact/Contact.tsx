@@ -53,15 +53,12 @@ export default function WSSContact() {
   return (
     <section id="contact" className="s-contact my-100 lg:my-200">
       <h3 ref={ref} className={`s-contact__title ${isVisible ? 'animate-from-bottom' : 'opacity-0'}`}>
-        Let's discuss your project
+        Let's discuss!
       </h3>
       <div className={`separator ${isVisible ? 'animate-from-bottom--px' : 'opacity-0'}`}></div>
       <div className="s-contact__content">
         <div className="s-contact__text">
-          <p>
-            If you have a question, need support, or just want to say hello, feel free to drop us an email below.
-            But if you're reaching out about a new project, go ahead and fill out the form and we'll get back to you with details on how we can bring your idea to life.
-          </p>
+          <p>If you’re interested in a demo, need support, or just want to say hello, feel free to drop us an email below. Go ahead and fill out the form and we'll get back to you.</p>
           <a href="mailto:info@weshre.com">
             <ReactSVG src="/svg/big-arrow.svg" />
             info@weshre.com
