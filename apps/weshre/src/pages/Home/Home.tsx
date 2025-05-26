@@ -3,7 +3,7 @@ import { Helmet } from 'react-helmet-async'
 import DiscoverFeature from './components/DiscoverFeature';
 import { useState } from 'react';
 import HomeSlider from './components/HomeSlider';
-import Contact from './components/contact/Contact'
+import Contact from '../components/contact/Contact'
 
 import WelcomePhone from '/src/assets/images/welcome-bg-iphone.png?w=200;300;&format=webp&quality=90&as=srcset&imagetools';
 import AtoZ from '/src/assets/images/web.png?w=250;800;1200;1600&format=webp&quality=90&as=srcset&imagetools';

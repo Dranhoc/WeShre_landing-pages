@@ -3,10 +3,10 @@ import WelcomeLayout from '@/layouts/WelcomeLayout';
 import { useEffect } from 'react';
 
 import '@repo/scss/index.scss';
-import Privacy from './pages/Privacy';
-import Cookies from './pages/Cookies';
-import Terms from './pages/Terms';
-import Home from './pages/Home';
+import Privacy from './pages/Legals/Privacy';
+import Cookies from './pages/Legals/Cookies';
+import Terms from './pages/Legals/Terms';
+import Home from './pages/Home/Home';
 
 function App() {
 
