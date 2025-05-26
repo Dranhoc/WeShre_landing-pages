@@ -27,7 +27,7 @@ export default function EventAtoZ(){
     setCurrentTab(index);
   };
 
-  const getImageForStep = (index: number, tab: number) => {
+  const getImageForStep = (index: number, tab: number): string => {
   switch (index) {
     case 0:
       return Step0;
@@ -43,9 +43,8 @@ export default function EventAtoZ(){
       if (tab === 1) return Step3tab2;
       if (tab === 2) return Step3tab3;
       break;
-    default:
-      return Step0; 
   }
+  return Step0;
 };
 
   return(
