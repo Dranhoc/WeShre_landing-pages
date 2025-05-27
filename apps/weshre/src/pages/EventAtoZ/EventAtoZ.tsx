@@ -220,7 +220,7 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
 
       <section className='s-participant'>
         <h3 className='title-small-3 mb-20'>Event feed</h3>
-        <p className='text-24 font-medium !text-white max-w-[1000px] mb-40'>More than a simple ticket, the feed is where you connect with others before, during and after the event and find all you need for the smooth running of the event. The feed provides the different features.</p>
+        <p className='text-16 md:text-20 lg:text-24 font-medium !text-white max-w-[1000px] mb-40'>More than a simple ticket, the feed is where you connect with others before, during and after the event and find all you need for the smooth running of the event. The feed provides the different features.</p>
         <h4 className='title-small mb-60'>As a participant&nbsp;:</h4>
 
         <div className="tabulations tabulations--7tabs">

@@ -422,6 +422,7 @@
       max-width: 900px;
       button {
         width: 14.2857%;
+        @apply text-[8px] sm:text-12 md:text-15;
       }
     }
   }
