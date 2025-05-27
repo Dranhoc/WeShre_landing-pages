@@ -1,6 +1,6 @@
 .m-event-az {
   .s-AtoZ {
-    margin-top: 60px;
+    @apply mt-20 md:mt-40 lg:mt-60;
 
     &__tabs {
       display: flex;
@@ -44,28 +44,32 @@
       figure {
         flex-shrink: 0;
         width: 100%;
-        max-width: 591px;
+        // max-width: 400px;
         margin-bottom: auto;
         order: 2;
-        @apply lg:order-1 3xl:max-w-[800px];
+        @apply lg:max-w-400 xl:max-w-[591px] lg:order-1 3xl:max-w-[800px];
       }
     }
 
     &__text {
-      max-width: 660px;
       order: 1;
-      @apply lg:order-2 pt-0 lg:pt-80 3xl:max-w-[800px];
+      @apply lg:max-w-[660px] lg:order-2 pt-0 xl:pt-80 3xl:max-w-[800px];
       h4 {
         font-weight: 600;
         margin-bottom: 25px;
-        @apply text-18 lg:text-20 3xl:text-24;
+        @apply text-center lg:text-left text-18 lg:text-20 3xl:text-24;
       }
       p {
         font-size: 15px;
         font-weight: 500;
         margin-bottom: 15px;
         animation: translateFromBottom 0.5s ease;
-        @apply 3xl:text-18;
+        min-height: 235px;
+        @apply sm:min-h-200 3xl:text-18;
+      }
+      .tabulations {
+        margin-inline: auto;
+        @apply lg:mx-0;
       }
     }
 
@@ -152,6 +156,12 @@
           @apply w-20 lg:w-30;
         }
       }
+    }
+  }
+  .s-participant,
+  .s-organizer {
+    .tabulations {
+      margin-inline: auto;
     }
   }
 }

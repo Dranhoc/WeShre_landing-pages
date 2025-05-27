@@ -2,6 +2,7 @@ import { Helmet } from 'react-helmet-async'
 import { useState } from 'react';
 import { ReactSVG } from 'react-svg';
 import ImageWithAnimation from '../components/ImageWithAnimation';
+import Contact from '@/pages/components/contact/Contact'
 
 import Step0 from '/src/assets/images/event-az/step-0.png?w=250;350;450;600;&format=webp&quality=90&as=srcset&imagetools';
 import Step1 from '/src/assets/images/event-az/step-1.png?w=250;350;450;600;&format=webp&quality=90&as=srcset&imagetools';
@@ -93,6 +94,7 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
 
         <div className={`s-AtoZ__tab ${currentIndex === 4 ? '!hidden' : ''}`}>
           <>
+
           {currentIndex !== 4 && ( 
 
             <ImageWithAnimation 
@@ -116,9 +118,9 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
           {currentIndex === 1 && (
             <>
               <div className="s-AtoZ__text">
-              <h4>Define the event type and page </h4>
-              <p>WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level </p>
-            </div>
+                <h4>Define the event type and page </h4>
+                <p>WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level </p>
+              </div>
             </>
           )}
 
@@ -157,7 +159,7 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
             </div>
             </>
           )}
-          {currentIndex === 3 && (
+          {currentIndex === 3 && (            
             <>
             <div className="s-AtoZ__text">
               <h4>Define the visibility of your event</h4>
@@ -189,32 +191,33 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
                     </>
                   )}
               </div>
+            
             </div>
-     
             </>
             )}
-          </>
-          </div>  
 
-            {currentIndex === 4 && (
-              <>
-              <h4 className='text-24 font-semibold mb-35'>Activate our plugin features depending on your event’s needs</h4>
-              <p className='text-15 font-medium max-w-[1000px] mb-80 lg:mb-150'>Access a variety of specific features tailored to meet the unique need of your events. These include features such as forms, listings, team, carpooling, co-hosting, staff and more. Depending on your event's requirements, you can activate or desactivate these features as needed. Below are the list of available plugins :</p>
-              <div className="s-AtoZ__plugins">
-                {Object.entries(Step4).map(([key, [label, svgPath]]) => (
-                  <div key={key} className="s-AtoZ__plugin ">
-                    <h5 >{label}</h5>
-                    <div className="flex justify-between">
-                      <figure>
-                        <ReactSVG src={svgPath}/>
-                      </figure>
-                      <ReactSVG src='/svg/event-az/arrow.svg' className="self-end arrow" />
-                    </div>
-                  </div>
-                ))}
+          </>
+        </div>  
+
+      {currentIndex === 4 && (
+        <>
+        <h4 className='text-24 font-semibold mb-35'>Activate our plugin features depending on your event’s needs</h4>
+        <p className='text-15 font-medium max-w-[1000px] mb-80 lg:mb-150'>Access a variety of specific features tailored to meet the unique need of your events. These include features such as forms, listings, team, carpooling, co-hosting, staff and more. Depending on your event's requirements, you can activate or desactivate these features as needed. Below are the list of available plugins :</p>
+        <div className="s-AtoZ__plugins">
+          {Object.entries(Step4).map(([key, [label, svgPath]]) => (
+            <div key={key} className="s-AtoZ__plugin ">
+              <h5 >{label}</h5>
+              <div className="flex justify-between">
+                <figure>
+                  <ReactSVG src={svgPath}/>
+                </figure>
+                <ReactSVG src='/svg/event-az/arrow.svg' className="self-end arrow" />
               </div>
-              </>
-            )}
+            </div>
+          ))}
+        </div>
+        </>
+      )}
 
       </section>
 
@@ -277,6 +280,8 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
         </div>  
 
       </section>
+
+      <Contact />
 
     </main>
     </>
