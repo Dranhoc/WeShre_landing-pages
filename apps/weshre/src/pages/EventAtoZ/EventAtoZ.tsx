@@ -72,9 +72,9 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
   return(
     <>
     <Helmet>
-      <title>WeShre</title>
+      <title>WeShre - Event from A to Z</title>
       <meta name="description" content="WeShre app - The 360° social event platform : all you need in one place to find, create and manage events & communities " />
-      <meta property="og:title" content="Discover WeShre : The 360° social event platform" />
+      <meta property="og:title" content="Discover WeShre : Your events from A to Z" />
     </Helmet>
 
     <main className='m-event-az'>

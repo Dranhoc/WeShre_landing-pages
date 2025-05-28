@@ -8,6 +8,8 @@ import Cookies from './pages/Legals/Cookies';
 import Terms from './pages/Legals/Terms';
 import Home from './pages/Home/Home';
 import EventAtoZ from './pages/EventAtoZ/EventAtoZ';
+import CustomizedSpace from './pages/Customized-space/CustomizedSpace';
+import DedicatedProfiles from './pages/Dedicated-profiles/DedicatedProfiles';
 
 function App() {
 
@@ -25,6 +27,8 @@ function App() {
             <Route path="/" element={<WelcomeLayout />} >
               <Route index element={<Home />} />
               <Route path="event-az/" element={<EventAtoZ />} />
+              <Route path="customized-space/" element={<CustomizedSpace />} />
+              <Route path="dedicated-profiles/" element={<DedicatedProfiles />} />
               <Route path="privacy/" element={<Privacy />} />
               <Route path="cookies/" element={<Cookies />} />
               <Route path="terms/" element={<Terms />} />

@@ -1,5 +1,6 @@
 @use "header" as *;
 @use "event-az" as *;
+@use "custom-space-dedicated-profiles" as *;
 
 .page-welcome {
   position: relative;
@@ -422,6 +423,13 @@
       max-width: 900px;
       button {
         width: 14.2857%;
+        @apply text-[8px] sm:text-12 md:text-15;
+      }
+    }
+    &--4tabs {
+      max-width: 1200px;
+      button {
+        width: 25%;
         @apply text-[8px] sm:text-12 md:text-15;
       }
     }
