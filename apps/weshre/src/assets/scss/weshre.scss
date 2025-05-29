@@ -2,6 +2,7 @@
 @use "event-az" as *;
 @use "custom-space-dedicated-profiles" as *;
 @use "finances" as *;
+@use "pricing" as *;
 
 .page-welcome {
   position: relative;
@@ -72,6 +73,18 @@
     }
   }
 
+  /* Chrome, Safari, Edge, Opera */
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  /* Firefox */
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+
   .s-welcome {
     position: relative;
     display: flex;
@@ -131,6 +144,11 @@
       width: 100%;
       height: 100%;
       z-index: -1;
+    }
+    &--small {
+      h3 {
+        @apply py-50 md:py-60 lg:py-80 text-neg-8-26 sm:text-neg-8-32 md:text-neg-8-36 lg:text-neg-8-[45px] 2xl:text-neg-8-[54px] leading-[1.1];
+      }
     }
   }
 

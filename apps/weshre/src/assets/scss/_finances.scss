@@ -15,7 +15,6 @@
   .s-financial-hero {
     display: flex;
     grid-template-columns: 1fr 1fr;
-    // grid-template-rows: 1fr 1fr;
     @apply lg:grid flex-col lg:flex-row gap-20 lg:gap-10 my-100 lg:my-150;
 
     h4 {

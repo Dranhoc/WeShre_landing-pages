@@ -1,0 +1,89 @@
+.m-pricing {
+  @apply pt-20 md:pt-40 lg:pt-60;
+  .s-calculate {
+    display: flex;
+    gap: 80px;
+    @apply pt-60 md:pt-80 lg:pt-100 pb-80 md:pb-120 lg:pb-150 flex-col lg:flex-row;
+
+    h4 {
+      margin-bottom: 30px;
+      @apply lg:mb-50;
+    }
+
+    &__form {
+      @apply w-full lg:w-[55%];
+    }
+
+    &__item {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding: 15px 0;
+      border-bottom: 1px solid var(--primary-color);
+      width: 50%;
+      font-size: 16px;
+      @apply sm:text-20;
+      button {
+        all: unset;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+      }
+      .btn-plan {
+        display: flex;
+        align-items: center;
+        padding-top: 15px;
+        border-top: 1px solid var(--primary-color);
+      }
+
+      &--double {
+        width: 100%;
+        @apply flex-col md:flex-row;
+
+        // button {
+        //   width: 50%;
+        //   svg {
+        //     padding-left: 2px;
+        //     width: 18px;
+        //     height: 20px;
+        //   }
+        // }
+        label {
+          all: unset;
+          padding-right: 5px;
+        }
+        input {
+          all: unset;
+          width: 60px;
+          cursor: pointer;
+        }
+        .input-tickets,
+        .input-price {
+          display: flex;
+          align-items: center;
+          all: unset;
+          width: 100%;
+          @apply md:w-1/2;
+        }
+        .input-price {
+          border-bottom: 1px solid var(--primary-color);
+          padding-bottom: 15px;
+          @apply md:border-none md:pb-0;
+        }
+        .input-tickets {
+          padding-top: 15px;
+          @apply md:pt-0;
+        }
+      }
+      &--wide {
+        width: 100%;
+        button {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          width: 100%;
+        }
+      }
+    }
+  }
+}

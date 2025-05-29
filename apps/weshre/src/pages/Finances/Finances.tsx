@@ -76,7 +76,7 @@ export default function Finances(){
           </div>
         </section>
 
-        <section className='s-hero-text'>
+        <section className='s-hero-text s-hero-text--small'>
           <h3>One platform. Every payment. Total financial clarity. Start managing your event finances the smart way.</h3>
           <img srcSet={BGHero} alt="" role="presentation" loading='lazy' />
         </section>
