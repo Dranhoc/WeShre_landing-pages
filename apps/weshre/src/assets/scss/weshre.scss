@@ -444,14 +444,14 @@
       figure {
         flex-shrink: 0;
         width: 100%;
-        animation: fadeIn 0.5s forwards;
+        animation: fadeIn 0.3s forwards;
         @apply lg:order-1 max-w-200 xl:max-w-[272px];
       }
       .text {
         display: flex;
         flex-direction: column;
         gap: 15px;
-        animation: fadeIn 0.5s forwards;
+        animation: fadeIn 0.3s forwards;
         @apply lg:order-2;
 
         .title {

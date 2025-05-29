@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet-async'
 import { ReactSVG } from 'react-svg';
-// import Contact from '@/pages/components/contact/Contact'
+import Contact from '@/pages/components/contact/Contact'
 import { useState } from 'react';
 import BGHero from '/src/assets/images/background-hero-2.png?w=250;800;1200;1600;2400&format=webp&quality=90&as=srcset&imagetools';
 
@@ -17,9 +17,9 @@ export default function Finances(){
     <>
 
       <Helmet>
-        <title>WeShre - Dedicated Profiles</title>
+        <title>WeShre - Finances</title>
         <meta name="description" content="WeShre app - The 360° social event platform : all you need in one place to find, create and manage events & communities " />
-        <meta property="og:title" content="Discover WeShre : Dedicated Profiles" />
+        <meta property="og:title" content="Discover WeShre : Finances" />
       </Helmet>
 
       <main className="m-finances">
@@ -47,8 +47,8 @@ export default function Finances(){
             {currentTab === 0 && (
               <>
                 <div className="text">
-                  <h3 className='title'>Lorem, ipsum dolor.</h3>
-                  <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ea error illum debitis inventore, nemo non eaque deserunt itaque ducimus delectus. Suscipit exercitationem quis aliquid ut error, eaque vero ducimus fugit!</p>
+                  <h3 className='title'>Ticket Sales Made Simple</h3>
+                  <p>Boost ticket sales by selling directly on your event page with a smooth, built-in checkout experience. Monitor sales in real time and expand your audience</p>
                 </div>
                 <figure><img src="src/assets/images/finances/phone-1.png" alt="" /></figure>
               </>
@@ -114,6 +114,8 @@ export default function Finances(){
             </button>
 
         </section>
+
+        <Contact />
         
 
       </main>

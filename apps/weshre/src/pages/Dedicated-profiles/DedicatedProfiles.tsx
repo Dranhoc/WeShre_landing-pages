@@ -155,6 +155,8 @@ export default function DedicatedProfiles(){
           </div>
         </section>
 
+        <Contact />
+
       </main>
     </>
   );
