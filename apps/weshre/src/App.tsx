@@ -10,6 +10,7 @@ import Home from './pages/Home/Home';
 import EventAtoZ from './pages/EventAtoZ/EventAtoZ';
 import CustomizedSpace from './pages/Customized-space/CustomizedSpace';
 import DedicatedProfiles from './pages/Dedicated-profiles/DedicatedProfiles';
+import Finances from './pages/Finances/Finances';
 
 function App() {
 
@@ -29,6 +30,7 @@ function App() {
               <Route path="event-az/" element={<EventAtoZ />} />
               <Route path="customized-space/" element={<CustomizedSpace />} />
               <Route path="dedicated-profiles/" element={<DedicatedProfiles />} />
+              <Route path="finances/" element={<Finances />} />
               <Route path="privacy/" element={<Privacy />} />
               <Route path="cookies/" element={<Cookies />} />
               <Route path="terms/" element={<Terms />} />
