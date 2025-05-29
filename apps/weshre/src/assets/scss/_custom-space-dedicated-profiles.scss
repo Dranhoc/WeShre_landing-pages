@@ -16,6 +16,7 @@
         width: 50%;
         padding-top: 70px;
         padding-bottom: 60px;
+        @apply md:pb-80 lg:pb-100;
 
         &--1 {
           border-bottom-right-radius: 30px;
@@ -56,7 +57,7 @@
   .decor-radius {
     position: relative;
     width: 100%;
-    height: 90px;
+    height: 45px;
     z-index: 0;
     background-color: var(--secondary-color);
     max-width: 2560px;
@@ -151,6 +152,38 @@
     h3 {
       letter-spacing: normal;
       @apply text-24 md:text-26 lg:text-32 font-bold mb-60 lg:mb-120;
+    }
+  }
+
+  .s-communities {
+    &__calendar {
+      h3 {
+        margin-bottom: 30px;
+      }
+      .magic-button {
+        position: relative;
+        padding: 20px;
+        margin-top: 10px;
+        margin-bottom: 40px;
+        z-index: 1;
+        &::after {
+          position: absolute;
+          content: "";
+          inset: 0;
+          // left: -17px;
+          width: 100%;
+          height: 100%;
+          background-color: var(--red-color);
+          border-radius: 50%;
+          opacity: 0;
+          filter: blur(20px);
+          z-index: -1;
+          animation: pulse 4s infinite ease-in-out;
+        }
+        &:hover::after {
+          animation-play-state: paused;
+        }
+      }
     }
   }
 

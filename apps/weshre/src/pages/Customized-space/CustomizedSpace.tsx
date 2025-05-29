@@ -48,7 +48,7 @@ export default function CustomizedSpace(){
             <div className="s-control__content">
 
               <div className="item order-1">
-                <h4 className='sm:flex gap-20 items-center col-span-2 mb-15 sm:mb-0'>  Manage access and authorisation</h4>
+                <h4 className='sm:flex gap-20 items-center col-span-2 mb-15 sm:mb-0'><ReactSVG src="/svg/customized-space/key.svg"/>  Manage access and authorisation</h4>
                 <p>Define how users can join your community&nbsp;: Open access, ask to join, pay a membership or connect to your user database. You can create various role with different authorisations to attribute to your members.</p>
               </div>
 
@@ -85,6 +85,11 @@ export default function CustomizedSpace(){
 
             <div className="s-communities__calendar">
               <h3>One magic  button to give you access to all the community’s events</h3>
+
+              <button className='magic-button'>
+                <ReactSVG src="/svg/customized-space/magic-button.svg"/>
+              </button>
+
               <div className="flex flex-col lg:flex-row mb-60 md:mb-80 lg:mb-120 lg:gap-120 w-full">
 
                 <figure className="lg:w-[40%] items-start max-w-[500px] lg:max-w-full order-2 lg:order-1">
