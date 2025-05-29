@@ -74,12 +74,49 @@ export default function DedicatedProfiles(){
               Sell merch & membership
             </button>
           </div>
+
+          <div className="tabulations--4tabs tabulations__content xl:pt-40">
+            {currentTab === 0 && (
+              <>
+                <div className="text">
+                  <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Neque veritatis delectus quos commodi animi impedit, expedita culpa, quia quibusdam, officia dolores. Doloribus, laboriosam officiis similique voluptates in amet maxime adipisci iure deleniti vero rerum temporibus eaque ex error voluptatem! Unde deserunt ipsam voluptates molestias impedit hic quibusdam cum itaque consequuntur!</p>
+                </div>
+                <figure><img src="src/assets/images/dedicated-profiles/communication.png" alt="" /></figure>
+              </>
+            )}
+            {currentTab === 1 && (
+              <>
+                <div className="text">
+                  <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Neque veritatis delectus quos commodi animi impedit, expedita culpa, quia quibusdam, officia dolores. Doloribus, laboriosam officiis similique voluptates in amet maxime adipisci iure deleniti vero rerum temporibus eaque ex error voluptatem! Unde deserunt ipsam voluptates molestias impedit hic quibusdam cum itaque consequuntur!</p>
+                </div>
+                <figure><img src="src/assets/images/dedicated-profiles/communication.png" alt="" /></figure>
+              </>
+            )}
+            {currentTab === 2 && (
+              <>
+                <div className="text">
+                  <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Neque veritatis delectus quos commodi animi impedit, expedita culpa, quia quibusdam, officia dolores. Doloribus, laboriosam officiis similique voluptates in amet maxime adipisci iure deleniti vero rerum temporibus eaque ex error voluptatem! Unde deserunt ipsam voluptates molestias impedit hic quibusdam cum itaque consequuntur!</p>
+                </div>
+                <figure><img src="src/assets/images/dedicated-profiles/communication.png" alt="" /></figure>
+              </>
+            )}
+            {currentTab === 3 && (
+              <>
+                <div className="text">
+                  <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Neque veritatis delectus quos commodi animi impedit, expedita culpa, quia quibusdam, officia dolores. Doloribus, laboriosam officiis similique voluptates in amet maxime adipisci iure deleniti vero rerum temporibus eaque ex error voluptatem! Unde deserunt ipsam voluptates molestias impedit hic quibusdam cum itaque consequuntur!</p>
+                </div>
+                <figure><img src="src/assets/images/dedicated-profiles/communication.png" alt="" /></figure>
+              </>
+            )}
+          </div>
+
         </section>
 
         <section className='s-profiles-type'>
 
           <h3>Types of professional profiles</h3>
           <div className="faq">
+
             <div className="faq__item">
               <button className='faq__button' onClick={itemActive}>University <ReactSVG src="/svg/chevron-down.svg" className='chevron'/></button>
               <p onClick={itemActive}>WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level</p>
@@ -103,6 +140,19 @@ export default function DedicatedProfiles(){
              
           </div>
 
+        </section>
+
+        <section className='s-communication'>
+          <div className="ws-title">
+            <h3 className='title'>Make <span className="text-gradient">communication</span> across your team easy and well structured</h3> 
+          </div>
+          <div className="s-communication__content">
+            <div className="text">
+              <p><span>Channels</span> are build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level </p>
+              <p><span>Groups</span> are build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level</p>
+            </div>
+            <figure><img src="src/assets/images/dedicated-profiles/communication.png" alt="" /></figure>
+          </div>
         </section>
 
       </main>

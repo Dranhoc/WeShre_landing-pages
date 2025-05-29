@@ -48,7 +48,7 @@ export default function CustomizedSpace(){
             <div className="s-control__content">
 
               <div className="item order-1">
-                <h4 className='sm:flex gap-20 items-center col-span-2 mb-15 sm:mb-0'> <ReactSVG src="/svg/customized-space/key.svg"/>Manage access and authorisation</h4>
+                <h4 className='sm:flex gap-20 items-center col-span-2 mb-15 sm:mb-0'>  Manage access and authorisation</h4>
                 <p>Define how users can join your community&nbsp;: Open access, ask to join, pay a membership or connect to your user database. You can create various role with different authorisations to attribute to your members.</p>
               </div>
 
