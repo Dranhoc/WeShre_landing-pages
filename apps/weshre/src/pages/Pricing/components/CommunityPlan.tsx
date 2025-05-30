@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { ReactSVG } from 'react-svg';
 
 export default function CommunityPlan() {
 
@@ -40,7 +41,14 @@ export default function CommunityPlan() {
         <div className="s-community__grid">
           <button className="s-community__item item-1">
             <span className="type">Freemium</span>
-            <span className="price">Free</span>
+            <div className="s-community__wrapper-content">
+              <div className="s-community__content">
+                <ul>
+                  <li>Join unlimited communities</li>
+                </ul>
+              </div>
+              <span className="price">Free</span>
+            </div>
           </button>
 
           <button className="s-community__item item-2">
@@ -48,9 +56,9 @@ export default function CommunityPlan() {
             <div className="s-community__wrapper-content">
               <div className="s-community__content">
                 <ul>
-                  <li><strong>1</strong> community</li>
+                  <li><strong>1&nbsp;</strong>&nbsp;community</li>
                   <li><strong>500</strong> members</li>
-                  <li><strong>1</strong> admin</li>
+                  <li><strong>1&nbsp;</strong> admin</li>
                 </ul>
               </div>
               <span className="price">49<span className="euro">€</span></span>
@@ -61,9 +69,9 @@ export default function CommunityPlan() {
             <div className="s-community__wrapper-content">
               <div className="s-community__content">
                 <ul>
-                  <li><strong>1</strong> community</li>
+                  <li><strong>1&nbsp;</strong>&nbsp;community</li>
                   <li><strong>1000</strong> members</li>
-                  <li><strong>5</strong> admins</li>
+                  <li><strong>5&nbsp;</strong> admins</li>
                 </ul>
               </div>
               <span className="price">129<span className="euro">€</span></span>
@@ -75,12 +83,13 @@ export default function CommunityPlan() {
             <div className="s-community__wrapper-content">
               <div className="s-community__content">
                 <ul>
-                  <li><strong>1</strong> community</li>
-                  <li><strong>Custom</strong> members</li>
-                  <li><strong>Custom</strong> admin</li>
+                  <li><strong>1&nbsp;</strong>&nbsp;community</li>
+                  <li><strong>custom</strong> members</li>
+                  <li><strong>custom</strong> admins</li>
                 </ul>
               </div>
-              <span className="price">99<span className="euro">€</span></span>
+              <button className='btn-contact'>Contact us</button>
+              {/* <span className="price">99<span className="euro">€</span></span> */}
             </div>
 
           </button>
