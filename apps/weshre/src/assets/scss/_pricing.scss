@@ -23,7 +23,7 @@
       border-bottom: 1px solid var(--primary-color);
       width: 50%;
       font-size: 16px;
-      max-height: 80px;
+      max-height: 160px;
       overflow: hidden;
       will-change: max-height;
       transition: max-height 0.3s ease;
@@ -81,6 +81,7 @@
       }
 
       &--double {
+        display: flex;
         width: 100%;
         @apply flex-col md:flex-row;
 
@@ -97,7 +98,6 @@
         .input-price {
           display: flex;
           align-items: center;
-          all: unset;
           width: 100%;
           @apply md:w-1/2;
         }
@@ -107,7 +107,7 @@
           @apply md:border-none md:pb-0;
         }
         .input-tickets {
-          padding-top: 15px;
+          padding-top: 12px;
           @apply md:pt-0;
         }
       }
@@ -214,7 +214,6 @@
     &:focus,
     &.mobile-active {
       color: var(--body-color);
-      // border-color: transparent;
       &::after {
         opacity: 0;
       }
@@ -305,6 +304,7 @@
 }
 
 .s-community {
+  @apply mt-30;
   &__grid {
     display: flex;
     flex-direction: column;
