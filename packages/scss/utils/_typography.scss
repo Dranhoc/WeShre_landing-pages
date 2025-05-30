@@ -32,6 +32,18 @@
     --red-color: #ff5555;
     --red-color-darken: #d73333;
 
+    --plan-1: radial-gradient(ellipse at top left, #cdff6a, #d7ff88 20%, #ffffff00 60%),
+      radial-gradient(ellipse at top right, #8effd7, #81fbd4 20%, #ffffff00 60%), linear-gradient(#a38dff);
+
+    --plan-2: linear-gradient(-10deg, rgb(255, 100, 100), rgb(255, 100, 100) 30%, #ffffff00 60%),
+      linear-gradient(50deg, #f538f2, #f538f2 10%, #ffffff00 50%), linear-gradient(#ffd5fe);
+
+    --plan-3: radial-gradient(ellipse at top left, #29f9a9, #29f9a9 20%, #ffffff00 50%),
+      radial-gradient(ellipse at top right, #f3ff0f, #f3ff0f 20%, #ffffff00 60%), linear-gradient(#fbffe5);
+
+    --plan-4: radial-gradient(ellipse at top left, #b03eca, #b03eca 5%, #ffffff00 50%),
+      radial-gradient(ellipse at top right, #58dbff, #58dbff 20%, #ffffff00 60%), linear-gradient(#b7ffe8);
+
     @apply font-montserrat;
   }
 
