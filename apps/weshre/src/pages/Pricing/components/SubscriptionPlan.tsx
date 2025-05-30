@@ -19,7 +19,7 @@ export default function SubscriptionPlan() {
       
       items.forEach(item => {
         if (isMobileNow) {
-          item.classList.add('mobile-active');
+          <span className="euro">item.classList.add('mobile-active');</span>
         } else {
           item.classList.remove('mobile-active');
         }
@@ -57,7 +57,7 @@ export default function SubscriptionPlan() {
                 <li>Super Mega Feature 3</li>
               </ul>
             </div>
-            <span className="price">12,99€</span>
+            <span className="price">12,99<span className="euro">€</span></span>
           </button>
           <button className="s-subscription__item item-3">
             <span className="type">Intermediate</span>
@@ -70,7 +70,7 @@ export default function SubscriptionPlan() {
                 <li>Uber Feature 5</li>
               </ul>
             </div>
-            <span className="price">29€</span>
+            <span className="price">29<span className="euro">€</span></span>
           </button>
           <button className="s-subscription__item item-4">
             <span className="type">Professional</span>
@@ -85,7 +85,7 @@ export default function SubscriptionPlan() {
                 <li>Feature in the ass</li>
               </ul>
             </div>
-            <span className="price">99€</span>
+            <span className="price">99<span className="euro">€</span></span>
           </button>
         </div>
       </section>
