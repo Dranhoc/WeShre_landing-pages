@@ -4,8 +4,11 @@ import { useScrollAnimation } from "@repo/hooks/useScrollAnimation";
 import { useContactForm } from "./useContactForm";
 import { SuccessMessage } from "./ContactFormMessages";
 import { Link } from "react-router-dom";
+import { useComponentTranslation } from "@/i18n";
 
 export default function WSSContact() {
+  const t = useComponentTranslation('contact');
+
   const { ref, isVisible } = useScrollAnimation<HTMLDivElement>({
     threshold: 0.5,
     delay: 100
@@ -45,16 +48,15 @@ export default function WSSContact() {
 
   return (
     <section id="contact" className="s-contact my-100 lg:my-200">
-      <h3 ref={ref} className={`s-contact__title ${isVisible ? 'animate-from-bottom' : 'opacity-0'}`}>
-        Let's discuss your project
+      <h3 ref={ref} className={`s-contact__title ${isVisible ? 'animate-from-bottom' : 'opacity-0'}
+        editable`}
+        data-key="Contact.title">
+        {t('discuss')}
       </h3>
       <div className={`separator ${isVisible ? 'animate-from-bottom--px' : 'opacity-0'}`}></div>
       <div className="s-contact__content">
         <div className="s-contact__text">
-          <p>
-            If you have a question, need support, or just want to say hello, feel free to drop us an email below.
-            But if you're reaching out about a new project, go ahead and fill out the form and we'll get back to you with details on how we can bring your idea to life.
-          </p>
+          <p className="editable" data-key="Contact.question">{t('question')}</p>
           <a href="mailto:studio@weshre.com">
             <ReactSVG src="/svg/big-arrow.svg" />
             studio@weshre.com
@@ -62,13 +64,13 @@ export default function WSSContact() {
         </div>
 
         <div className="s-contact__form">
-          <h4>Get in touch</h4>
+          <h4>{t('form.title')}</h4>
           <form onSubmit={handleSubmit}>
             <div className="form-row" ref={ref2}>
-              <label htmlFor="name" className="sr-only">Your name</label>
+              <label htmlFor="name" className="sr-only">{t('form.name')}</label>
               <input
                 type="text"
-                placeholder="Your name*"
+                placeholder={t('form.name')+"*"}
                 id="name"
                 name="name"
                 value={formData.name}
@@ -80,10 +82,10 @@ export default function WSSContact() {
                 required
                 minLength={2}
               />
-              <label htmlFor="email" className="sr-only">Your email</label>
+              <label htmlFor="email" className="sr-only">{t('form.email')}</label>
               <input
                 type="email"
-                placeholder="Your email*"
+                placeholder={t('form.email')+"*"}
                 id="email"
                 name="email"
                 value={formData.email}
@@ -95,12 +97,12 @@ export default function WSSContact() {
                 required
               />
             </div>
-            <label htmlFor="message" className="sr-only">Your message</label>
+            <label htmlFor="message" className="sr-only">{t('form.message')}</label>
             <textarea
               className={`${isVisible2 ? 'animate-from-bottom--px' : 'opacity-0'}`}
               name="message"
               id="message"
-              placeholder="Your message*"
+              placeholder= {t('form.message')+"*"}
               ref={textareaRef}
               value={formData.message}
               onChange={(e) => {
@@ -118,7 +120,7 @@ export default function WSSContact() {
               minLength={10}
             />
             <div className="relative flex gap-10 items-center mb-4">
-              <label htmlFor="policy" className="sr-only">Accept Private Policy</label>
+              <label htmlFor="policy" className="sr-only">{t('form.privacy')}</label>
               <input
                 type="checkbox"
                 name="policy"
@@ -128,7 +130,7 @@ export default function WSSContact() {
                 disabled={isSubmitting}
               />
               <span className="text-12 sm:text-16 lg:text-[24px]">
-                I accept the <Link to="/privacy/" target="_blank" className="link">privacy policy</Link>
+                {t('form.privacy_text')} <Link to="/privacy/" target="_blank" className="link">{t('form.privacy_link')}</Link>
               </span>
               
             <SuccessMessage show={isSuccess} />
@@ -140,7 +142,7 @@ export default function WSSContact() {
             </div>
             
             <button type="submit"className="btn-studio ml-auto mt-70" disabled={isSubmitting}>
-              <span>{isSubmitting ? 'Sending...' : 'Submit'}</span>
+              <span>{isSubmitting ? t('form.sending') : t('form.submit')}</span>
               <ReactSVG src="/svg/double-chevron-right.svg" />
             </button>
           </form>

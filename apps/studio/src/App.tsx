@@ -7,20 +7,32 @@ import WSSServices from './pages/WSSServices';
 import Cookies from './pages/Cookies';
 import Privacy from './pages/Privacy';
 import Terms from './pages/Terms';
+import i18n from './i18n';
 
 
 function App() {
 
   useEffect(() => {
     const timer = setTimeout(() => {
-      console.log('Application chargée - prête pour le prérendu');
       document.dispatchEvent(new Event('app-rendered'));
     }, 1000); 
     
     return () => clearTimeout(timer);
   }, []);
+
+  useEffect(() => {
+    if(i18n.language != localStorage.getItem('language')) {
+      i18n.changeLanguage(localStorage.getItem('language') || 'en');
+    }
+  }, []);
+
+  const getBaseName = () => {
+    if (window.location.pathname.startsWith("/api")) return "/api";
+    return "/";
+  };
+
   return (
-        <BrowserRouter basename={import.meta.env.BASE_URL}>
+        <BrowserRouter basename={getBaseName()}>
           <Routes>
             <Route path="/"element={<StudioLayout />} >
               <Route index element={<WSStudio />} />

@@ -1,3 +1,4 @@
+import { useComponentTranslation } from '@/i18n';
 import React, { useState, useRef, useEffect } from 'react';
 
 interface ImageData {
@@ -7,14 +8,14 @@ interface ImageData {
 }
 
 const images: ImageData[] = [
-  { url: 'img/hugo.jpg', name: 'Barnabé Dardenne', description: 'Sales representative' },
-  { url: 'img/christophe.jpg', name: 'Hugo Simon', description: 'Project manager and web designer' },
-  { url: 'img/julien.png', name: 'Christophe Leroy', description: 'Front-end developer' },
-  { url: 'img/barnabe.png', name: 'Julien Leclercq', description: 'Back-end developer' },
-  { url: 'img/hugo.jpg', name: 'Barnabé Dardenne', description: 'Sales Representative' },
-  { url: 'img/christophe.jpg', name: 'Hugo Simon', description: 'Project manager and web designer' },
-  { url: 'img/julien.png', name: 'Christophe Leroy', description: 'Front-end developer' },
-  { url: 'img/barnabe.png', name: 'Julien Leclerq', description: 'Back-end developer' },
+  { url: 'img/hugo.jpg', name: 'Barnabé Dardenne', description: 'sales' },
+  { url: 'img/christophe.jpg', name: 'Hugo Simon', description: 'designer' },
+  { url: 'img/julien.png', name: 'Christophe Leroy', description: 'frontend' },
+  { url: 'img/barnabe.png', name: 'Julien Leclercq', description: 'backend' },
+  { url: 'img/hugo.jpg', name: 'Barnabé Dardenne', description: 'sales' },
+  { url: 'img/christophe.jpg', name: 'Hugo Simon', description: 'designer' },
+  { url: 'img/julien.png', name: 'Christophe Leroy', description: 'frontend' },
+  { url: 'img/barnabe.png', name: 'Julien Leclerq', description: 'backend' },
 ];
 
 const getResponsiveConfig = () => {
@@ -70,6 +71,7 @@ interface ImagePosition {
 }
 
 const ImageSlider: React.FC = () => {
+  const t = useComponentTranslation('imageslider');
   const [config, setConfig] = useState(getResponsiveConfig());
   const [zones, setZones] = useState(calculateZones(config));
   
@@ -181,8 +183,8 @@ const ImageSlider: React.FC = () => {
                         {image.name}
                       </h4>
                       
-                      <p className="!text-12 md:!text-15 xl:!text-20">
-                        {image.description}
+                      <p className="!text-12 md:!text-15 xl:!text-20 editable" data-key={`imageslider.${image.description}`}>
+                        {t(`${image.description}`)}
                       </p>
                     </div>
                   )}
