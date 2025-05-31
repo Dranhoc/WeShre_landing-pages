@@ -6,6 +6,7 @@
     "exports": {
         "./useScrollAnimation": "./useScrollAnimation.tsx",
         "./useScrollToAnchor": "./useScrollToAnchor.tsx",
-        "./ScrollToTop": "./ScrollToTop.tsx"
+        "./ScrollToTop": "./ScrollToTop.tsx",
+        "./Languages": "./Languages.ts"
     }
 }

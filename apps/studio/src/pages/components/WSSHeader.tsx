@@ -2,6 +2,8 @@ import { ReactSVG } from "react-svg"
 import { Link} from "react-router-dom";
 import { useScrollToAnchor } from "@repo/hooks/useScrollToAnchor";
 import { useState, useEffect } from "react";
+import i18n, { useComponentTranslation } from "@/i18n";
+import { useLanguages } from "@repo/hooks/Languages";
 
 interface WSSHeaderProps {
   isMenuOpen: boolean;
@@ -9,9 +11,15 @@ interface WSSHeaderProps {
 }
 
 export default function WSSHeader({ isMenuOpen, setIsMenuOpen }: WSSHeaderProps) {
+  const t = useComponentTranslation('header');
   const { navigateToAnchor, scrollToElement } = useScrollToAnchor();
   const [prevScrollPos, setPrevScrollPos] = useState(0);
   const [visible, setVisible] = useState(true);
+  const [language, setLanguage] = useState<string>(() => {
+    return (localStorage.getItem('language') || "");
+  });
+
+  const { switchLanguage } = useLanguages(language, setLanguage, i18n);
   
   const toggleMenu = () => {
     setIsMenuOpen(!isMenuOpen);
@@ -62,13 +70,13 @@ export default function WSSHeader({ isMenuOpen, setIsMenuOpen }: WSSHeaderProps)
           <ReactSVG src="/svg/closeX.svg" />
         </button>
 
-        <Link className="btn-header" onClick={closeMenu} to="/services/">Our services</Link>
+        <Link className="btn-header editable" onClick={closeMenu} to="/services/" data-key="Header.services">{t('services')}</Link>
 
-        <button className="self-end btn-header" 
+        <button className="self-end btn-header editable" data-key="Header.about"
           onClick={() => {
             navigateToAnchor('/#about-us', { offset: 10 });
             closeMenu();
-          }}>About us
+          }}>{t('about')}
         </button>
 
         <Link className="btn-header" onClick={closeMenu} to="https://weshre.com">WeShre</Link>
@@ -79,7 +87,7 @@ export default function WSSHeader({ isMenuOpen, setIsMenuOpen }: WSSHeaderProps)
             scrollToElement('contact', { offset: 40 });
             closeMenu();
           }}>
-          <span>Let's discuss</span><ReactSVG src="/svg/double-chevron-right.svg" />
+          <span className="editable" data-key="Header.discuss">{t('button.discuss')}</span><ReactSVG src="/svg/double-chevron-right.svg" />
         </button>
 
       </nav>
@@ -89,14 +97,14 @@ export default function WSSHeader({ isMenuOpen, setIsMenuOpen }: WSSHeaderProps)
         <button
           className="btn-studio !hidden lg:!flex"
           onClick={() => scrollToElement('contact', { offset: 40 })}>
-          <span>Let's discuss</span>
+          <span>{t('button.discuss')}</span>
           <ReactSVG src="/svg/double-chevron-right.svg" />
         </button>
         <button
           className="lg:hidden ml-auto btn-burger"
           onClick={toggleMenu}
-          aria-label="Open menu"
-          title="Open menu">
+          aria-label={t('button.open')}
+          title={t('button.open')}>
           <ReactSVG src="/svg/burger.svg" />
         </button>
       </div>
