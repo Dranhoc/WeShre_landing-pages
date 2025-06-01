@@ -20,6 +20,11 @@ export default function Finances(){
     setCurrentTab(index);
   };
 
+  const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
+  const [focusedIndex, setFocusedIndex] = useState<number | null>(null);
+
+  const isActive = (index: number) => hoveredIndex === index || focusedIndex === index;
+
   return (
     <>
 
@@ -90,10 +95,21 @@ export default function Finances(){
 
         <section className="s-financial-hero">
 
-            <h4 className='!order-1'>Complete Financial Overview <ReactSVG src="/svg/arrow-bottom-right.svg"/></h4>
-            <h4 className='!order-3 lg:!order-2 mt-50 lg:mt-0'>Powerful Financial Management Tools <ReactSVG src="/svg/arrow-top-right.svg"/></h4>
+            <h4 className={`!order-1 arrow-up ${isActive(0) ? 'hovered' : ''}`}>
+              Complete Financial Overview <ReactSVG src="/svg/arrow-top-right.svg" />
+            </h4>
 
-            <button className='!order-2 lg:!order-3'>
+            <h4 className={`!order-3 lg:!order-2 mt-50 lg:mt-0 arrow-up ${isActive(1) ? 'hovered' : ''}`}>
+              Powerful Financial Management Tools <ReactSVG src="/svg/arrow-top-right.svg" />
+            </h4>
+
+            <button
+              className="!order-2 lg:!order-3"
+              onMouseEnter={() => setHoveredIndex(0)}
+              onMouseLeave={() => setHoveredIndex(null)}
+              onFocus={() => setFocusedIndex(0)}
+              onBlur={() => setFocusedIndex(null)}
+            >
               <img srcSet={Finance1} alt="" role="presentation"/>
               <div className="overlay">
                 <div>
@@ -106,7 +122,14 @@ export default function Finances(){
                 </div>
               </div>
             </button>
-            <button className='!order-4'>
+
+            <button
+              className="!order-4"
+              onMouseEnter={() => setHoveredIndex(1)}
+              onMouseLeave={() => setHoveredIndex(null)}
+              onFocus={() => setFocusedIndex(1)}
+              onBlur={() => setFocusedIndex(null)}
+            >
               <img srcSet={Finance2} alt="" role="presentation" />
               <div className="overlay">
                 <div>
