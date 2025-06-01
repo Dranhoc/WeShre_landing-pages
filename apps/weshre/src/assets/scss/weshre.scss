@@ -15,7 +15,7 @@
   footer {
     position: relative;
     width: 100%;
-    max-width: 2560px;
+    max-width: 2050px;
     margin-inline: auto;
     @apply px-20 sm:px-60;
   }
@@ -153,7 +153,7 @@
   }
 
   .s-horizontal {
-    max-width: 2560px;
+    max-width: 2050px;
     margin-inline: auto;
     @apply mb-40 sm:mb-60 lg:mb-80;
     &__title {

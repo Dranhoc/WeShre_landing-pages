@@ -7,14 +7,14 @@ import SubscriptionPlan from './components/SubscriptionPlan';
 import CommunityPlan from './components/CommunityPlan';
 
 type SubscriptionPlan = 'Freemium' | 'Basic' | 'Intermediate' | 'Professional';
-type Fee = '0,35€ + 5%' | '0,35€ + 4%' | '0,35€ + 3%' | '0,35€ + 2%';
+type Fee = '0,35€ + 5%' | '0,35€ + 4%' | '0,35€ + 3.5%' | '0,35€ + 3%';
 type AttendeesFee = true | false ;
 
 const subscriptionOptions: { plan: SubscriptionPlan; fee: Fee }[] = [
   { plan: 'Freemium', fee: '0,35€ + 5%' },
   { plan: 'Basic', fee: '0,35€ + 4%' },
-  { plan: 'Intermediate', fee: '0,35€ + 3%' },
-  { plan: 'Professional', fee: '0,35€ + 2%' },
+  { plan: 'Intermediate', fee: '0,35€ + 3.5%' },
+  { plan: 'Professional', fee: '0,35€ + 3%' },
 ];
 
 const attendeesOptions: { label: string; value: boolean }[] = [

@@ -141,7 +141,7 @@ const ImageSlider: React.FC = () => {
   };
 
   return (
-    <div className="relative w-full h-[70vw] md:h-[60vw] lg:h-[30vw] 2xl:h-[30vw] !max-w-[2560px] lg:pl-100">
+    <div className="relative w-full h-[70vw] md:h-[60vw] lg:h-[30vw] 2xl:h-[30vw] !max-w-[2050px] lg:pl-100">
       <div className="h-full relative">
         <div 
           ref={containerRef}
