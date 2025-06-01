@@ -289,19 +289,24 @@
     }
 
     .s-capacity {
+      display: flex;
+      flex-direction: column;
       margin-bottom: 150px;
       @screen xl {
-        display: flex;
-        gap: 15%;
+        flex-direction: row;
+        gap: 100px;
         justify-content: flex-end;
+        align-items: center;
       }
 
       figure {
         margin-left: auto;
-        margin-top: 100px;
+        // max-width: 891px;
+        @apply order-2 xl:order-1 xl:max-w-[60%];
       }
 
       &__content {
+        @apply order-1 xl:order-2;
         @screen xl {
           display: flex;
           flex-direction: column;

@@ -1,6 +1,11 @@
 import { useComponentTranslation } from '@/i18n';
 import React, { useState, useRef, useEffect } from 'react';
 
+import Hugo from '/src/assets/images/hugo.jpg?w=250;400;800;1200;&format=webp&quality=90&as=srcset&imagetools';
+import Christophe from '/src/assets/images/christophe.jpg?w=250;400;800;1200;&format=webp&quality=90&as=srcset&imagetools';
+import Julien from '/src/assets/images/julien.png?w=250;400;800;1200;&format=webp&quality=90&as=srcset&imagetools';
+import Barnabe from '/src/assets/images/barnabe.png?w=250;400;800;1200;&format=webp&quality=90&as=srcset&imagetools';
+
 interface ImageData {
   url: string;
   name: string;
@@ -8,14 +13,14 @@ interface ImageData {
 }
 
 const images: ImageData[] = [
-  { url: 'img/hugo.jpg', name: 'Barnabé Dardenne', description: 'sales' },
-  { url: 'img/christophe.jpg', name: 'Hugo Simon', description: 'designer' },
-  { url: 'img/julien.png', name: 'Christophe Leroy', description: 'frontend' },
-  { url: 'img/barnabe.png', name: 'Julien Leclercq', description: 'backend' },
-  { url: 'img/hugo.jpg', name: 'Barnabé Dardenne', description: 'sales' },
-  { url: 'img/christophe.jpg', name: 'Hugo Simon', description: 'designer' },
-  { url: 'img/julien.png', name: 'Christophe Leroy', description: 'frontend' },
-  { url: 'img/barnabe.png', name: 'Julien Leclerq', description: 'backend' },
+  { url: Hugo, name: 'Barnabé Dardenne', description: 'sales' },
+  { url: Christophe, name: 'Hugo Simon', description: 'designer' },
+  { url: Julien, name: 'Christophe Leroy', description: 'frontend' },
+  { url: Barnabe, name: 'Julien Leclercq', description: 'backend' },
+  { url: Hugo, name: 'Barnabé Dardenne', description: 'sales' },
+  { url: Christophe, name: 'Hugo Simon', description: 'designer' },
+  { url: Julien, name: 'Christophe Leroy', description: 'frontend' },
+  { url: Barnabe, name: 'Julien Leclerq', description: 'backend' },
 ];
 
 const getResponsiveConfig = () => {
@@ -33,13 +38,6 @@ const getResponsiveConfig = () => {
       gap: 1.5,
       startLeft: -20
     };
-  // } 
-  // else if (width < 1536) {
-  //   return {
-  //     widths: [20, 40, 20, 15, 15, 15, 15, 15],
-  //     gap: 1,
-  //     startLeft: -18
-  //   };
   } else {
     return {
       widths: [20, 30, 20, 15, 15, 15, 15, 15],
@@ -171,7 +169,7 @@ const ImageSlider: React.FC = () => {
                   onClick={() => handleImageClick(position)}
                 >
                   <img
-                    src={image.url}
+                    srcSet={image.url}
                     alt={image.name}
                     className="w-full h-full object-cover object-top"
                     draggable={false}

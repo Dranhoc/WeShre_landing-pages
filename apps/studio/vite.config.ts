@@ -1,10 +1,11 @@
 import react from "@vitejs/plugin-react";
 import path from "path";
 import { defineConfig } from "vite";
+import { imagetools } from "vite-imagetools";
 
 export default defineConfig({
-  base: '/',
-  plugins: [react()],
+  base: "/",
+  plugins: [react(), imagetools()],
   build: {
     target: "esnext",
   },
@@ -19,5 +20,5 @@ export default defineConfig({
   },
   server: {
     port: 5174,
-  }
+  },
 });

@@ -8,6 +8,8 @@ import { Helmet } from "react-helmet-async";
 import { usePageTranslation } from "@/i18n";
 import React from "react";
 
+import CapacityBG from '/src/assets/images/capacity-bg.png?w=250;400;800;&format=webp&quality=90&as=srcset&imagetools';
+
 
 export default function WSStudio(){
 
@@ -23,7 +25,7 @@ export default function WSStudio(){
     delay: 100,
   });
   const { ref: ref3, isVisible: isVisible3 } = useScrollAnimation<HTMLDivElement>({
-    threshold: 0.5, 
+    threshold: 0.7, 
     delay: 100,
   });
   const { ref: ref4, isVisible: isVisible4 } = useScrollAnimation<HTMLDivElement>({
@@ -140,8 +142,8 @@ export default function WSStudio(){
         </section>
 
         <section className="s-capacity !p-0">
-            <figure ref={ref3} className={`xl:block hidden ${isVisible3 ? 'animate-left-to-right' : 'opacity-0'}`}>
-              <img src="img/capacity-bg.png" alt="Computer in background"/>
+            <figure ref={ref3} className={`${isVisible3 ? 'scaleUp' : 'opacity-0'}`}>
+              <img srcSet={CapacityBG} alt="Computer in background"/>
             </figure>
 
             <div className="s-capacity__content">
@@ -155,10 +157,6 @@ export default function WSStudio(){
                 <p className="editable" data-key="capacities">{t('capacities')}</p>
               </div>
             </div>
-
-            <figure className="xl:hidden">
-              <img src="img/capacity-bg.png" alt="Computer in background"/>
-            </figure>
         </section>
 
         <section className="s-how">
