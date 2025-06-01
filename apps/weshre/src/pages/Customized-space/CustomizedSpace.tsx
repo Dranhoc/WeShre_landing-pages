@@ -71,7 +71,7 @@ export default function CustomizedSpace(){
               </div>
 
               <div className="item order-2 lg:order-3">    
-                <h4 className='sm:flex gap-20 items-center col-span-2 mb-15 sm:mb-0 '><ReactSVG src="/svg/customized-space/community.svg"/> Manage access and authorisation</h4>
+                <h4 className='sm:flex gap-20 items-center col-span-2 mb-15 sm:mb-0 '><ReactSVG src="/svg/customized-space/community.svg"/> Manage who can post </h4>
                 <p>Control who can publish events, publish news or create chats and groups in your community</p>
               </div>
 
