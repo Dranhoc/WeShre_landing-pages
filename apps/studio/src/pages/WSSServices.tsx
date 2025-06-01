@@ -37,6 +37,7 @@ export default function WSSServices(){
         <title>{t('helmet')}</title>
         <meta name="description" content="WeShre Studio offers expert UI/UX design, web development, brand identity creation, and SEO to help your business stand out and scale online." />
         <meta property="og:title" content="WeShre Studio: Our Services" />
+        <meta property="og:image" content="https://studio.weshre.com/images/wss.png" />
       </Helmet>
         <main className="main-studio">
           <section className="s-grow">
