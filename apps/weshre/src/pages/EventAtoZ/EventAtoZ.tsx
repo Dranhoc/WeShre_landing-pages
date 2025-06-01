@@ -13,6 +13,23 @@ import Step3tab1 from '/src/assets/images/event-az/step-3-tab-1.png?w=250;350;45
 import Step3tab2 from '/src/assets/images/event-az/step-3-tab-2.png?w=250;350;450;600;&format=webp&quality=90&as=srcset&imagetools';
 import Step3tab3 from '/src/assets/images/event-az/step-3-tab-3.png?w=250;350;450;600;&format=webp&quality=90&as=srcset&imagetools';
 
+import Participant0 from '/src/assets/images/event-az/participant-0.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
+import Participant1 from '/src/assets/images/event-az/participant-1.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
+import Participant2 from '/src/assets/images/event-az/participant-2.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
+import Participant3 from '/src/assets/images/event-az/participant-3.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
+import Participant4 from '/src/assets/images/event-az/participant-4.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
+import Participant5 from '/src/assets/images/event-az/participant-5.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
+import Participant6 from '/src/assets/images/event-az/participant-6.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
+
+
+import Organizer0 from '/src/assets/images/event-az/organizer-0.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
+import Organizer1 from '/src/assets/images/event-az/organizer-1.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
+import Organizer2 from '/src/assets/images/event-az/organizer-2.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
+import Organizer3 from '/src/assets/images/event-az/organizer-3.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
+import Organizer4 from '/src/assets/images/event-az/organizer-4.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
+import Organizer5 from '/src/assets/images/event-az/organizer-5.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
+import Organizer6 from '/src/assets/images/event-az/organizer-6.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
+
 
 export default function EventAtoZ(){
 
@@ -108,16 +125,19 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
           
           {currentIndex === 0 && (
             <>
-            <div className="s-AtoZ__text">
-              <h4>Access the event creation tool via your profile</h4>
-              <p>WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level</p>
+            <div className="s-AtoZ__content">
+              <h4 className='max-w-[380px]'>Access the event creation tool via the create button</h4>
+              <p>Ready to bring your next experience to life?</p>
+              <p>Access our event creation tool anytime by clicking the “+” icon in the menu bar on the left. Whether you're organizing a private gathering, a public festival, or a professional workshop, our intuitive interface makes it easy to design, publish, and share your event — all in one place.</p>
+              <p>From customizing your event page to managing attendees, you’re in control every step of the way.</p>
+              <p>Start creating now — your next great event begins here.</p>
             </div>
             </>
           )}
 
           {currentIndex === 1 && (
             <>
-              <div className="s-AtoZ__text">
+              <div className="s-AtoZ__content">
                 <h4>Define the event type and page </h4>
                 <p>WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level </p>
               </div>
@@ -126,7 +146,7 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
 
           {currentIndex === 2 && (
             <>
-            <div className="s-AtoZ__text">
+            <div className="s-AtoZ__content">
               <h4>One place for your ticket sales and access control </h4>
               <div className="tabulations">
                 <button onClick={() => changeCurrentTab(0)} className={`feature-btn ${currentTab === 0 ? 'active' : ''}`}>
@@ -142,17 +162,31 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
               <div className="tabulation">
                   {currentTab === 0 && (
                     <>
-                    <p>WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level </p>
+                      <div className='s-AtoZ__text'>
+                        <p>With WeShre, you can create any type of ticket for your event — from free registrations to exclusive VIP access.</p>
+                        <p>Easily define and manage every detail&nbsp;:</p>
+                        <p>Set your prices, sales dates, quantities, and cancellation policies all in one intuitive interface. Whether you’re organizing a concert, a workshop, or a private gathering, WeShre gives you the tools to tailor your ticketing experience to your needs.
+                        You stay in control — your event, your rules.</p>
+                      </div>
                     </>
                   )}
                   {currentTab === 1 && (
                     <>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Esse qui pariatur, ea vero delectus optio quidem error tenetur eligendi, eos fugiat nesciunt quaerat amet iusto molestias at. Assumenda, ad adipisci.</p>
+                    <div className="s-AtoZ__text">
+                      <p>Go beyond basic entry — with WeShre, organizers can offer optional add-ons directly linked to tickets.</p>
+                      <p>Whether it's merchandise, meals, backstage access, or workshop materials, you can create tailored extras to boost value and improve your guests' experience. Set individual pricing, control availability, and manage everything from a single, streamlined dashboard.</p>
+                      <p>Give your attendees more — and unlock new revenue opportunities with every ticket.</p>
+                    </div>
+
                     </>
                   )}
                   {currentTab === 2 && (
                     <>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum velit illum inventore perferendis sapiente dolorum nam quis, molestiae nulla cumque reiciendis dolore dignissimos doloremque deleniti explicabo a maxime labore. Minima?</p>
+                    <div className="s-AtoZ__text">
+                      <p>With WeShre, you’re in charge of your event’s visibility.</p>
+                      <p>Easily manage who can view or purchase each ticket by limiting access to specific community groups, custom user lists, or making certain options private and invite-only.</p>
+                      <p>Perfect for managing early bird sales, exclusive experiences, or member-only access —&nbsp;all without the hassle.</p>
+                    </div>
                     </>
                   )}
               </div>
@@ -161,7 +195,7 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
           )}
           {currentIndex === 3 && (            
             <>
-            <div className="s-AtoZ__text">
+            <div className="s-AtoZ__content">
               <h4>Define the visibility of your event</h4>
               <div className="tabulations">
                 <button onClick={() => changeCurrentTab(0)} className={`feature-btn ${currentTab === 0 ? 'active' : ''}`}>
@@ -177,17 +211,23 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
               <div className="tabulation">
                   {currentTab === 0 && (
                     <>
-                    <p>WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level </p>
+                    <div className="s-AtoZ__text">
+                      <p>WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level </p>
+                    </div>
                     </>
                   )}
                   {currentTab === 1 && (
                     <>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Esse qui pariatur, ea vero delectus optio quidem error tenetur eligendi, eos fugiat nesciunt quaerat amet iusto molestias at. Assumenda, ad adipisci.</p>
+                    <div className="s-AtoZ__text">
+                      <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Esse qui pariatur, ea vero delectus optio quidem error tenetur eligendi, eos fugiat nesciunt quaerat amet iusto molestias at. Assumenda, ad adipisci.</p>
+                    </div>
                     </>
                   )}
                   {currentTab === 2 && (
                     <>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum velit illum inventore perferendis sapiente dolorum nam quis, molestiae nulla cumque reiciendis dolore dignissimos doloremque deleniti explicabo a maxime labore. Minima?</p>
+                    <div className="s-AtoZ__text">
+                      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum velit illum inventore perferendis sapiente dolorum nam quis, molestiae nulla cumque reiciendis dolore dignissimos doloremque deleniti explicabo a maxime labore. Minima?</p>
+                    </div>
                     </>
                   )}
               </div>
@@ -231,7 +271,7 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
             Ticket
           </button>
           <button onClick={() => changeCurrentParticipantTab(1)} className={`feature-btn ${currentParticipantTab === 1 ? 'active' : ''}`}>
-            Public
+            Chat
           </button>
           <button onClick={() => changeCurrentParticipantTab(2)}className={`feature-btn ${currentParticipantTab === 2 ? 'active' : ''}`}>
             Guest List
@@ -240,7 +280,7 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
             Shared Album
           </button>
           <button onClick={() => changeCurrentParticipantTab(4)} className={`feature-btn ${currentParticipantTab === 4 ? 'active' : ''}`}>
-            Story
+            Carpool
           </button>
           <button onClick={() => changeCurrentParticipantTab(5)}className={`feature-btn ${currentParticipantTab === 5 ? 'active' : ''}`}>
             Marketplace
@@ -249,6 +289,122 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
             Plugins
           </button>
         </div>
+
+        <div className="tabulations__content !max-w-[1000px] mx-auto xl:pt-40 mb-60 sm:mb-80 lg:mb-120">
+          
+            {currentParticipantTab === 0 && (
+              <>
+                <div className="text">
+                  <p>Skip the hassle and enjoy a smooth event experience with WeShre.</p>
+                  <p>Discover events, reserve your spot, and access your ticket instantly — all in one app.</p>
+                  <ul>
+                    <li><span>✔</span> Instant Ticket Access</li>
+                    <li><span>✔</span> Smooth Check-In</li>
+                    <li><span>✔</span> All Your Events in One Place</li>
+                  </ul>
+                  <p>Join the experience. WeShre makes it easy</p>
+                </div>
+                <figure><img srcSet={Participant0} alt="Phone with an example of the screen" /></figure>    
+              </>
+            )}
+
+            {currentParticipantTab === 1 && (
+              <>
+                <div className="text">
+                  <p>Connect instantly with the event community — right inside WeShre.</p>
+                  <p>Ask questions, share thoughts, and stay updated with live announcements. Whether you're looking for tips, meeting others, or getting info, the event chat keeps you in the loop.</p>
+                  <ul>
+                    <li><span>✔</span> Real-Time Conversation</li>
+                    <li><span>✔</span> Connect with Other Attendees</li>
+                    <li><span>✔</span> Get Instant Updates from Organizers</li>
+                  </ul>
+                  <p>Join the chat. Be part of the experience.</p>
+                </div>
+                <figure><img srcSet={Participant1} alt="Phone with an example of the screen" /></figure>    
+              </>
+            )}
+
+            {currentParticipantTab === 2 && (
+              <>
+                <div className="text">
+                  <p>The guest list lets you explore other attendees, find familiar faces, and even start conversations before you arrive. </p>
+                  <p>Make connections, not just memories.</p>
+                  <ul>
+                    <li><span>✔</span> Discover Who’s Attending</li>
+                    <li><span>✔</span> Connect with Like-Minded Guests</li>
+                    <li><span>✔</span> Break the Ice Before the Event Starts</li>
+                  </ul>
+                  <p>Be part of the crowd. WeShre makes it social.</p>
+                </div>
+                <figure><img srcSet={Participant2} alt="Phone with an example of the screen" /></figure>    
+              </>
+            )}
+
+            {currentParticipantTab === 3 && (
+              <>
+                <div className="text">
+                  <p>Relive the best moments — and share your own — with WeShre’s event album.</p>
+                  <p>Post your favorite photos, browse what others shared, and keep the vibe alive with likes and comments in the event feed. It’s your shared story, in one place.</p>
+                  <ul>
+                    <li><span>✔</span> Post Photos to the Shared Album</li>
+                    <li><span>✔</span> Like & Comment on Memories</li>
+                    <li><span>✔</span> Stay Connected After the Event</li>
+                  </ul>
+                  <p>Capture the moment. WeShre makes it unforgettable.</p>
+                </div>
+                <figure><img srcSet={Participant3} alt="Phone with an example of the screen" /></figure>    
+              </>
+            )}
+
+            {currentParticipantTab === 4 && (
+              <>
+                <div className="text">
+                  <p>Go together, save costs, and meet people with WeShre Carpool.</p>
+                  <p>Offer a ride or join another participant’s car directly through the event page. It’s simple, social, and sustainable.</p>
+                  <ul>
+                    <li><span>✔</span> Offer or Join a Ride Easily</li>
+                    <li><span>✔</span> See Who You’ll Be Traveling With</li>
+                    <li><span>✔</span> Save Money & Reduce Your Carbon Footprint</li>
+                  </ul>
+                  <p>Share the road. WeShre makes getting there part of the fun.</p>
+                </div>
+                <figure><img srcSet={Participant0} alt="Phone with an example of the screen" /></figure>    
+              </>
+            )}
+
+            {currentParticipantTab === 5 && (
+              <>
+                <div className="text">
+                  {/* <p>Skip the hassle and enjoy a smooth event experience with WeShre.</p>
+                  <p>Discover events, reserve your spot, and access your ticket instantly — all in one app.</p>
+                  <ul>
+                    <li><span>✔</span> Instant Ticket Access</li>
+                    <li><span>✔</span> Smooth Check-In</li>
+                    <li><span>✔</span> All Your Events in One Place</li>
+                  </ul>
+                  <p>Join the experience. WeShre makes it easy</p> */}
+                </div>
+                <figure><img srcSet={Participant5} alt="Phone with an example of the screen" /></figure>    
+              </>
+            )}
+
+            {currentParticipantTab === 6 && (
+              <>
+                <div className="text">
+                  {/* <p>Skip the hassle and enjoy a smooth event experience with WeShre.</p>
+                  <p>Discover events, reserve your spot, and access your ticket instantly — all in one app.</p>
+                  <ul>
+                    <li><span>✔</span> Instant Ticket Access</li>
+                    <li><span>✔</span> Smooth Check-In</li>
+                    <li><span>✔</span> All Your Events in One Place</li>
+                  </ul>
+                  <p>Join the experience. WeShre makes it easy</p> */}
+                </div>
+                <figure><img srcSet={Participant6} alt="Phone with an example of the screen" /></figure>    
+              </>
+            )}
+
+         </div>   
 
       </section>
 
@@ -278,6 +434,117 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
             Plugins
           </button>
         </div>  
+
+        <div className="tabulations__content !max-w-[1000px] mx-auto xl:pt-40 mb-60 sm:mb-80 lg:mb-120">
+
+            {currentOrganizerTab === 0 && (
+              <>
+                <div className="text">
+                  <p>Simplify check-ins and stay in control with WeShre’s Scan feature.</p>
+                  <p>Easily scan tickets at the door, track attendance in real time, and keep your event flowing smoothly — all from your phone.</p>
+                  <ul>
+                    <li><span>✔</span> Fast & Reliable Ticket Scanning</li>
+                    <li><span>✔</span> Real-Time Attendance Tracking</li>
+                    <li><span>✔</span> Seamless Entry Management</li>
+                  </ul>
+                  <p>Host with confidence. WeShre makes check-in effortless</p>
+                </div>
+                <figure><img srcSet={Organizer0} alt="Phone with an example of the screen" /></figure>
+              </>
+            )}
+            {currentOrganizerTab === 1 && (
+              <>
+                <div className="text">
+                  <p>Engage your audience before, during, and after your event with WeShre Chat.</p>
+                  <p>Answer questions, post real-time announcements, and foster a sense of community — all from a single chat space linked to your event.</p>
+                  <ul>
+                    <li><span>✔</span> Direct Communication with Attendees</li>
+                    <li><span>✔</span> Share Updates, Media & Links Instantly</li>
+                    <li><span>✔</span> Build Engagement & Manage Questions Seamlessly</li>
+                  </ul>
+                  <p>Start the conversation. WeShre helps you stay connected.</p>
+                </div>
+                <figure><img srcSet={Organizer1} alt="Phone with an example of the screen" /></figure>
+              </>
+            )}
+            {currentOrganizerTab === 2 && (
+              <>
+                <div className="text">
+                  <p>View every guest in real time — including ticket type, scan status, and check-in history.</p>
+                  <p>Stay organized and in control from the first ticket to the final entry.</p>
+                  <ul>
+                    <li><span>✔</span> See Who’s Coming & Their Ticket Type</li>
+                    <li><span>✔</span> Monitor Check-Ins with Scan Status</li>
+                    <li><span>✔</span> Real-Time Guest Management</li>
+                  </ul>
+                  <p>Manage with ease. WeShre keeps your guest list smart and streamlined.</p>
+                </div>
+                <figure><img srcSet={Organizer2} alt="Phone with an example of the screen" /></figure>
+              </>
+            )}
+            {currentOrganizerTab === 3 && (
+              <>
+                <div className="text">
+                  <p>Turn your event into a lasting story with WeShre’s shared feed.</p>
+                  <p>Give your participants a space to post, react, and engage through a dynamic photo album — all visible in your event's feed. Build buzz, showcase moments, and boost post-event interaction.</p>
+                  <ul>
+                    <li><span>✔</span> Shared Photo Album for All Attendees</li>
+                    <li><span>✔</span> Engage with Likes & Comments</li>
+                    <li><span>✔</span> Keep the Community Active Post-Event</li>
+                  </ul>
+                  <p>Create memories that live on. WeShre keeps your event alive beyond the day.</p>
+                </div>
+                <figure><img srcSet={Organizer3} alt="Phone with an example of the screen" /></figure>
+              </>
+            )}
+            {currentOrganizerTab === 4 && (
+              <>
+                <div className="text">
+                  <p>Stay on top of everything with WeShre’s Event Overview.</p>
+                  <p>Track ticket sales, participant numbers, earnings, and expenses — all in one clean, real-time dashboard. Whether you're planning or wrapping up, you have full visibility.</p>
+                  <ul>
+                    <li><span>✔</span> Live Ticket Sales & Revenue Tracking</li>
+                    <li><span>✔</span> View Guest List & Attendance Stats</li>
+                    <li><span>✔</span> Add Expenses & Monitor Profitability</li>
+                  </ul>
+                  <p>Plan smart. Manage better. WeShre gives you full control.</p>
+                </div>
+                <figure><img srcSet={Organizer4} alt="Phone with an example of the screen" /></figure>
+              </>
+            )}
+            {currentOrganizerTab === 5 && (
+              <>
+                <div className="text">
+                  {/* <p>Simplify check-ins and stay in control with WeShre’s Scan feature.</p>
+                  <p>Easily scan tickets at the door, track attendance in real time, and keep your event flowing smoothly — all from your phone.</p>
+                  <ul>
+                    <li><span>✔</span> Fast & Reliable Ticket Scanning</li>
+                    <li><span>✔</span> Real-Time Attendance Tracking</li>
+                    <li><span>✔</span> Seamless Entry Management</li>
+                  </ul>
+                  <p>Host with confidence. WeShre makes check-in effortless</p> */}
+                </div>
+                <figure><img srcSet={Organizer5} alt="Phone with an example of the screen" /></figure>
+              </>
+            )}
+            {currentOrganizerTab === 6 && (
+              <>
+                <div className="text">
+                  {/* <p>Simplify check-ins and stay in control with WeShre’s Scan feature.</p>
+                  <p>Easily scan tickets at the door, track attendance in real time, and keep your event flowing smoothly — all from your phone.</p>
+                  <ul>
+                    <li><span>✔</span> Fast & Reliable Ticket Scanning</li>
+                    <li><span>✔</span> Real-Time Attendance Tracking</li>
+                    <li><span>✔</span> Seamless Entry Management</li>
+                  </ul>
+                  <p>Host with confidence. WeShre makes check-in effortless</p> */}
+                </div>
+                <figure><img srcSet={Organizer6} alt="Phone with an example of the screen" /></figure>
+              </>
+            )}
+
+
+         </div>   
 
       </section>
 

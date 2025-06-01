@@ -39,7 +39,7 @@ export default function CommunityPlan() {
   return (
     <>
       <section className="s-community">
-        <ButtonToAnchor anchor="#contact" navigationType="anchor" offset={(30)} className=' btn-more'>
+        <ButtonToAnchor anchor="#contact" navigationType="anchor" offset={(30)} className='btn-more'>
           <span>need more? <ReactSVG src='svg/semi-arrow.svg'/></span>
         </ButtonToAnchor>
         <h4 className='title-small-3'>Build your dream community</h4>
@@ -101,7 +101,7 @@ export default function CommunityPlan() {
           </button>
 
         </div>
-        
+
       </section>
     </>
   );
