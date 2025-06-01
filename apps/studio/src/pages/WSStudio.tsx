@@ -67,6 +67,7 @@ export default function WSStudio(){
     "text text-3 col-start-6",
     "text text-4 col-start-8"
   ];
+  
   const stepSvg = [
     (
       <svg width="9" height="66" viewBox="0 0 9 66" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -109,7 +110,7 @@ export default function WSStudio(){
       </Helmet>
 
       <main className="main-studio">
-        
+
         <section className="s-title">
           <h1>WeShre Studio.</h1>
           <p>[<WSSTextLoop 
