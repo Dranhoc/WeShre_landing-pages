@@ -28,6 +28,16 @@
         @apply h-40 md:h-[48px] mt-auto;
       }
     }
+
+    .arrow-up {
+      svg {
+        transition: transform 0.3s ease;
+      }
+
+      &.hovered svg {
+        transform: rotate(90deg);
+      }
+    }
     button {
       all: unset;
       display: flex;
@@ -68,6 +78,11 @@
           @apply text-12 sm:text-16 3xl:text-20;
         }
       }
+    }
+  }
+  .s-hero-text--small {
+    h3 {
+      @apply text-neg-8-35 sm:!text-neg-8-40 md:!text-neg-8-[45px] lg:!text-neg-8-[54px] xl:!text-neg-8-[64px] 2xl:!text-neg-8-[64px];
     }
   }
 }
