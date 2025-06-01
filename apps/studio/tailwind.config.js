@@ -10,10 +10,10 @@ export default {
         lg: "1024px",
         xl: "1280px",
         "2xl": "1536px",
-        "3xl": "1920px",
+        "3xl": "2050px",
 
         // Breakpoints max-width
-        "max-3xl": { max: "1920px" },
+        "max-3xl": { max: "2050px" },
         "max-2xl": { max: "1535px" },
         "max-xl": { max: "1279px" },
         "max-lg": { max: "1023px" },

@@ -44,14 +44,13 @@
       figure {
         flex-shrink: 0;
         width: 100%;
-        // max-width: 400px;
         margin-bottom: auto;
         order: 2;
         @apply lg:max-w-400 xl:max-w-[591px] lg:order-1 3xl:max-w-[800px];
       }
     }
 
-    &__text {
+    &__content {
       order: 1;
       @apply lg:max-w-[660px] lg:order-2 pt-0 xl:pt-80 3xl:max-w-[800px];
       h4 {
@@ -64,13 +63,17 @@
         font-weight: 500;
         margin-bottom: 15px;
         animation: translateFromBottom 0.5s ease;
-        min-height: 235px;
-        @apply sm:min-h-200 3xl:text-18;
+        @apply 3xl:text-18;
       }
       .tabulations {
         margin-inline: auto;
         @apply lg:mx-0;
       }
+    }
+
+    &__text {
+      min-height: 235px;
+      @apply sm:min-h-200;
     }
 
     &__plugins {

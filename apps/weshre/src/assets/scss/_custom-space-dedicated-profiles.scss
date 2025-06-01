@@ -60,7 +60,7 @@
     height: 45px;
     z-index: 0;
     background-color: var(--secondary-color);
-    max-width: 2560px;
+    max-width: 2050px;
     margin-inline: auto;
 
     &::after {
@@ -205,6 +205,11 @@
       p {
         color: var(--body-color);
         span {
+          color: var(--body-color);
+        }
+      }
+      ul {
+        li {
           color: var(--body-color);
         }
       }

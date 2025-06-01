@@ -230,7 +230,8 @@
       &:hover,
       &:focus,
       &.mobile-active {
-        height: 200px;
+        height: 300px;
+        @apply xl:h-400 2xl:h-300;
       }
       &::before {
         background-color: var(--secondary-color);
@@ -241,7 +242,8 @@
       &:hover,
       &:focus,
       &.mobile-active {
-        height: 240px;
+        height: 430px;
+        @apply xl:h-500 2xl:h-[430px];
       }
       &::before {
         background-image: var(--plan-2);
@@ -252,7 +254,8 @@
       &:hover,
       &:focus,
       &.mobile-active {
-        height: 360px;
+        height: 500px;
+        @apply xl:h-[550px] 2xl:h-[500px];
       }
       &::before {
         background-image: var(--plan-3);
@@ -263,7 +266,8 @@
       &:hover,
       &:focus,
       &.mobile-active {
-        height: 480px;
+        height: 600px;
+        @apply xl:h-[620px] 2xl:h-[600px];
       }
       &::before {
         background-image: var(--plan-4);
@@ -287,6 +291,7 @@
 
   &__content {
     max-height: 0px;
+    height: 100%;
     opacity: 0;
     transition:
       max-height 0.3s ease 0.3s,
@@ -294,6 +299,8 @@
     ul {
       display: flex;
       flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
       gap: 5px;
       list-style-type: disc;
       text-align: left;
@@ -313,6 +320,9 @@
     max-width: 172px;
     @apply gap-y-6;
     @screen lg {
+      max-width: 30%;
+    }
+    @screen xl {
       max-width: 25%;
     }
   }
@@ -423,5 +433,23 @@
     background-color: rgb(88, 88, 88);
     border-radius: 999px;
     padding: 10px 20px;
+  }
+
+  .btn-more {
+    width: 100%;
+    @apply mb-60 lg:mb-15;
+
+    span {
+      @apply flex gap-20 items-start justify-end;
+    }
+    svg {
+      transition: translate 0.2s ease;
+    }
+
+    &:hover {
+      svg {
+        translate: 5px;
+      }
+    }
   }
 }

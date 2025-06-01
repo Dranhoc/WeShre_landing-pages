@@ -4,6 +4,13 @@ import Contact from '@/pages/components/contact/Contact'
 import { useState } from 'react';
 import BGHero from '/src/assets/images/background-hero-2.png?w=250;800;1200;1600;2400&format=webp&quality=90&as=srcset&imagetools';
 
+import Phone0 from '/src/assets/images/finances/phone-1.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
+import Phone1 from '/src/assets/images/finances/phone-0.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
+import Phone2 from '/src/assets/images/finances/phone-2.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
+
+import Finance1 from '/src/assets/images/finances/financial-1.png?w=250;400;600;800;&format=webp&quality=90&as=srcset&imagetools';
+import Finance2 from '/src/assets/images/finances/financial-2.png?w=250;400;600;800;&format=webp&quality=90&as=srcset&imagetools';
+
 
 export default function Finances(){
 
@@ -50,7 +57,7 @@ export default function Finances(){
                   <h3 className='title'>Ticket Sales Made Simple</h3>
                   <p>Boost ticket sales by selling directly on your event page with a smooth, built-in checkout experience. Monitor sales in real time and expand your audience</p>
                 </div>
-                <figure><img src="src/assets/images/finances/phone-1.png" alt="" /></figure>
+                <figure><img srcSet={Phone0} alt="" role="presentation"/></figure>
               </>
             )}
             {currentTab === 1 && (
@@ -60,7 +67,7 @@ export default function Finances(){
                   <p>Turn on the cashless payment system in <span className='!font-[400] underline'>your event marketplace</span> and unlock a smoother, more profitable experience. Let participants order food, drinks, and more directly from the event feed—no lines, no hassle. That means more sales for you, and more time for guests to enjoy the moment. Your team gets instant order notifications and can easily ping guests when their order is ready.</p>
                   <p>Fast, fun, and frictionless.</p>
                 </div>
-                <figure><img src="src/assets/images/finances/phone-0.png" alt="" /></figure>
+                <figure><img srcSet={Phone1} alt="" role="presentation"/></figure>
               </>
             )}
             
@@ -70,7 +77,7 @@ export default function Finances(){
                   <h3 className='title'>E-shop integration</h3>
                   <p>Easily launch your profile-linked e-shop and start selling with confidence. Whether you're offering merchandise, event add-ons, or exclusive experiences, everything is seamlessly integrated. All payments are processed through the same trusted system, giving you a smooth, secure, and hassle-free way to grow your revenue.</p>
                 </div>
-                <figure><img src="src/assets/images/finances/phone-2.png" alt="" /></figure>
+                <figure><img srcSet={Phone2} alt="" role="presentation"/></figure>
               </>
             )}
           </div>
@@ -87,7 +94,7 @@ export default function Finances(){
             <h4 className='!order-3 lg:!order-2 mt-50 lg:mt-0'>Powerful Financial Management Tools <ReactSVG src="/svg/arrow-top-right.svg"/></h4>
 
             <button className='!order-2 lg:!order-3'>
-              <img src="src/assets/images/finances/financial-1.png" alt="" />
+              <img srcSet={Finance1} alt="" role="presentation"/>
               <div className="overlay">
                 <div>
                   <p>Get a full picture of your event's finances with WeShre’s powerful dashboard. Track income, view transaction histories, and monitor performance in real-time. It’s all right there, making it easy to stay on top of your event’s financial health. </p>
@@ -100,7 +107,7 @@ export default function Finances(){
               </div>
             </button>
             <button className='!order-4'>
-              <img src="src/assets/images/finances/financial-2.png" alt="" />
+              <img srcSet={Finance2} alt="" role="presentation" />
               <div className="overlay">
                 <div>
                   <p>WeShre provides all the financial tools you need to stay organized and compliant. From generating invoices and managing taxes to handling payouts, everything is simplified and automated, leaving you with more time to focus on the event itself.</p>

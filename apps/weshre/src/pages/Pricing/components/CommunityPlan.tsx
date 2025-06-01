@@ -1,5 +1,7 @@
+import ButtonToAnchor from '@/pages/components/ButtonToAnchor';
 import { useEffect } from 'react';
 import { ReactSVG } from 'react-svg';
+
 
 export default function CommunityPlan() {
 
@@ -16,7 +18,7 @@ export default function CommunityPlan() {
     
     const handleResize = () => {
       const items = document.querySelectorAll('.s-community__item');
-      const isMobileNow = window.innerWidth <= 1024;
+      const isMobileNow = window.innerWidth <= 1280;
       
       items.forEach(item => {
         if (isMobileNow) {
@@ -37,8 +39,13 @@ export default function CommunityPlan() {
   return (
     <>
       <section className="s-community">
+        <ButtonToAnchor anchor="#contact" navigationType="anchor" offset={(30)} className='btn-more'>
+          <span>need more? <ReactSVG src='svg/semi-arrow.svg'/></span>
+        </ButtonToAnchor>
         <h4 className='title-small-3'>Build your dream community</h4>
+
         <div className="s-community__grid">
+
           <button className="s-community__item item-1">
             <span className="type">Freemium</span>
             <div className="s-community__wrapper-content">
@@ -64,6 +71,7 @@ export default function CommunityPlan() {
               <span className="price">49<span className="euro">€</span></span>
             </div>
           </button>
+
           <button className="s-community__item item-3">
             <span className="type">Medium</span>
             <div className="s-community__wrapper-content">
@@ -77,9 +85,9 @@ export default function CommunityPlan() {
               <span className="price">129<span className="euro">€</span></span>
             </div>
           </button>
-          <button className="s-community__item item-4">
-            <span className="type">Professional</span>
 
+          <button className="s-community__item item-4">
+            <span className="type">Enterprise</span>
             <div className="s-community__wrapper-content">
               <div className="s-community__content">
                 <ul>
@@ -88,12 +96,12 @@ export default function CommunityPlan() {
                   <li><strong>custom</strong> admins</li>
                 </ul>
               </div>
-              <button className='btn-contact'>Contact us</button>
-              {/* <span className="price">99<span className="euro">€</span></span> */}
+              <ButtonToAnchor anchor="#contact" navigationType="anchor" offset={(30)} className='btn-contact'>Contact us</ButtonToAnchor>
             </div>
-
           </button>
+
         </div>
+
       </section>
     </>
   );
