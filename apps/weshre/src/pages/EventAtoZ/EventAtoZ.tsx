@@ -368,7 +368,7 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
                   </ul>
                   <p>Share the road. WeShre makes getting there part of the fun.</p>
                 </div>
-                <figure><img srcSet={Participant0} alt="Phone with an example of the screen" /></figure>    
+                <figure><img srcSet={Participant4} alt="Phone with an example of the screen" /></figure>    
               </>
             )}
 
