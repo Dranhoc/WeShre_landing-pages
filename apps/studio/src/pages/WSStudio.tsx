@@ -8,6 +8,7 @@ import { Helmet } from "react-helmet-async";
 import { usePageTranslation } from "@/i18n";
 import React from "react";
 
+import WSS from '/src/assets/images/wss.png?w=100;200;300;400;&format=webp&quality=90&as=srcset&imagetools';
 import CapacityBG from '/src/assets/images/capacity-bg.png?w=250;400;800;&format=webp&quality=90&as=srcset&imagetools';
 
 
@@ -105,6 +106,7 @@ export default function WSStudio(){
         <meta property="og:title" content="WeShre Studio: We code - You grow" />
       </Helmet>
       <main className="main-studio">
+        <img className="w-0 h-0 z-[-2]" srcSet={WSS} alt="Screenshot of the intro" />
 
         <section className="s-title">
           <h1>WeShre Studio.</h1>
