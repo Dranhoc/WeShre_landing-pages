@@ -61,10 +61,10 @@ export default function Header() {
       <nav className="nav-desktop !hidden xl:!flex">
 
         <div className="menu-product" role="menu">
-          <button className="btn-product"><Link to="/">Product</Link></button>
+          <button className="btn-product"><ButtonToAnchor anchor="/#discover" navigationType="anchor" offset={50}>Product</ButtonToAnchor></button>
           <div className="submenu">
             <ul>
-              <li role="menuitem"><ButtonToAnchor anchor="/#AtoZ" navigationType="anchor" offset={30}>Event from A to Z</ButtonToAnchor></li>
+              <li role="menuitem"><Link to="/event-az/">Event from A to Z</Link></li>
               <li role="menuitem"><Link to="/customized-space/">Customized Space</Link></li>
               <li role="menuitem"><Link to="/profiles/">Profiles</Link></li>
               <li role="menuitem"><Link to="/finances/">Payment & finance</Link></li>

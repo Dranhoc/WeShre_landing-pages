@@ -35,7 +35,7 @@ export default function SubscriptionPlan() {
 
   return (
     <>
-      <section className="s-subscription">
+      <section className="s-subscription" id="plans">
         <h4 className='title-small-3'>Subscription Plans Built for Every Organizer</h4>
         <div className="s-subscription__grid">
           <button className="s-subscription__item item-1">

@@ -11,6 +11,8 @@ import Tab1 from '/src/assets/images/dedicated-profiles/tab-1.png?w=180;250;&for
 import Tab2 from '/src/assets/images/dedicated-profiles/tab-2.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
 import Tab3 from '/src/assets/images/dedicated-profiles/tab-3.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
 
+import Communication from '/src/assets/images/dedicated-profiles/communication.png?w=180;250;&format=webp&quality=90&as=srcset&imagetools';
+
 
 export default function DedicatedProfiles(){
 
@@ -184,7 +186,7 @@ export default function DedicatedProfiles(){
               <p><span>Channels</span> are build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level </p>
               <p><span>Groups</span> are build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level</p>
             </div>
-            <figure><img src="src/assets/images/dedicated-profiles/communication.png" alt="" /></figure>
+            <figure><img srcSet={Communication} alt="Phone with the screen corresponding" /></figure>
           </div>
         </section>
 

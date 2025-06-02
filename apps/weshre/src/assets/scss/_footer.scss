@@ -1,12 +1,26 @@
 .ws-footer {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 524px;
+  max-width: 3000px;
+  margin-inline: auto;
   padding: 0 !important;
   z-index: 1;
   overflow: hidden;
 
   .bg-hero {
     position: absolute;
+    width: 100%;
+    height: 100%;
+    // filter: blur(20px);
     z-index: -1;
+    img {
+      width: 100%;
+      height: 100%;
+      // object-fit: cover;
+    }
   }
 
   &__logo {
@@ -14,29 +28,82 @@
     align-items: center;
     gap: 10px;
     width: 120px;
-  }
-
-  &__socials {
-    width: 120px;
-    display: flex;
-    justify-content: space-between;
+    height: fit-content;
   }
 
   &__content {
     display: flex;
-    justify-content: space-between;
-    padding-block: 50px;
-    @apply px-20 sm:px-60;
+    padding-top: 50px;
+    width: 100%;
+    height: 100%;
+    gap: 40px;
+    @apply px-20 sm:px-60 gap-y-80;
     & > * {
       z-index: 1;
     }
+
+    @apply flex-col xl:flex-row;
+
+    .pages-links {
+      display: flex;
+      gap: 50px;
+      @apply justify-between xl:mx-auto sm:gap-50 flex-col md:flex-wrap md:flex-row;
+      ul {
+        @apply w-auto min-w-150 md:w-[160px];
+
+        li:first-child {
+          @apply text-22 md:text-20 font-semibold mb-25;
+        }
+
+        li:not(:first-child) {
+          // margin-bottom: 5px;
+          font-weight: 500;
+          @apply text-18 md:text-16 mb-0 md:mb-5;
+        }
+
+        li {
+          position: relative;
+          @apply text-center md:text-left md:w-fit;
+          &::after {
+            position: absolute;
+            content: "";
+            width: 100%;
+            height: 2px;
+            bottom: -3px;
+            left: 0;
+            background-color: var(--primary-color);
+            transition: clip-path 0.2s;
+            clip-path: polygon(0 0, 0 0, 0 100%, 0% 100%);
+            border-radius: 2px;
+            @apply ease-smooth;
+          }
+
+          &:hover::after {
+            clip-path: polygon(0 0, 100% 0%, 100% 100%, 0% 100%);
+          }
+        }
+      }
+    }
+  }
+
+  &__footer {
+    display: flex;
+    justify-content: space-between;
+    @apply px-20 sm:px-60 pb-50 pt-100 mt-auto flex-col md:flex-row;
+  }
+  &__socials {
+    width: 140px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding-bottom: 10px;
   }
 
   &__btn-stores {
     display: flex;
-    justify-content: flex-end;
+    // justify-content: flex-end;
     gap: 10px;
     width: 100%;
-    margin-top: 100px;
+    @apply lg:justify-end;
   }
 }

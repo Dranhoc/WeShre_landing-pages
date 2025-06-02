@@ -166,11 +166,8 @@
   100% {
     right: calc(100% + 200px);
   }
-
-  // 0% {
-  //   right: -200px;
-  // }
 }
+
 @keyframes sweep-invert {
   0% {
     left: -200px;
@@ -179,10 +176,6 @@
   100% {
     left: calc(100% + 200px);
   }
-
-  // 0% {
-  //   left: -200px;
-  // }
 }
 
 @keyframes cascade {
@@ -193,51 +186,6 @@
   100% {
     left: calc(100% + 200px);
   }
-}
-
-//animate classes
-
-.animate-left-to-right {
-  animation: translateLeftToRight 0.5s forwards;
-}
-.animate-right-to-left {
-  animation: translateRightToLeft 0.5s forwards;
-}
-.animate-from-bottom {
-  animation: translateFromBottom 0.5s forwards;
-  &--px {
-    animation: translateFromBottompx 0.8s forwards;
-  }
-}
-
-.animate-cascade-scale {
-  animation: fadeIn 0.7s ease;
-}
-
-.animate-cascade-opacity,
-.animate-cascade-opacity--1,
-.animate-cascade-opacity--2,
-.animate-cascade-opacity--3 {
-  display: inline-block;
-  opacity: 0;
-  animation: translateLeftToRight 0.5s ease forwards;
-  // animation: scale 0.7s ease forwards;
-}
-
-.animate-cascade-opacity {
-  animation-delay: 0.5s;
-}
-
-.animate-cascade-opacity--1 {
-  animation-delay: 1s;
-}
-
-.animate-cascade-opacity--2 {
-  animation-delay: 1.5s;
-}
-
-.animate-cascade-opacity--3 {
-  animation-delay: 2s;
 }
 
 @keyframes translateToLeft {
@@ -287,6 +235,50 @@
   100% {
     transform: scale(1);
   }
+}
+
+//animate classes
+
+.animate-left-to-right {
+  animation: translateLeftToRight 0.5s forwards;
+}
+.animate-right-to-left {
+  animation: translateRightToLeft 0.5s forwards;
+}
+.animate-from-bottom {
+  animation: translateFromBottom 0.5s forwards;
+  &--px {
+    animation: translateFromBottompx 0.8s forwards;
+  }
+}
+
+.animate-cascade-scale {
+  animation: fadeIn 0.7s ease;
+}
+
+.animate-cascade-opacity,
+.animate-cascade-opacity--1,
+.animate-cascade-opacity--2,
+.animate-cascade-opacity--3 {
+  display: inline-block;
+  opacity: 0;
+  animation: translateLeftToRight 0.5s ease forwards;
+}
+
+.animate-cascade-opacity {
+  animation-delay: 0.5s;
+}
+
+.animate-cascade-opacity--1 {
+  animation-delay: 1s;
+}
+
+.animate-cascade-opacity--2 {
+  animation-delay: 1.5s;
+}
+
+.animate-cascade-opacity--3 {
+  animation-delay: 2s;
 }
 
 .scaleUp {

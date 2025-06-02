@@ -108,7 +108,7 @@ export default function Pricing(){
           </div>
 
           <span className='block font-extrabold text-50 h-50 mt-20 xl:mt-0 xl:text-[170px] xl:h-150'>*</span>
-          <div className='flex flex-col sm:flex-row sm:items-center sm:gap-20'>
+          <div  className='flex flex-col sm:flex-row sm:items-center sm:gap-20'>
             <span className='block text-neg-4-[50px] md:text-neg-4-80 xl:text-neg-4-[150px] leading-[1]'>0,35 + 5%</span>
             <div>
               <span className='block text-neg-4-40 md:text-neg-4-50 xl:text-neg-4-60 font-bold leading-[1]'>Per ticket</span>
@@ -124,7 +124,7 @@ export default function Pricing(){
           <img srcSet={BGHero} alt="" role="presentation" loading='lazy' />
         </section>
 
-        <section className='s-calculate'>
+        <section id="fees" className='s-calculate'>
 
           <div className="s-calculate__form">
             <h4 className='title-small-3'>Calculate your earnings</h4>

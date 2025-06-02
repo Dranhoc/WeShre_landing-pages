@@ -1,5 +1,5 @@
 .ws-header {
-  position: fixed !important;
+  position: fixed;
   display: flex;
   top: 0;
   left: 0;
@@ -10,7 +10,9 @@
   min-height: 75px;
   transition: transform 0.5s ease-in-out;
   background-color: var(--body-color);
-  @apply py-20;
+  max-width: 3000px;
+  margin-inline: auto;
+  @apply py-20 px-20 sm:px-60;
 
   &.header-hidden {
     transform: translateY(-100%);
