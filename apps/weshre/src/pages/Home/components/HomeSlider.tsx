@@ -13,7 +13,7 @@ import { ReactSVG } from 'react-svg';
 const slides = [
   { img: Slider1, text: 'All-in-one tool for all types of events', link: '/event-az' },
   { img: Slider2, text: 'Dedicated profiles depending on your needs' , link: '/profiles' },
-  { img: Slider3, text: 'Create your customized space in WeShre', link: '/communities' },
+  { img: Slider3, text: 'Create your customized space in WeShre', link: '/customized-space' },
   { img: Slider4, text: 'Easily manage all your payments' , link: '/finances'},
 ];
 
@@ -49,7 +49,8 @@ export default function HomeSlider() {
             <figure className="s-horizontal__figure">
               <img srcSet={slide.img} alt="" role="presentation" />
             </figure>
-            <div className="s-horizontal__text"><p>{slide.text}</p>
+            <div className="s-horizontal__text">
+            <p>{slide.text}</p>
             <ReactSVG src="/svg/mini-semi-arrow.svg" />
             </div>
           </Link>

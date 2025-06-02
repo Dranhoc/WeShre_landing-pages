@@ -62,11 +62,12 @@
 
   .header-right {
     @apply lg:w-[350px] flex justify-end gap-10;
-    .playstore {
-      svg {
-        filter: invert(0);
-      }
-    }
+  }
+}
+
+.playstore-svg {
+  svg {
+    filter: invert(0);
   }
 }
 
@@ -78,7 +79,6 @@
   flex-direction: column;
   justify-content: flex-end;
   text-align: end;
-  gap: 20px;
   height: 100vh;
   width: 100vw;
   opacity: 0;
@@ -88,11 +88,21 @@
   transition:
     opacity 0.3s ease,
     transform 0.3s ease;
+
   @apply px-20 sm:px-60;
+
   &__link {
-    text-align: end;
+    text-align: right;
     font-size: 50px;
     @apply text-35 sm:text-50;
+  }
+
+  &__sublinks {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: right;
+    @apply text-16 sm:text-25 mt-5 mb-30 sm:mt-15 sm:mb-40;
   }
 
   .btn-close {

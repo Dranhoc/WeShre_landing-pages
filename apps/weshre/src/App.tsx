@@ -29,7 +29,7 @@ function App() {
             <Route path="/" element={<WelcomeLayout />} >
               <Route index element={<Home />} />
               <Route path="event-az/" element={<EventAtoZ />} />
-              <Route path="communities/" element={<CustomizedSpace />} />
+              <Route path="customized-space/" element={<CustomizedSpace />} />
               <Route path="profiles/" element={<DedicatedProfiles />} />
               <Route path="finances/" element={<Finances />} />
               <Route path="pricing/" element={<Pricing />} />

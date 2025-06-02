@@ -139,7 +139,8 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
             <>
               <div className="s-AtoZ__content">
                 <h4>Define the event type and page </h4>
-                <p>WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level </p>
+                <p>Every great event starts with the essentials. In the first step of the WeShre creation tool, you’ll define the key details that set the foundation: the name, date, time, and location of your event. You’ll also start shaping its visual identity by customizing the event page —&nbsp;from cover image to layout and style.
+This step is all about setting the tone and giving your audience a clear and engaging first impression. Whether it’s a private gathering, a large festival, or a professional meetup, your event begins here —&nbsp;with the details that bring it to life.</p>
               </div>
             </>
           )}
@@ -212,21 +213,29 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
                   {currentTab === 0 && (
                     <>
                     <div className="s-AtoZ__text">
-                      <p>WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level WeShre is build to offer organizers a powerful tool but also to enhance participants experience and connection. WeShre brings the experience of finding and interacting around events to a whole new level </p>
+                      <p>On WeShre, you control how your event appears to the world.</p>
+                      <p>Choose between public, private, or restricted visibility depending on your audience and goals.<br></br>
+                        In public mode, your event is fully discoverable on the platform — it can appear in searches, recommendations, and the homepage feed, helping you reach new attendees and grow your community.<br></br>
+                        Prefer a more controlled experience? You can make your event accessible only to select users, community groups, or via direct invitation.</p>
                     </div>
                     </>
                   )}
                   {currentTab === 1 && (
                     <>
                     <div className="s-AtoZ__text">
-                      <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Esse qui pariatur, ea vero delectus optio quidem error tenetur eligendi, eos fugiat nesciunt quaerat amet iusto molestias at. Assumenda, ad adipisci.</p>
+                      <p>With WeShre’s private mode, your event stays off the public radar — invisible in search, recommendations, and feeds.</p>
+                      <p>Perfect for internal gatherings, exclusive launches, or VIP-only experiences, private events are accessible only via direct invitation or a unique link. You choose exactly who gets access, ensuring full control and confidentiality.</p>
+                      <p>Whether you're planning something personal or premium, private mode puts you in charge of visibility.</p>
                     </div>
                     </>
                   )}
                   {currentTab === 2 && (
                     <>
                     <div className="s-AtoZ__text">
-                      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum velit illum inventore perferendis sapiente dolorum nam quis, molestiae nulla cumque reiciendis dolore dignissimos doloremque deleniti explicabo a maxime labore. Minima?</p>
+                      <p>With WeShre’s custom mode, you can fine-tune exactly who can see and join your event.</p>
+                      <p>Limit access to specific community groups, membership tiers, or a personalized guest list — ideal for managing events that are exclusive but not entirely private.</p>
+                      <p>
+Whether you're rewarding loyal members, hosting a community-only meetup, or curating a guest experience, custom mode gives you the flexibility to target the right audience with precision.</p>
                     </div>
                     </>
                   )}
@@ -375,14 +384,13 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
             {currentParticipantTab === 5 && (
               <>
                 <div className="text">
-                  {/* <p>Skip the hassle and enjoy a smooth event experience with WeShre.</p>
-                  <p>Discover events, reserve your spot, and access your ticket instantly — all in one app.</p>
+                  <p>With our event marketplace, you can browse and purchase everything you need before or during the event. No more waiting at the bar or food stands — just tap, order, and enjoy.</p>
                   <ul>
-                    <li><span>✔</span> Instant Ticket Access</li>
-                    <li><span>✔</span> Smooth Check-In</li>
-                    <li><span>✔</span> All Your Events in One Place</li>
+                    <li><span>✔</span> Order food and drinks directly from the event page</li>
+                    <li><span>✔</span> Pick up at your convenience or get it delivered to your spot</li>
+                    <li><span>✔</span> Enjoy a smooth, cashless experience from start to finish</li>
                   </ul>
-                  <p>Join the experience. WeShre makes it easy</p> */}
+                  <p>Less waiting, more enjoying — WeShre makes every moment count.</p>
                 </div>
                 <figure><img srcSet={Participant5} alt="Phone with an example of the screen" /></figure>    
               </>
@@ -391,14 +399,7 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
             {currentParticipantTab === 6 && (
               <>
                 <div className="text">
-                  {/* <p>Skip the hassle and enjoy a smooth event experience with WeShre.</p>
-                  <p>Discover events, reserve your spot, and access your ticket instantly — all in one app.</p>
-                  <ul>
-                    <li><span>✔</span> Instant Ticket Access</li>
-                    <li><span>✔</span> Smooth Check-In</li>
-                    <li><span>✔</span> All Your Events in One Place</li>
-                  </ul>
-                  <p>Join the experience. WeShre makes it easy</p> */}
+                  <p>Depending on the plugins activated by the organizer, you'll find a variety of features integrated directly into the event feed. This dynamic setup ensures a smooth and engaging experience, allowing you to interact with the event's offerings effor</p>
                 </div>
                 <figure><img srcSet={Participant6} alt="Phone with an example of the screen" /></figure>    
               </>
@@ -515,14 +516,13 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
             {currentOrganizerTab === 5 && (
               <>
                 <div className="text">
-                  {/* <p>Simplify check-ins and stay in control with WeShre’s Scan feature.</p>
-                  <p>Easily scan tickets at the door, track attendance in real time, and keep your event flowing smoothly — all from your phone.</p>
+                  <p>With the integrated marketplace, you can offer items for sale before and during your event — and manage every order in real time, all from your organizer dashboard.</p>
                   <ul>
-                    <li><span>✔</span> Fast & Reliable Ticket Scanning</li>
-                    <li><span>✔</span> Real-Time Attendance Tracking</li>
-                    <li><span>✔</span> Seamless Entry Management</li>
+                    <li><span>✔</span> List drinks, food, merch, and more in just a few clicks</li>
+                    <li><span>✔</span> Track and fulfill orders live during the event</li>
+                    <li><span>✔</span> Reduce lines and improve the guest experience</li>
                   </ul>
-                  <p>Host with confidence. WeShre makes check-in effortless</p> */}
+                  <p>Boost your revenue and stay in control — WeShre turns every sale into a smooth, connected moment.</p>
                 </div>
                 <figure><img srcSet={Organizer5} alt="Phone with an example of the screen" /></figure>
               </>
@@ -530,14 +530,7 @@ const Step4 = { 1:['Bringlist', '/svg/event-az/1.svg'],
             {currentOrganizerTab === 6 && (
               <>
                 <div className="text">
-                  {/* <p>Simplify check-ins and stay in control with WeShre’s Scan feature.</p>
-                  <p>Easily scan tickets at the door, track attendance in real time, and keep your event flowing smoothly — all from your phone.</p>
-                  <ul>
-                    <li><span>✔</span> Fast & Reliable Ticket Scanning</li>
-                    <li><span>✔</span> Real-Time Attendance Tracking</li>
-                    <li><span>✔</span> Seamless Entry Management</li>
-                  </ul>
-                  <p>Host with confidence. WeShre makes check-in effortless</p> */}
+                  <p>Easily activate the plugins you need to enrich your event experience. Whether it’s polls, forms, media sharing, or more, everything you enable will appear directly in your event feed—giving participants a seamless, interactive journey while keeping you in full control.</p>
                 </div>
                 <figure><img srcSet={Organizer6} alt="Phone with an example of the screen" /></figure>
               </>

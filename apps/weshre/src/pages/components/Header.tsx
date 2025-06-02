@@ -59,28 +59,22 @@ export default function Header() {
       </Link>
 
       <nav className="nav-desktop !hidden xl:!flex">
-        {/* <div className="menu-product" role="menu">
-          <button className="btn-product">Product</button>
+
+        <div className="menu-product" role="menu">
+          <button className="btn-product"><Link to="/">Product</Link></button>
           <div className="submenu">
-          <ul>
-          <li role="menuitem">  
-          <ButtonToAnchor anchor="/#AtoZ" navigationType="anchor" offset={30}>
-          Event from A to Z
-          </ButtonToAnchor>
-          </li>
-          <li role="menuitem"><Link to="#">Customized Space</Link></li>
-          <li role="menuitem"><Link to="#">Profiles</Link></li>
-          <li role="menuitem"><Link to="#">Payment & finance</Link></li>
-          <li role="menuitem"><Link to="#">Dashboard</Link></li>
-          </ul>
+            <ul>
+              <li role="menuitem"><ButtonToAnchor anchor="/#AtoZ" navigationType="anchor" offset={30}>Event from A to Z</ButtonToAnchor></li>
+              <li role="menuitem"><Link to="/customized-space/">Customized Space</Link></li>
+              <li role="menuitem"><Link to="/profiles/">Profiles</Link></li>
+              <li role="menuitem"><Link to="/finances/">Payment & finance</Link></li>
+              <li role="menuitem"><ButtonToAnchor anchor="/#dashboard" navigationType="anchor" offset={-30}>Dashboard</ButtonToAnchor></li>
+            </ul>
           </div>
-          </div> */}
-        <ButtonToAnchor anchor="/#discover" navigationType="anchor" offset={30}>
-          Discover WeShre
-        </ButtonToAnchor>
-        <ButtonToAnchor anchor="/#dashboard" navigationType="anchor" offset={-30}>
-          Dashboard
-        </ButtonToAnchor>
+        </div>
+
+        <Link to="/pricing/">Pricing</Link>
+        
         <Link to="https://studio.weshre.com">WeShre Studio</Link>
       </nav>
 
@@ -93,7 +87,7 @@ export default function Header() {
           </div>
         </a>
 
-        <a href="https://play.google.com/store/search?q=weshre&c=apps" target="_blank" className=" !hidden xl:!flex playstore btn-form btn-form--primary w-fit sm:px-30 text-12 py-8 items-center">
+        <a href="https://play.google.com/store/search?q=weshre&c=apps" target="_blank" className=" !hidden xl:!flex playstore-svg btn-form btn-form--primary w-fit sm:px-30 text-12 py-8 items-center">
           <div className="flex justify-center items-center gap-8 -translate-x-[14px]">
             <ReactSVG src="/svg/playstore.svg" />
             Play&nbsp;Store
@@ -121,14 +115,21 @@ export default function Header() {
               title="Close menu">
                 <ReactSVG src="/svg/closeX.svg" />
               </button>
-              <ButtonToAnchor className="nav-mobile__link" anchor="/#discover" navigationType="anchor" offset={30} closeMenu={closeMenu}>
-                Discover WeShre
+              <ButtonToAnchor className="nav-mobile__link" anchor="/" navigationType="element" offset={30} closeMenu={closeMenu}>
+                Product
               </ButtonToAnchor>
-              <ButtonToAnchor className="nav-mobile__link" anchor="/#dashboard" navigationType="anchor" offset={-30} closeMenu={closeMenu}>
-                Dashboard
+              <div className="nav-mobile__sublinks">
+                <Link to="/event-az/">Event from A to Z</Link>
+                <Link to="/customized-space">Customized Space</Link>
+                <Link to="/profiles">Profiles</Link>
+                <Link to="/finances/">Payments & Finances</Link>
+                <ButtonToAnchor className="text-right" anchor="/#dashboard" navigationType="anchor" offset={-30} closeMenu={closeMenu}>Dashboard</ButtonToAnchor>
+              </div>
+              <ButtonToAnchor className="nav-mobile__link" anchor="/pricing/" navigationType="anchor" offset={-30} closeMenu={closeMenu}>
+                Pricing
               </ButtonToAnchor>
               <Link className="nav-mobile__link" to="https://studio.weshre.com">WeShre Studio</Link>
-              <div className="flex gap-10 justify-end mt-auto mb-150">
+              <div className="flex gap-10 justify-end mt-auto mb-100">
                 <a href="https://apps.apple.com/be/app/weshre-srl/id1498342686" target="_blank" className="btn-form btn-form--secondary border w-fit sm:px-30 py-8 text-12 items-center">
                   <div className="flex justify-center items-center gap-8 -translate-x-[14px]">
                     <ReactSVG src="/svg/appstore.svg" />
@@ -136,7 +137,7 @@ export default function Header() {
                   </div>
                 </a>
                 <a href="https://play.google.com/store/search?q=weshre&c=apps" target="_blank" className="playstore btn-form btn-form--primary w-fit sm:px-30 text-12 py-8 items-center">
-                  <div className="flex justify-center items-center gap-8 -translate-x-[14px]">
+                  <div className="playstore-svg flex justify-center items-center gap-8 -translate-x-[14px]">
                     <ReactSVG src="/svg/playstore.svg" />
                     Play&nbsp;Store
                   </div>
