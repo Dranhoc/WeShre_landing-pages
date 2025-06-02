@@ -61,6 +61,7 @@ export default function WSStudio(){
     "!text-30 title font-semibold title-3",
     "!text-50 title text-gradient title-4"
   ];
+
   const stepDescriptionClasses = [
     "text text-1 col-start-2",
     "text text-2 col-start-4",
@@ -107,6 +108,9 @@ export default function WSStudio(){
         <meta name="description" content="WeShre Studio is a full-service web agency based in Liège and Brussels, specializing in custom websites and UI/UX design to boost your brand online." />
         <meta property="og:title" content="WeShre Studio: We code - You grow" />
         <meta property="og:image" content="https://studio.weshre.com/images/wss.png" />
+        <meta property="og:url" content="https://studio.weshre.com" />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="WeShre Studio" />
       </Helmet>
 
       <main className="main-studio">

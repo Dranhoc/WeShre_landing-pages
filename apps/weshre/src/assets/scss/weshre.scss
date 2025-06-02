@@ -169,6 +169,15 @@
       margin: 0 auto;
       gap: 20px;
       @apply max-w-400;
+
+      &:hover {
+        svg {
+          transform: translateX(10px);
+        }
+        p {
+          color: var(--primary-color);
+        }
+      }
     }
 
     &__figure {
@@ -182,6 +191,14 @@
     &__text {
       padding-inline: 15px;
       font-weight: 500;
+      text-align: left;
+      p {
+        transition: color 0.3s ease;
+      }
+      svg {
+        margin-top: 10px;
+        transition: transform 0.3s ease;
+      }
     }
 
     .swiper-slide {
