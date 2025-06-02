@@ -1,0 +1,42 @@
+.ws-footer {
+  position: relative;
+  padding: 0 !important;
+  z-index: 1;
+  overflow: hidden;
+
+  .bg-hero {
+    position: absolute;
+    z-index: -1;
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 120px;
+  }
+
+  &__socials {
+    width: 120px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__content {
+    display: flex;
+    justify-content: space-between;
+    padding-block: 50px;
+    @apply px-20 sm:px-60;
+    & > * {
+      z-index: 1;
+    }
+  }
+
+  &__btn-stores {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    width: 100%;
+    margin-top: 100px;
+  }
+}

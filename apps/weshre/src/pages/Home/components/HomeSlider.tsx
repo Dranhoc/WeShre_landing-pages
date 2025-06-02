@@ -39,8 +39,6 @@ export default function HomeSlider() {
           slidesPerView: 4,
         },
       }}
-      onSlideChange={() => console.log('slide change')}
-      onSwiper={(swiper) => console.log(swiper)}
       centeredSlides={false}
     >
       {slides.map((slide, index) => (

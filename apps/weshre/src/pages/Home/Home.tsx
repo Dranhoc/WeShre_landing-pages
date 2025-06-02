@@ -7,7 +7,7 @@ import Contact from '../components/contact/Contact'
 
 import WelcomePhone from '/src/assets/images/welcome-bg-iphone.png?w=200;300;&format=webp&quality=90&as=srcset&imagetools';
 import AtoZ from '/src/assets/images/web.png?w=250;800;1200;1600&format=webp&quality=90&as=srcset&imagetools';
-import BGHero from '/src/assets/images/background-hero.png?w=250;800;1200;1600;2400&format=webp&quality=90&as=srcset&imagetools';
+import BGHero from '/src/assets/images/background-hero.png?w=250;800;1200;1600;2000&format=webp&quality=90&as=srcset&imagetools';
 import Dashboard1 from '/src/assets/images/dashboard.png?w=250;400;800;&format=webp&quality=90&as=srcset&imagetools';
 import Dashboard2 from '/src/assets/images/dashboard-2.png?w=250;400;800;&format=webp&quality=90&as=srcset&imagetools';
 

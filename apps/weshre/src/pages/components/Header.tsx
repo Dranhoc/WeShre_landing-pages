@@ -115,14 +115,12 @@ export default function Header() {
               title="Close menu">
                 <ReactSVG src="/svg/closeX.svg" />
               </button>
-              <ButtonToAnchor className="nav-mobile__link" anchor="/" navigationType="element" offset={30} closeMenu={closeMenu}>
-                Product
-              </ButtonToAnchor>
+              <Link className="nav-mobile__link" to="/" onClick={closeMenu}>Product</Link>
               <div className="nav-mobile__sublinks">
-                <Link to="/event-az/">Event from A to Z</Link>
-                <Link to="/customized-space">Customized Space</Link>
-                <Link to="/profiles">Profiles</Link>
-                <Link to="/finances/">Payments & Finances</Link>
+                <Link to="/event-az/" onClick={closeMenu}>Event from A to Z</Link>
+                <Link to="/customized-space" onClick={closeMenu}>Customized Space</Link>
+                <Link to="/profiles" onClick={closeMenu}>Profiles</Link>
+                <Link to="/finances/" onClick={closeMenu}>Payments & Finances</Link>
                 <ButtonToAnchor className="text-right" anchor="/#dashboard" navigationType="anchor" offset={-30} closeMenu={closeMenu}>Dashboard</ButtonToAnchor>
               </div>
               <ButtonToAnchor className="nav-mobile__link" anchor="/pricing/" navigationType="anchor" offset={-30} closeMenu={closeMenu}>
