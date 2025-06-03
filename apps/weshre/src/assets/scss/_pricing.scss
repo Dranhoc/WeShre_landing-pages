@@ -149,15 +149,15 @@
   }
   &__grid {
     display: grid;
-    max-width: 400px;
-    width: 100%;
+    //
+    // width: 100%;
     justify-items: center;
     @apply lg:grid gap-x-6 gap-y-30;
 
-    @screen sm {
+    @screen md {
       max-width: 800px;
       grid-template-columns: repeat(2, 1fr);
-      @apply gap-y-40;
+      @apply gap-y-40 mx-auto;
     }
     @screen xl {
       max-width: 100%;
@@ -173,6 +173,7 @@
     justify-content: space-between;
     height: 120px;
     width: 100%;
+    max-width: 400px;
     padding: 20px;
     border-radius: 20px;
     will-change: height;
@@ -185,6 +186,7 @@
     & > * {
       z-index: 2;
     }
+
     &::after {
       position: absolute;
       content: "";
@@ -340,6 +342,7 @@
   }
 
   &__item {
+    max-width: none;
     will-change: width;
     transition:
       width 0.8s ease,

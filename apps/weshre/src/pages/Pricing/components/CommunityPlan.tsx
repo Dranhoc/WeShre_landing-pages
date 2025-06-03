@@ -48,13 +48,13 @@ export default function CommunityPlan() {
 
           <button className="s-community__item item-1">
             <span className="type">Freemium</span>
-            <div className="s-community__content sm:!hidden">
+            <div className="s-community__content lg:!hidden">
                 <ul>
                   <li>Join unlimited communities</li>
                 </ul>
               </div>
             <div className="s-community__wrapper-content">
-              <div className="s-community__content  !hidden sm:!flex">
+              <div className="s-community__content  !hidden lg:!flex">
                 <ul className='!gap-5'>
                   <li>Join</li>
                   <li>unlimited</li>
@@ -67,7 +67,7 @@ export default function CommunityPlan() {
 
           <button className="s-community__item item-2">
             <span className="type">Small</span>
-              <div className="s-community__content sm:!hidden">
+              <div className="s-community__content lg:!hidden">
                 <ul>
                   <li><strong>1&nbsp;</strong>&nbsp;community</li>
                   <li><strong>500</strong> members</li>
@@ -75,7 +75,7 @@ export default function CommunityPlan() {
                 </ul>
               </div>
             <div className="s-community__wrapper-content">
-              <div className="s-community__content !hidden sm:!flex">
+              <div className="s-community__content !hidden lg:!flex">
                 <ul>
                   <li><strong>1&nbsp;</strong>&nbsp;community</li>
                   <li><strong>500</strong> members</li>

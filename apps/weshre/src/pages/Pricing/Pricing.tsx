@@ -116,7 +116,7 @@ export default function Pricing(){
             </div>
           </div>
             
-          <p className='mt-40 lg:mt-60 xl:mt-80 mb-20'><span className="text-white font-bold">* </span>Depending on your subcription, fee can drop down too 0,35 + 3%</p>  
+          <p className='mt-40 lg:mt-60 xl:mt-80 mb-20'><span className="text-white font-bold">* </span>Depending on your subcription, fee can drop down to 0,35 + 3%</p>  
         </section>
 
         <section className='s-hero-text s-hero-text--small'>
