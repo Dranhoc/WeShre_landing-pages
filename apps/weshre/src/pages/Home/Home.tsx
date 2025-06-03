@@ -4,6 +4,9 @@ import { Helmet } from 'react-helmet-async'
 import DiscoverFeature from './components/DiscoverFeature';
 import HomeSlider from './components/HomeSlider';
 import Contact from '../components/contact/Contact'
+import { ReactSVG } from 'react-svg';
+import { Link } from 'react-router-dom';
+import ButtonToAnchor from '../components/ButtonToAnchor';
 
 import WelcomePhone from '/src/assets/images/welcome-bg-iphone.png?w=200;300;&format=webp&quality=90&as=srcset&imagetools';
 import AtoZ from '/src/assets/images/web.png?w=250;800;1200;1600&format=webp&quality=90&as=srcset&imagetools';
@@ -42,7 +45,18 @@ export default function Home(){
   
         <section className='s-presentation'>
           <h2>WeShre is the social event platform designed to connect people in real life by providing all you need to create events & build communities </h2>
-          <img id="AtoZ" srcSet={AtoZ}  alt="presentation illustration with a web" loading='lazy'/>
+          {/* <img id="AtoZ" srcSet={AtoZ}  alt="presentation illustration with a web" loading='lazy'/> */}
+         
+            <div className="hexagon">
+                <ReactSVG src="/svg/logo-hexagon.svg"></ReactSVG>
+                <div className="line-1"><Link className='link' to="/dedicated-profiles/">Social&nbsp;Network</Link></div>
+                <div className="line-2"><Link className='link' to="/customized-space/">Your&nbsp;Customized&nbsp;Space</Link></div>
+                <div className="line-3"><ButtonToAnchor className="link" anchor="#dashboard">Dashboard</ButtonToAnchor></div>
+                <div className="line-4"><Link className='link' to="/profiles/">Team&nbsp;management</Link></div>
+                <div className="line-5"><Link className='link' to="/profiles/">Dedicated&nbsp;Profile</Link></div>
+                <div className="line-6"><Link className='link' to="/event-az/">Event&nbsp;From&nbsp;A&nbsp;to&nbsp;Z</Link></div>
+            </div>
+          
         </section>
   
         <section className='s-hero-text'>
