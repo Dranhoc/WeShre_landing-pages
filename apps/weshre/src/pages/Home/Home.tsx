@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Helmet } from 'react-helmet-async'
 import DiscoverFeature from './components/DiscoverFeature';
@@ -23,6 +23,76 @@ export default function Home(){
     setCurrentIndex(index);
   };
 
+    const hexagonRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const hexagonElement = hexagonRef.current;
+    if (!hexagonElement) return;
+
+    // Fonction pour ajouter les classes hover
+    const handleMouseEnter = (event: Event) => {
+      const target = event.target as HTMLElement;
+      
+      // Vérifier si l'élément a une classe link--X
+      const linkMatch = target.className.match(/link--(\d+)/);
+      
+      if (linkMatch) {
+        const linkNumber = linkMatch[1];
+        
+        // Ajouter la classe hovered à la line correspondante
+        const lineElement = hexagonElement.querySelector(`.line-${linkNumber}`);
+        if (lineElement) {
+          lineElement.classList.add('hovered');
+        }
+        
+        // Ajouter la classe hovered au svg-hexagon
+        const svgElement = hexagonElement.querySelector('.svg-hexagon');
+        if (svgElement) {
+          svgElement.classList.add('hovered');
+        }
+      }
+    };
+
+    // Fonction pour retirer les classes hover
+    const handleMouseLeave = (event: Event) => {
+      const target = event.target as HTMLElement;
+      
+      // Vérifier si l'élément a une classe link--X
+      const linkMatch = target.className.match(/link--(\d+)/);
+      
+      if (linkMatch) {
+        const linkNumber = linkMatch[1];
+        
+        // Retirer la classe hovered de la line correspondante
+        const lineElement = hexagonElement.querySelector(`.line-${linkNumber}`);
+        if (lineElement) {
+          lineElement.classList.remove('hovered');
+        }
+        
+        // Retirer la classe hovered du svg-hexagon
+        const svgElement = hexagonElement.querySelector('.svg-hexagon');
+        if (svgElement) {
+          svgElement.classList.remove('hovered');
+        }
+      }
+    };
+
+    // Ajouter les event listeners à tous les links
+    const links = hexagonElement.querySelectorAll('.link');
+    links.forEach(link => {
+      link.addEventListener('mouseenter', handleMouseEnter);
+      link.addEventListener('mouseleave', handleMouseLeave);
+    });
+
+    // Cleanup function
+    return () => {
+      links.forEach(link => {
+        link.removeEventListener('mouseenter', handleMouseEnter);
+        link.removeEventListener('mouseleave', handleMouseLeave);
+      });
+    };
+  }, []);
+
   return (
   <>
       <Helmet>
@@ -45,17 +115,30 @@ export default function Home(){
   
         <section className='s-presentation'>
           <h2>WeShre is the social event platform designed to connect people in real life by providing all you need to create events & build communities </h2>
-          {/* <img id="AtoZ" srcSet={AtoZ}  alt="presentation illustration with a web" loading='lazy'/> */}
          
-            <div className="hexagon">
-                <ReactSVG src="/svg/logo-hexagon.svg"></ReactSVG>
-                <div className="line-1"><Link className='link' to="/dedicated-profiles/">Social&nbsp;Network</Link></div>
-                <div className="line-2"><Link className='link' to="/customized-space/">Your&nbsp;Customized&nbsp;Space</Link></div>
-                <div className="line-3"><ButtonToAnchor className="link" anchor="#dashboard">Dashboard</ButtonToAnchor></div>
-                <div className="line-4"><Link className='link' to="/profiles/">Team&nbsp;management</Link></div>
-                <div className="line-5"><Link className='link' to="/profiles/">Dedicated&nbsp;Profile</Link></div>
-                <div className="line-6"><Link className='link' to="/event-az/">Event&nbsp;From&nbsp;A&nbsp;to&nbsp;Z</Link></div>
-            </div>
+              <div className="hexagon" ref={hexagonRef}>
+                  <ReactSVG className="svg-hexagon" src="/svg/logo-hexagon.svg"></ReactSVG>
+
+                  <div className="line line-1"></div>
+                  <ButtonToAnchor className='link link--1' anchor="/#discover" navigationType="anchor" offset={10}>Social&nbsp;Network</ButtonToAnchor>
+
+                  <div className="line line-2"></div>
+                  <Link className='link link--2' to="/customized-space/">Your&nbsp;Customized&nbsp;Space</Link>
+
+                  <div className="line line-3"></div>
+                  <ButtonToAnchor className="link link--3" anchor="#dashboard" navigationType="anchor" offset={10}>Dashboard</ButtonToAnchor>
+
+                  <div className="line line-4"></div>
+                  <ButtonToAnchor className='link link--4' anchor="/profiles/#manage-team" navigationType="anchor" offset={10}>Team&nbsp;management</ButtonToAnchor>
+
+                  <div className="line line-5"></div>
+                  <Link className='link link--5' to="/profiles/">Dedicated&nbsp;Profile</Link>
+
+                  <div className="line line-6"></div>
+                  <Link className='link link--6' to="/event-az/">Event&nbsp;From&nbsp;A&nbsp;to&nbsp;Z</Link>
+
+              </div>
+      
           
         </section>
   

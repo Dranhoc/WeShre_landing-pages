@@ -230,7 +230,7 @@
       &:hover,
       &:focus,
       &.mobile-active {
-        height: 300px;
+        height: 500px;
         @apply xl:h-400 2xl:h-300;
       }
       &::before {
@@ -242,7 +242,7 @@
       &:hover,
       &:focus,
       &.mobile-active {
-        height: 430px;
+        height: 500px;
         @apply xl:h-500 2xl:h-[430px];
       }
       &::before {
@@ -266,7 +266,7 @@
       &:hover,
       &:focus,
       &.mobile-active {
-        height: 600px;
+        height: 500px;
         @apply xl:h-[620px] 2xl:h-[600px];
       }
       &::before {
@@ -299,7 +299,7 @@
     ul {
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
+      justify-content: center;
       height: 100%;
       gap: 5px;
       list-style-type: disc;
@@ -350,7 +350,7 @@
       &.mobile-active {
         width: 125%;
         height: 120px;
-        @apply sm:w-[135%] lg:w-[190%];
+        @apply sm:w-[135%];
       }
     }
     &.item-2 {
@@ -359,7 +359,7 @@
       &.mobile-active {
         width: 160%;
         height: 120px;
-        @apply sm:w-[175%] lg:w-[225%];
+        @apply sm:w-[175%];
       }
     }
     &.item-3 {
@@ -368,7 +368,7 @@
       &.mobile-active {
         width: 180%;
         height: 120px;
-        @apply sm:w-[225%] lg:w-[275%];
+        @apply sm:w-[225%];
       }
     }
     &.item-4 {
@@ -377,17 +377,17 @@
       &.mobile-active {
         width: 200%;
         height: 120px;
-        @apply sm:w-[275%] lg:w-[325%];
+        @apply sm:w-[275%];
       }
     }
   }
 
   .type {
-    @apply text-neg-8-16 lg:text-neg-8-24 font-light;
+    @apply text-neg-8-20 lg:text-neg-8-24 font-light;
   }
   .price {
     line-height: 0.8;
-    @apply text-neg-8-30 lg:text-neg-8-55 ml-auto;
+    @apply text-neg-8-40 lg:text-neg-8-55 ml-auto mt-auto;
     .euro {
       @apply text-neg-8-15 lg:text-neg-8-25 mt-auto;
     }
@@ -414,7 +414,7 @@
       text-align: left;
       color: var(--body-color);
       padding: 0;
-      @apply text-neg-8-10 sm:text-neg-8-12 lg:text-neg-8-18 lg:gap-25;
+      @apply text-neg-8-13 sm:text-neg-8-12 lg:text-neg-8-18 lg:gap-25;
     }
     li {
       font-weight: 300;
@@ -427,12 +427,12 @@
     position: absolute;
     top: calc(50% - 17px);
     right: 20px;
-    font-size: 10px;
     margin-left: auto;
     color: white;
     background-color: rgb(88, 88, 88);
     border-radius: 999px;
     padding: 10px 20px;
+    @apply text-12 sm:text-14;
   }
 
   .btn-more {

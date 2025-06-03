@@ -85,7 +85,7 @@ export default function SubscriptionPlan() {
           <button className="s-subscription__item item-4">
             <span className="type">Professional</span>
             <div className="s-subscription__content">
-              <ul className='py-60'>
+              <ul className='py-20'>
                 <li>Unlimited event</li>
                 <li>Unlimited paid ticket</li>
                 <li>Up to 10 admins in professional profile</li>

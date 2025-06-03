@@ -14,12 +14,12 @@
     position: absolute;
     width: 100%;
     height: 100%;
-    // filter: blur(20px);
     z-index: -1;
+    filter: blur(20px);
+    @apply md:filter-none;
     img {
       width: 100%;
       height: 100%;
-      // object-fit: cover;
     }
   }
 
@@ -63,7 +63,9 @@
 
         li {
           position: relative;
-          @apply text-center md:text-left md:w-fit;
+          width: fit-content;
+          margin-inline: auto;
+          @apply text-center md:text-left md:mx-0;
           &::after {
             position: absolute;
             content: "";

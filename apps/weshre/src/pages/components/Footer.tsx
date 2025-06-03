@@ -25,7 +25,6 @@ export default function Footer() {
             <a href="https://www.facebook.com/weshre/" aria-label="Facebook" title="Facebook" target="_blank"><ReactSVG src="/svg/socials/facebook.svg" /></a>
           </div> 
         </div>
-          <hr className="md:hidden"/>
 
         <div className="pages-links">
           <ul>

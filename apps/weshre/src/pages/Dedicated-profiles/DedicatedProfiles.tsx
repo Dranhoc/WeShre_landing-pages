@@ -69,7 +69,7 @@ export default function DedicatedProfiles(){
 
         <div className="decor-radius"></div>
 
-        <section className="s-pro-profile">
+        <section className="s-pro-profile" id="manage-team">
           <div className="tabulations tabulations--4tabs">
             <button onClick={() => changeCurrentTab(0)} className={`feature-btn ${currentTab === 0 ? 'active' : ''}`}>
               Create events
