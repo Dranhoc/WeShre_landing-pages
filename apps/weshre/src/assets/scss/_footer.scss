@@ -99,6 +99,13 @@
     align-items: flex-end;
     justify-content: space-between;
     padding-bottom: 10px;
+    a {
+      transition: filter 0.8s ease;
+
+      &:hover {
+        filter: var(--blue-filter);
+      }
+    }
   }
 
   &__btn-stores {

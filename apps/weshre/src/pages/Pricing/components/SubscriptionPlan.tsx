@@ -37,10 +37,12 @@ export default function SubscriptionPlan() {
     <>
       <section className="s-subscription" id="plans">
         <h4 className='title-small-3'>Subscription Plans Built for Every Organizer</h4>
+
         <div className="s-subscription__grid">
+
           <button className="s-subscription__item item-1">
             <span className="type">Freemium</span>
-            <div className="s-subscription__content ">
+            <div className="s-subscription__content">
               <ul className='py-20'>
                 <li>Unlimited event</li>
                 <li>Up to 100 paid tickets per event</li>
@@ -51,9 +53,10 @@ export default function SubscriptionPlan() {
             </div>
             <span className="price">Free</span>
           </button>
+
           <button className="s-subscription__item item-2">
             <span className="type">Basic</span>
-            <div className="s-subscription__content ">
+            <div className="s-subscription__content">
               <ul className='py-20'>
                 <li>Unlimited event</li>
                 <li>Up to 250 paid tickets per event</li>
@@ -66,9 +69,10 @@ export default function SubscriptionPlan() {
             </div>
             <span className="price">12.99<span className="euro">€</span></span>
           </button>
+
           <button className="s-subscription__item item-3">
             <span className="type">Intermediate</span>
-            <div className="s-subscription__content ">
+            <div className="s-subscription__content">
               <ul className='py-20 2xl:py-30'>
                 <li>Unlimited event</li>
                 <li>Up to 1000 paid tickets per event</li>
@@ -82,6 +86,7 @@ export default function SubscriptionPlan() {
             </div>
             <span className="price">29<span className="euro">€</span></span>
           </button>
+
           <button className="s-subscription__item item-4">
             <span className="type">Professional</span>
             <div className="s-subscription__content">
@@ -97,6 +102,7 @@ export default function SubscriptionPlan() {
             </div>
             <span className="price">99<span className="euro">€</span></span>
           </button>
+
         </div>
       </section>
     </>
