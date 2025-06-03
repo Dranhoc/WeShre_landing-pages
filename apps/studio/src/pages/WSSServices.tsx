@@ -47,16 +47,16 @@ export default function WSSServices(){
               <span className="animate-cascade-opacity animate-cascade-opacity--2">Launch.</span></h2>
               <h2 className="grow animate-cascade-opacity animate-cascade-opacity--3">Grow <ReactSVG src={`/svg/grow-arrow.svg`} /></h2>
             </div>
-            <p className="editable" data-key="title">{t('title')}</p>
+            <p data-key="title">{t('title')}</p>
           </section>
 
           <section className="s-whatwedo !p-0">
-            <h3 className="s-whatwedo__title editable" data-key="design.title">{t('design.title')}</h3>
+            <h3 className="s-whatwedo__title" data-key="design.title">{t('design.title')}</h3>
             <div ref={ref3} className="s-whatwedo__content">
               <div className={`title-rotate ${isVisible3 ? 'animate' : ''}`}>
                 <h4 >Design&nbsp;UI&#8203;/UX</h4>
               </div>
-              <div className="text editable" data-key="design.description">
+              <div className="text" data-key="design.description">
                 <p>{t('design.description')}</p>
               </div>
             </div>
@@ -65,14 +65,14 @@ export default function WSSServices(){
           <section className="s-webdev">
             <div className="s-webdev__grid">
               <div ref={ref} className={`title ${isVisible ? 'animate' : ''}`}>
-                <h3 className="editable" data-key="web_dev.title">{t('web_dev.title')}</h3>
+                <h3 data-key="web_dev.title">{t('web_dev.title')}</h3>
               </div>
               <div></div>
 
               {offer.map((item, index) => (
                 <div key={index} className="card">
-                  <h4 className="editable" data-key={`web_dev.offer.${index}.title`}>{item.title}</h4>
-                  <p className="editable" data-key={`web_dev.offer.${index}.description`}>{item.description}</p>
+                  <h4 data-key={`web_dev.offer.${index}.title`}>{item.title}</h4>
+                  <p data-key={`web_dev.offer.${index}.description`}>{item.description}</p>
                 </div>
               ))}
 
@@ -82,8 +82,8 @@ export default function WSSServices(){
           <section className="s-whatwedo !p-0">
             <div ref={ref2} className="s-whatwedo__content s-whatwedo__content--invert ">
               <div className="text">
-                <p className="editable" data-key="identity.description">{t('identity.description')}</p>
-                <p className="editable" data-key="identity.partner">{t('identity.partner')}</p>
+                <p data-key="identity.description">{t('identity.description')}</p>
+                <p data-key="identity.partner">{t('identity.partner')}</p>
               </div>
               <div className={`title-rotate ${isVisible2 ? 'animate' : ''}`} >
                 <h4>Brand&nbsp;Identity</h4>

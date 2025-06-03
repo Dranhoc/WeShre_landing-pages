@@ -48,15 +48,14 @@ export default function WSSContact() {
 
   return (
     <section id="contact" className="s-contact my-100 lg:my-200">
-      <h3 ref={ref} className={`s-contact__title ${isVisible ? 'animate-from-bottom' : 'opacity-0'}
-        editable`}
-        data-key="Contact.title">
+      <h3 ref={ref} className={`s-contact__title ${isVisible ? 'animate-from-bottom' : 'opacity-0'}`}
+        data-key="Contact.discuss">
         {t('discuss')}
       </h3>
       <div className={`separator ${isVisible ? 'animate-from-bottom--px' : 'opacity-0'}`}></div>
       <div className="s-contact__content">
         <div className="s-contact__text">
-          <p className="editable" data-key="Contact.question">{t('question')}</p>
+          <p data-key="Contact.question">{t('question')}</p>
           <a href="mailto:studio@weshre.com">
             <ReactSVG src="/svg/big-arrow.svg" />
             studio@weshre.com
