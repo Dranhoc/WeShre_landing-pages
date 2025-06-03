@@ -181,7 +181,7 @@ const ImageSlider: React.FC = () => {
                         {image.name}
                       </h4>
                       
-                      <p className="!text-12 md:!text-15 xl:!text-20 editable" data-key={`imageslider.${image.description}`}>
+                      <p className="!text-12 md:!text-15 xl:!text-20">
                         {t(`${image.description}`)}
                       </p>
                     </div>

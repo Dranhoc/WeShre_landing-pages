@@ -133,8 +133,8 @@ export default function WSStudio(){
             <h2>Design&nbsp;it.Built&nbsp;it. Launch&nbsp;it.</h2>
           </div>
           <div className="text">
-            <p className="editable" data-key="title">{t('title')}</p>
-            <p className="editable" data-key="description">{t('description')}</p>
+            <p data-key="title">{t('title')}</p>
+            <p data-key="description">{t('description')}</p>
           </div>
         </section>
 
@@ -145,8 +145,8 @@ export default function WSStudio(){
             <div className="blob-red"></div>
             <h3>Our Philosophy</h3>
           </div>
-          <div className={`s-philosophy__text ${isVisible ? 'animate-right-to-left' : 'opacity-0'} backdrop-blur-md editable`}>
-            <p className="editable" data-key="philosophy">{t('philosophy')}</p>
+          <div className={`s-philosophy__text ${isVisible ? 'animate-right-to-left' : 'opacity-0'} backdrop-blur-md`}>
+            <p data-key="philosophy">{t('philosophy')}</p>
           </div>
         </section>
 
@@ -163,22 +163,21 @@ export default function WSStudio(){
                 <h3>Our<br></br>Capacities</h3>
               </div>
               <div className={`s-capacity__text ${isVisible2 ? 'animate-from-bottom' : 'opacity-0'}`}>
-                <p className="editable" data-key="capacities">{t('capacities')}</p>
+                <p data-key="capacities">{t('capacities')}</p>
               </div>
             </div>
         </section>
 
         <section className="s-how">
-          <h3 className="editable" data-key="work_plan.title">{t('work_plan.title')}</h3>
-          <p className="max-w-[975px] mb-[65px] lg:mb-100 !text-16 lg:!text-[26px] editable" data-key="work_plan.description">{t('work_plan.description')}</p>
+          <h3 data-key="work_plan.title">{t('work_plan.title')}</h3>
+          <p className="max-w-[975px] mb-[65px] lg:mb-100 !text-16 lg:!text-[26px]" data-key="work_plan.description">{t('work_plan.description')}</p>
           <div className="s-how__grid">
             {steps.map((step, idx) => (
               <React.Fragment key={idx}>
                 <div className={`decor-h ${stepVisibles[idx] ? 'animate-cascade-scale' : 'opacity-0'}`}></div>
                 <p
                   ref={stepRefs[idx]}
-                  className={`${stepTitleClasses[idx]} ${stepVisibles[idx] ? 'animate-cascade-scale' : 'opacity-0'}
-                  editable`}
+                  className={`${stepTitleClasses[idx]} ${stepVisibles[idx] ? 'animate-cascade-scale' : 'opacity-0'}`}
                   data-key={`work_plan.steps.${idx}.title`}
                   dangerouslySetInnerHTML={{ __html: step.title }}
                 />
@@ -190,15 +189,15 @@ export default function WSStudio(){
                 className={`${stepDescriptionClasses[idx]} ${stepVisibles[idx] ? 'animate-cascade-scale' : 'opacity-0'}`}
               >
                 {stepSvg[idx]}
-                <span className="editable" data-key={`work_plan.steps.${idx}.description`}>{step.description}</span>
+                <span data-key={`work_plan.steps.${idx}.description`}>{step.description}</span>
               </p>
             ))}
           </div>
           <Link className="btn-studio w-fit mx-auto mb-80" to="services">
-            <span className="editable" data-key="button.services">{t('button.services')}</span>
+            <span data-key="button.services">{t('button.services')}</span>
             <ReactSVG src="/svg/double-chevron-right.svg" />
           </Link>
-          <h3 id="about-us" className="editable" data-key="meet">{t('meet')}</h3>
+          <h3 id="about-us" data-key="meet">{t('meet')}</h3>
         </section>
 
         <ImageSlider />

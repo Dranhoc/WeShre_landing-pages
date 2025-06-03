@@ -70,9 +70,9 @@ export default function WSSHeader({ isMenuOpen, setIsMenuOpen }: WSSHeaderProps)
           <ReactSVG src="/svg/closeX.svg" />
         </button>
 
-        <Link className="btn-header editable" onClick={closeMenu} to="/services/" data-key="Header.services">{t('services')}</Link>
+        <Link className="btn-header" onClick={closeMenu} to="/services/" data-key="Header.services">{t('services')}</Link>
 
-        <button className="self-end btn-header editable" data-key="Header.about"
+        <button className="self-end btn-header" data-key="Header.about"
           onClick={() => {
             navigateToAnchor('/#about-us', { offset: 10 });
             closeMenu();
@@ -87,7 +87,7 @@ export default function WSSHeader({ isMenuOpen, setIsMenuOpen }: WSSHeaderProps)
             scrollToElement('contact', { offset: 40 });
             closeMenu();
           }}>
-          <span className="editable" data-key="Header.discuss">{t('button.discuss')}</span><ReactSVG src="/svg/double-chevron-right.svg" />
+          <span data-key="Header.discuss">{t('button.discuss')}</span><ReactSVG src="/svg/double-chevron-right.svg" />
         </button>
 
       </nav>
