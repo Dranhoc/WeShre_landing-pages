@@ -98,9 +98,9 @@ export default function CustomizedSpace(){
             <div className="s-communities__calendar">
               <h3>One magic  button to give you access to all the community’s events</h3>
 
-              <button className='magic-button'>
+              <div className='magic-button'>
                 <ReactSVG src="/svg/customized-space/magic-button.svg"/>
-              </button>
+              </div>
 
               <div className="flex flex-col lg:flex-row mb-60 md:mb-80 lg:mb-120 lg:gap-120 w-full">
 

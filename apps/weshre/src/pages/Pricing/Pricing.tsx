@@ -185,7 +185,7 @@ export default function Pricing(){
                 </li>
                 <li>
                   Total payout: 
-                   <strong><span className='total-payout'>{formatPrice(payout)}€</span></strong>
+                   <strong><span className='total-payout custom-scrollbar'>{formatPrice(payout)}€</span></strong>
                 </li>
               </ul>
             </div>
