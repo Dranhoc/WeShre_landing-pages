@@ -261,7 +261,7 @@
         @apply xl:h-500 2xl:h-[430px];
       }
       .gradient-bg-2 {
-        background: linear-gradient(#ffe6df);
+        background-color: #ffe6df;
         z-index: -3;
         &::before {
           background: radial-gradient(ellipse at bottom left, #ff83fd, #f538f2 5%, transparent 60%);
@@ -287,7 +287,7 @@
         @apply xl:h-[550px] 2xl:h-[500px];
       }
       .gradient-bg-3 {
-        background: linear-gradient(#fbffe5);
+        background-color: #fbffe5;
         z-index: -3;
         &::before {
           background: radial-gradient(ellipse at top left, #29f9a9, #29f9a9 20%, transparent 50%);
@@ -308,7 +308,7 @@
         @apply xl:h-[620px] 2xl:h-[600px];
       }
       .gradient-bg-4 {
-        background: linear-gradient(#d7fff2);
+        background-color: #d7fff2;
         z-index: -3;
         &::before {
           background: radial-gradient(ellipse at top left, #b03eca, #b03eca 5%, transparent 50%);
