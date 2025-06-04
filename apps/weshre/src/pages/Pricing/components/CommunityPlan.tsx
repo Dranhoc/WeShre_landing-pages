@@ -47,6 +47,7 @@ export default function CommunityPlan() {
         <div className="s-community__grid">
 
           <button className="s-community__item item-1">
+            <div className="gradient-bg-1"></div>
             <span className="type">Freemium</span>
             <div className="s-community__content lg:!hidden">
                 <ul>
@@ -66,6 +67,7 @@ export default function CommunityPlan() {
           </button>
 
           <button className="s-community__item item-2">
+            <div className="gradient-bg-2"></div>
             <span className="type">Small</span>
               <div className="s-community__content lg:!hidden">
                 <ul>
@@ -87,6 +89,7 @@ export default function CommunityPlan() {
           </button>
 
           <button className="s-community__item item-3">
+            <div className="gradient-bg-3"></div>
             <span className="type">Medium</span>
             <div className="s-community__content sm:!hidden">
                 <ul>
@@ -96,6 +99,7 @@ export default function CommunityPlan() {
                 </ul>
               </div>
             <div className="s-community__wrapper-content">
+              
               <div className="s-community__content !hidden sm:!flex">
                 <ul>
                   <li><strong>1&nbsp;</strong>&nbsp;community</li>
@@ -108,6 +112,7 @@ export default function CommunityPlan() {
           </button>
 
           <button className="s-community__item item-4">
+            <div className="gradient-bg-4"></div>
             <span className="type">Enterprise</span>
             <div className="s-community__wrapper-content">
               <div className="s-community__content">

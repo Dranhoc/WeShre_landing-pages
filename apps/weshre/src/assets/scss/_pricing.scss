@@ -149,8 +149,6 @@
   }
   &__grid {
     display: grid;
-    //
-    // width: 100%;
     justify-items: center;
     @apply lg:grid gap-x-6 gap-y-30;
 
@@ -173,7 +171,7 @@
     justify-content: space-between;
     height: 120px;
     width: 100%;
-    max-width: 400px;
+    max-width: 500px;
     padding: 20px;
     border-radius: 20px;
     will-change: height;
@@ -183,8 +181,32 @@
       border-color 0.3s ease;
     z-index: 2;
     overflow: hidden;
-    & > * {
+
+    & > *:not(.gradient-bg) {
       z-index: 2;
+    }
+
+    // Div gradient remplace ::before
+    .gradient-bg-1,
+    .gradient-bg-2,
+    .gradient-bg-3,
+    .gradient-bg-4 {
+      position: absolute;
+      content: "";
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 20px;
+      filter: blur(5px);
+      &::after,
+      &::before {
+        position: absolute;
+        content: "";
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        border-radius: 20px;
+      }
     }
 
     &::after {
@@ -199,16 +221,6 @@
       z-index: 1;
       opacity: 1;
       transition: opacity 0.2s ease;
-    }
-    &::before {
-      position: absolute;
-      content: "";
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      border-radius: 20px;
-      z-index: -1;
-      filter: blur(5px);
     }
 
     // Styles pour hover/focus ET mobile
@@ -235,7 +247,8 @@
         height: 500px;
         @apply xl:h-400 2xl:h-300;
       }
-      &::before {
+      .gradient-bg-1 {
+        z-index: -1;
         background-color: var(--secondary-color);
       }
     }
@@ -247,14 +260,22 @@
         height: 500px;
         @apply xl:h-500 2xl:h-[430px];
       }
-      &::before {
-        background-image: radial-gradient(
+      .gradient-bg-2 {
+        background: linear-gradient(#ffe6df);
+        z-index: -3;
+        &::before {
+          background: radial-gradient(ellipse at bottom left, #ff83fd, #f538f2 5%, transparent 60%);
+          z-index: -2;
+        }
+        &::after {
+          background: radial-gradient(
             circle at bottom right,
             rgb(255, 100, 100),
             rgb(255, 100, 100) 15%,
             transparent 60%
-          ),
-          radial-gradient(ellipse at bottom left, #ff83fd, #f538f2 5%, transparent 60%), linear-gradient(#ffe6df);
+          );
+          z-index: -1;
+        }
       }
     }
     &.item-3 {
@@ -265,9 +286,17 @@
         height: 500px;
         @apply xl:h-[550px] 2xl:h-[500px];
       }
-      &::before {
-        background-image: radial-gradient(ellipse at top left, #29f9a9, #29f9a9 20%, transparent 50%),
-          radial-gradient(ellipse at top right, #f3ff0f, #f3ff0f 20%, transparent 60%), linear-gradient(#fbffe5);
+      .gradient-bg-3 {
+        background: linear-gradient(#fbffe5);
+        z-index: -3;
+        &::before {
+          background: radial-gradient(ellipse at top left, #29f9a9, #29f9a9 20%, transparent 50%);
+          z-index: -2;
+        }
+        &::after {
+          background: radial-gradient(ellipse at top right, #f3ff0f, #f3ff0f 20%, transparent 60%);
+          z-index: -1;
+        }
       }
     }
     &.item-4 {
@@ -278,11 +307,20 @@
         height: 500px;
         @apply xl:h-[620px] 2xl:h-[600px];
       }
-      &::before {
-        background-image: radial-gradient(ellipse at top left, #b03eca, #b03eca 5%, transparent 50%),
-          radial-gradient(ellipse at top right, #58dbff, #58dbff 20%, transparent 60%), linear-gradient(#d7fff2);
+      .gradient-bg-4 {
+        background: linear-gradient(#d7fff2);
+        z-index: -3;
+        &::before {
+          background: radial-gradient(ellipse at top left, #b03eca, #b03eca 5%, transparent 50%);
+          z-index: -2;
+        }
+        &::after {
+          background: radial-gradient(ellipse at top right, #58dbff, #58dbff 20%, transparent 60%);
+          z-index: -1;
+        }
       }
     }
+
     span {
       display: flex;
       line-height: 1;
@@ -291,6 +329,10 @@
       @apply text-neg-8-24 font-light;
     }
     .price {
+      display: flex;
+      align-items: end;
+      justify-content: flex-end;
+      width: fit-content;
       line-height: 0.8;
       @apply text-neg-8-55 ml-auto;
       .euro {

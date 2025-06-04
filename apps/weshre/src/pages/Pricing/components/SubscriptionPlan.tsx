@@ -41,6 +41,7 @@ export default function SubscriptionPlan() {
         <div className="s-subscription__grid">
 
           <button className="s-subscription__item item-1">
+            <div className="gradient-bg-1"></div>
             <span className="type">Freemium</span>
             <div className="s-subscription__content">
               <ul className='py-20'>
@@ -55,6 +56,7 @@ export default function SubscriptionPlan() {
           </button>
 
           <button className="s-subscription__item item-2">
+            <div className="gradient-bg-2"></div>
             <span className="type">Basic</span>
             <div className="s-subscription__content">
               <ul className='py-20'>
@@ -71,6 +73,7 @@ export default function SubscriptionPlan() {
           </button>
 
           <button className="s-subscription__item item-3">
+            <div className="gradient-bg-3"></div>
             <span className="type">Intermediate</span>
             <div className="s-subscription__content">
               <ul className='py-20 2xl:py-30'>
@@ -88,6 +91,7 @@ export default function SubscriptionPlan() {
           </button>
 
           <button className="s-subscription__item item-4">
+            <div className="gradient-bg-4"></div>
             <span className="type">Professional</span>
             <div className="s-subscription__content">
               <ul className='py-20'>
