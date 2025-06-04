@@ -428,6 +428,8 @@
   }
 
   .tabulations {
+    display: flex;
+    align-items: flex-end;
     position: relative;
     width: 100%;
     max-width: 510px;
