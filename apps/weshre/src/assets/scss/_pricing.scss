@@ -248,14 +248,13 @@
         @apply xl:h-500 2xl:h-[430px];
       }
       &::before {
-        // background-image: radial-gradient(
-        //     circle at bottom right,
-        //     rgb(255, 100, 100),
-        //     rgb(255, 100, 100) 15%,
-        //     transparent 60%
-        //   ),
-        //   radial-gradient(ellipse at bottom left, #ff83fd, #f538f2 5%, transparent 60%), linear-gradient(#ffe6df);
-        background: linear-gradient(red, blue);
+        background-image: radial-gradient(
+            circle at bottom right,
+            rgb(255, 100, 100),
+            rgb(255, 100, 100) 15%,
+            transparent 60%
+          ),
+          radial-gradient(ellipse at bottom left, #ff83fd, #f538f2 5%, transparent 60%), linear-gradient(#ffe6df);
       }
     }
     &.item-3 {
@@ -267,9 +266,8 @@
         @apply xl:h-[550px] 2xl:h-[500px];
       }
       &::before {
-        background: radial-gradient(ellipse at top left, #29f9a9, #29f9a9 20%, transparent 50%);
-        // radial-gradient(ellipse at top right, #f3ff0f, #f3ff0f 20%, transparent 60%), linear-gradient(#fbffe5);
-        // background: linear-gradient(red, blue);
+        background-image: radial-gradient(ellipse at top left, #29f9a9, #29f9a9 20%, transparent 50%),
+          radial-gradient(ellipse at top right, #f3ff0f, #f3ff0f 20%, transparent 60%), linear-gradient(#fbffe5);
       }
     }
     &.item-4 {
@@ -281,9 +279,8 @@
         @apply xl:h-[620px] 2xl:h-[600px];
       }
       &::before {
-        background-image: radial-gradient(circle at top left, #b03eca, #b03eca 5%, transparent 50%),
-          radial-gradient(circle at top right, #58dbff, #58dbff 20%, transparent 60%), linear-gradient(#d7fff2);
-        // background: linear-gradient(red, blue);
+        background-image: radial-gradient(ellipse at top left, #b03eca, #b03eca 5%, transparent 50%),
+          radial-gradient(ellipse at top right, #58dbff, #58dbff 20%, transparent 60%), linear-gradient(#d7fff2);
       }
     }
     span {
