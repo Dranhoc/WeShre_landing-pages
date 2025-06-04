@@ -68,7 +68,7 @@ export default function Footer() {
             <a href="https://www.facebook.com/weshre/" aria-label="Facebook" title="Facebook" target="_blank"><ReactSVG src="/svg/socials/facebook.svg" /></a>
           </div> 
           <div className="md:order-2">
-            <h4 className="font-semibold text-16 mb-10">Download WeShre App :</h4>
+            <span className="font-semibold text-16 mb-10">Download WeShre App :</span>
             <div className="ws-footer__btn-stores">
               <a href="https://apps.apple.com/be/app/weshre-srl/id1498342686" target="_blank" className="btn-form btn-form--secondary border-2 w-fit sm:px-30 py-8 text-12 items-center">
                 <div className="flex justify-center items-center gap-8 -translate-x-[14px]">

@@ -60,11 +60,11 @@ export default function Header() {
 
       <nav className="nav-desktop !hidden xl:!flex">
 
-        <div className="menu-product" role="menu">
+        <div id="product-menu" className="menu-product" role="menu" aria-haspopup="true" aria-expanded={isMenuOpen} aria-controls="product-menu">
           <button className="btn-product"><ButtonToAnchor anchor="/#discover" navigationType="anchor" offset={50}>Product</ButtonToAnchor></button>
           <div className="submenu">
             <ul>
-              <li role="menuitem"><Link to="/event-az/">Event from A to Z</Link></li>
+              <li role="menuitem" ><Link to="/event-az/">Event from A to Z</Link></li>
               <li role="menuitem"><Link to="/customized-space/">Customized Space</Link></li>
               <li role="menuitem"><Link to="/profiles/">Profiles</Link></li>
               <li role="menuitem"><Link to="/finances/">Payment & finance</Link></li>
