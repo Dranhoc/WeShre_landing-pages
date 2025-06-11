@@ -59,7 +59,7 @@ export default function WSStudio(){
     "!text-20 title font-normal title-1",
     "title font-medium title-2",
     "!text-30 title font-semibold title-3",
-    "!text-50 title text-gradient title-4"
+    "!text-50 title text-gradient title-4 w-fit"
   ];
 
   const stepDescriptionClasses = [
@@ -143,10 +143,10 @@ export default function WSStudio(){
             <div className="blob-pink"></div>
             <div className="blob-palepink"></div>
             <div className="blob-red"></div>
-            <h3>Our Philosophy</h3>
+            <h3 data-key="philosophy-title">{t('philosophy.title')}</h3>
           </div>
           <div className={`s-philosophy__text ${isVisible ? 'animate-right-to-left' : 'opacity-0'} backdrop-blur-md`}>
-            <p data-key="philosophy">{t('philosophy')}</p>
+            <p data-key="philosophy-text">{t('philosophy.text')}</p>
           </div>
         </section>
 
@@ -160,10 +160,10 @@ export default function WSStudio(){
                 <div className="blob-green"></div>
                 <div className="blob-yellow"></div>
                 <div className="blob-paleyellow"></div>
-                <h3>Our<br></br>Capacities</h3>
+                <h3 data-key="capacities-title">{t('capacities.title')}</h3>
               </div>
               <div className={`s-capacity__text ${isVisible2 ? 'animate-from-bottom' : 'opacity-0'}`}>
-                <p data-key="capacities">{t('capacities')}</p>
+                <p data-key="capacities-text">{t('capacities.text')}</p>
               </div>
             </div>
         </section>

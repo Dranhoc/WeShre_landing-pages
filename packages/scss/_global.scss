@@ -447,3 +447,44 @@
     }
   }
 }
+
+.lang-menu {
+  position: relative;
+  cursor: pointer;
+  width: fit-content;
+  margin-left: auto;
+  .btn-lang {
+    @apply uppercase flex gap-5;
+
+    svg {
+      width: 15px;
+      padding-top: 5px;
+      display: none;
+      @apply lg:block;
+    }
+  }
+  &:hover,
+  &:focus {
+    .lang-submenu {
+      opacity: 1;
+    }
+  }
+  .lang-submenu {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding-top: 5px;
+    transition: opacity 0.2s ease;
+    width: fit-content;
+    padding-right: 5px;
+    @apply lg:absolute lg:opacity-0 text-16 ml-auto lg:w-45 lg:pr-0;
+    button {
+      color: var(--secondary-color);
+      transition: color 0.2s ease;
+
+      &:hover {
+        color: var(--primary-color);
+      }
+    }
+  }
+}

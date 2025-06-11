@@ -81,6 +81,16 @@ export default function WSSHeader({ isMenuOpen, setIsMenuOpen }: WSSHeaderProps)
 
         <Link className="btn-header" onClick={closeMenu} to="https://weshre.com">WeShre</Link>
 
+        <div className="lang-menu">
+          <button className="btn-lang" onClick={() => switchLanguage('fr')}>
+            {language} <ReactSVG src="/svg/chevron-down.svg" />
+          </button>
+          <div className="lang-submenu">
+            <button  onClick={() => switchLanguage('en')}>EN</button>
+            <button  onClick={() => switchLanguage('fr')}>FR</button>
+          </div>
+        </div>  
+
         <button
           className="btn-studio w-fit ml-auto mt-60 lg:!hidden"
           onClick={() => {
