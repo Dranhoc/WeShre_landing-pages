@@ -228,12 +228,14 @@
   }
 }
 
-@keyframes scaleUp {
+@keyframes scaleDown {
   0% {
-    transform: scale(0.8);
+    opacity: 0;
+    transform: scale(1.15);
   }
   100% {
     transform: scale(1);
+    opacity: 1;
   }
 }
 
@@ -281,6 +283,6 @@
   animation-delay: 2s;
 }
 
-.scaleUp {
-  animation: scaleUp 0.5s forwards;
+.scaleDown {
+  animation: scaleDown 0.3s forwards;
 }
