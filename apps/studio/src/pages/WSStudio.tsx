@@ -151,8 +151,8 @@ export default function WSStudio(){
         </section>
 
         <section className="s-capacity !p-0">
-            <figure ref={ref3} className={`${isVisible3 ? 'scaleDown' : 'opacity-0'}`}>
-              <img srcSet={CapacityBG} alt="Computer in background"/>
+            <figure ref={ref3} className={`${isVisible3 ? 'scaleUp' : 'opacity-0'}`}>
+              <img srcSet={CapacityBG} alt="Computer in background" data-key="capacity-bg.png"/>
             </figure>
 
             <div className="s-capacity__content">
