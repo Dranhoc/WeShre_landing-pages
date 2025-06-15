@@ -72,7 +72,7 @@ export default function WSSHeader({ isMenuOpen, setIsMenuOpen }: WSSHeaderProps)
 
         <Link className="btn-header" onClick={closeMenu} to="/services/" data-key="Header.services">{t('services')}</Link>
 
-        <button className="self-end btn-header" data-key="Header.about"
+        <button className="btn-header" data-key="Header.about"
           onClick={() => {
             navigateToAnchor('/#about-us', { offset: 10 });
             closeMenu();
@@ -80,7 +80,7 @@ export default function WSSHeader({ isMenuOpen, setIsMenuOpen }: WSSHeaderProps)
         </button>
 
         <Link className="btn-header" onClick={closeMenu} to="https://weshre.com">WeShre</Link>
-
+        
         <div className="lang-menu">
           <button className="btn-lang" onClick={() => switchLanguage('fr')}>
             {language} <ReactSVG src="/svg/chevron-down.svg" />

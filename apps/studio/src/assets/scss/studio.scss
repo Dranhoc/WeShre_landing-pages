@@ -549,6 +549,13 @@
     }
 
     .s-whatwedo {
+      .link {
+        text-decoration: underline;
+        transition: color 0.2s ease;
+        &:hover {
+          color: var(--blue-color);
+        }
+      }
       &__title {
         @apply my-100 lg:mt-120 lg:mb-180 px-20 sm:px-60 text-[36px] tracking-[-3px] sm:text-[48px] sm:tracking-[-4px];
       }

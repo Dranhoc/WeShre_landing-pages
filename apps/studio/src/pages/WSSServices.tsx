@@ -3,6 +3,7 @@ import { ReactSVG } from "react-svg";
 import { useScrollAnimation } from "@repo/hooks/useScrollAnimation";
 import { Helmet } from "react-helmet-async";
 import { usePageTranslation } from "@/i18n";
+import { Trans } from "react-i18next";
 
 export default function WSSServices(){
   const t = usePageTranslation();
@@ -31,8 +32,10 @@ export default function WSSServices(){
   const rawOffer = t('web_dev.offer', { returnObjects: true });
   const offer = Array.isArray(rawOffer) ? rawOffer : [];
 
+
   return(
     <>
+
       <Helmet>
         <title>{t('helmet')}</title>
         <meta name="description" content="WeShre Studio offers expert UI/UX design, web development, brand identity creation, and SEO to help your business stand out and scale online." />
@@ -83,7 +86,10 @@ export default function WSSServices(){
             <div ref={ref2} className="s-whatwedo__content s-whatwedo__content--invert ">
               <div className="text">
                 <p data-key="identity.description">{t('identity.description')}</p>
-                <p data-key="identity.partner">{t('identity.partner')}</p>
+                <p
+                  data-key="identity.partner"
+                  dangerouslySetInnerHTML={{ __html: t("identity.partner") }}
+                />
               </div>
               <div className={`title-rotate ${isVisible2 ? 'animate' : ''}`} >
                 <h4>Brand&nbsp;Identity</h4>

@@ -7,8 +7,8 @@
         "email": "Votre email",
         "message": "Votre message",
         "privacy": "Accept Private Policy",
-        "privacy_text": "I accept the",
-        "privacy_link": "privacy policy",
+        "privacy_text": "J'accepte la",
+        "privacy_link": "politique de confidentialité",
         "sending": "Envoi...",
         "submit": "Envoyer"
     }

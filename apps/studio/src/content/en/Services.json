@@ -28,7 +28,7 @@
     },
     "identity" : {
         "description" : "Your brand is your voice, your promise, and your first impression. We help you build an identity that stands out and connects. From logo design to full brand strategy, we create visual systems that reflect your mission, values, and audience. Whether you're just starting out or evolving your brand, we guide you through every stage — designing everything from your logo and color palette to pitch deck visuals and social media templates.",
-        "partner": "We're proud to partner with Global Design, whose expertise in logo creation, object design, and video production enriches our creative offering. Together, we craft brand experiences that are not only visually compelling but also deeply aligned with your mission and goals."
+        "partner": "We're proud to partner with <a class='link' href='https://www.gdesign.be/' target='_blank' rel='noopener noreferrer'>Global design</a>, whose expertise in logo creation, object design, and video production enriches our creative offering. Together, we craft brand experiences that are not only visually compelling but also deeply aligned with your mission and goals."
     },
     "seo" : {
         "description": "Our SEO service is designed to optimize your website’s visibility on search engines like Google. Through a personalized strategy that includes technical audits, content optimization, link building, and local SEO, we help you attract qualified traffic and achieve sustainable improvements in your rankings. Regular monitoring, transparent results, and tailored support are at the heart of our approach—turning your online presence into a real growth driver."
