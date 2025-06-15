@@ -233,6 +233,7 @@
         grid-template-columns: auto 1fr;
         grid-template-rows: repeat(2, minmax(160px, auto));
         column-gap: 40px;
+        @apply gap-40;
       }
 
       &__title {
@@ -263,8 +264,9 @@
         grid-row: 2;
         @apply px-20 sm:px-60 xl:text-justify;
         @screen xl {
-          max-width: 750px;
+          max-width: 960px;
           padding: 0;
+          padding-right: 60px;
         }
       }
 
@@ -363,7 +365,8 @@
         @screen xl {
           text-align: justify;
           margin-right: 60px;
-          margin-block: 0;
+          margin-bottom: 0;
+          margin-top: 40px;
         }
       }
       figure {
