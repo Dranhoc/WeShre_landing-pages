@@ -189,7 +189,7 @@ export default function WSStudio(){
                 className={`${stepDescriptionClasses[idx]} ${stepVisibles[idx] ? 'animate-cascade-scale' : 'opacity-0'}`}
               >
                 {stepSvg[idx]}
-                <span data-key={`work_plan.steps.${idx}.description`}>{step.description}</span>
+                <p data-key={`work_plan.steps.${idx}.description`}>{step.description}</p>
               </p>
             ))}
           </div>
