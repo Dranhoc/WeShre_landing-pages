@@ -86,6 +86,7 @@ export default function WSSServices(){
             <div ref={ref2} className="s-whatwedo__content s-whatwedo__content--invert ">
               <div className="text">
                 <p data-key="identity.description">{t('identity.description')}</p>
+                <br />
                 <p
                   data-key="identity.partner"
                   dangerouslySetInnerHTML={{ __html: t("identity.partner") }}
