@@ -16,7 +16,7 @@ export default function WSSHeader({ isMenuOpen, setIsMenuOpen }: WSSHeaderProps)
   const [prevScrollPos, setPrevScrollPos] = useState(0);
   const [visible, setVisible] = useState(true);
   const [language, setLanguage] = useState<string>(() => {
-    return (localStorage.getItem('language') || "");
+    return (localStorage.getItem('language') || "EN");
   });
 
   const { switchLanguage } = useLanguages(language, setLanguage, i18n);
@@ -80,7 +80,7 @@ export default function WSSHeader({ isMenuOpen, setIsMenuOpen }: WSSHeaderProps)
         </button>
 
         <Link className="btn-header" onClick={closeMenu} to="https://weshre.com">WeShre</Link>
-        
+
         <div className="lang-menu">
           <button className="btn-lang" onClick={() => switchLanguage('fr')}>
             {language} <ReactSVG src="/svg/chevron-down.svg" />
