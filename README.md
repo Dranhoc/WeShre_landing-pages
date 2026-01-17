@@ -32,8 +32,16 @@ Each landing page:
 
 ### Recommended stack
 For consistency and collaboration, the recommended stack is:
+
 - TypeScript
 - React
+- TailwindCSS
+- SCSS
+
+- Swiper
+- I18n
+- Turbo
+- ESlint
 - Vite
 
 However, other frameworks (e.g. Vue) are supported when justified.
